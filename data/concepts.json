@@ -1,0 +1,1089 @@
+[
+ {
+  "id": "mind",
+  "name": "The battle is in the mind",
+  "definition": "Perception in the buyer's head is where competition is won.",
+  "note": "Everything else here follows from this, starting with the [[concept:ladder]].",
+  "books": [
+   {
+    "id": "02",
+    "page": 17
+   },
+   {
+    "id": "03"
+   },
+   {
+    "id": "07",
+    "page": 2
+   },
+   {
+    "id": "06",
+    "page": 28
+   },
+   {
+    "id": "10"
+   },
+   {
+    "id": "12"
+   },
+   {
+    "id": "13"
+   },
+   {
+    "id": "14"
+   }
+  ],
+  "related": [
+   "ladder",
+   "word",
+   "focus"
+  ]
+ },
+ {
+  "id": "ladder",
+  "name": "The ladder",
+  "definition": "Buyers rank brands in each category like rungs; your strategy depends on your rung.",
+  "note": "The leader defends; the rest position against or around it.",
+  "books": [
+   {
+    "id": "02",
+    "page": 40
+   },
+   {
+    "id": "06",
+    "page": 48
+   }
+  ],
+  "related": [
+   "mind",
+   "leadership",
+   "opposite",
+   "against",
+   "category"
+  ]
+ },
+ {
+  "id": "against",
+  "name": "Positioning against the leader",
+  "definition": "Define yourself by your relation to the brand above you.",
+  "note": "A close cousin of the [[concept:enemy]].",
+  "books": [
+   {
+    "id": "02",
+    "page": 40
+   },
+   {
+    "id": "19"
+   },
+   {
+    "id": "06",
+    "page": 48
+   },
+   {
+    "id": "03",
+    "page": 137
+   },
+   {
+    "id": "04",
+    "page": 106
+   },
+   {
+    "id": "12"
+   },
+   {
+    "id": "14"
+   },
+   {
+    "id": "15"
+   }
+  ],
+  "related": [
+   "opposite",
+   "reposition",
+   "enemy",
+   "ladder"
+  ]
+ },
+ {
+  "id": "word",
+  "name": "Own a word",
+  "definition": "Attach one word or attribute to your brand in the mind.",
+  "note": "In [[book:11]] this is owning an attribute.",
+  "books": [
+   {
+    "id": "06",
+    "page": 36
+   },
+   {
+    "id": "08",
+    "page": 45
+   },
+   {
+    "id": "11",
+    "page": 116
+   },
+   {
+    "id": "13",
+    "page": 145
+   },
+   {
+    "id": "04"
+   },
+   {
+    "id": "10"
+   },
+   {
+    "id": "12"
+   },
+   {
+    "id": "15"
+   }
+  ],
+  "related": [
+   "mind",
+   "hammer",
+   "focus",
+   "usp"
+  ]
+ },
+ {
+  "id": "category",
+  "name": "Create a new category",
+  "definition": "If you cannot be first in a category, open one you can be first in.",
+  "note": "",
+  "books": [
+   {
+    "id": "06",
+    "page": 19
+   },
+   {
+    "id": "09",
+    "page": 146
+   },
+   {
+    "id": "08",
+    "page": 71
+   },
+   {
+    "id": "07"
+   },
+   {
+    "id": "13"
+   },
+   {
+    "id": "16"
+   }
+  ],
+  "related": [
+   "first",
+   "divergence",
+   "name",
+   "ladder"
+  ]
+ },
+ {
+  "id": "divergence",
+  "name": "Divergence",
+  "definition": "Categories split into new ones over time, creating room for new brands.",
+  "note": "",
+  "books": [
+   {
+    "id": "09",
+    "page": 8
+   },
+   {
+    "id": "06",
+    "page": 66
+   }
+  ],
+  "related": [
+   "category",
+   "siblings",
+   "extension"
+  ]
+ },
+ {
+  "id": "extension",
+  "name": "The line extension trap",
+  "definition": "Putting a strong name on more products blurs what it stands for.",
+  "note": "The opposite of [[concept:word]].",
+  "books": [
+   {
+    "id": "02",
+    "page": 109
+   },
+   {
+    "id": "08",
+    "page": 85
+   },
+   {
+    "id": "06",
+    "page": 78
+   },
+   {
+    "id": "11",
+    "page": 194
+   },
+   {
+    "id": "03",
+    "page": 142
+   },
+   {
+    "id": "04",
+    "page": 82
+   },
+   {
+    "id": "07"
+   },
+   {
+    "id": "09"
+   },
+   {
+    "id": "10"
+   },
+   {
+    "id": "12"
+   },
+   {
+    "id": "13"
+   },
+   {
+    "id": "14"
+   },
+   {
+    "id": "15"
+   },
+   {
+    "id": "16"
+   }
+  ],
+  "related": [
+   "focus",
+   "siblings",
+   "name",
+   "word",
+   "divergence"
+  ]
+ },
+ {
+  "id": "usp",
+  "name": "Unique Selling Proposition",
+  "definition": "One proposition the competitor does not offer, strong enough to sell.",
+  "note": "The ancestor of [[concept:word]].",
+  "books": [
+   {
+    "id": "01",
+    "page": 64
+   },
+   {
+    "id": "11",
+    "page": 33
+   }
+  ],
+  "related": [
+   "pull",
+   "made",
+   "word"
+  ]
+ },
+ {
+  "id": "hammer",
+  "name": "Visual hammer",
+  "definition": "An image that drives the verbal idea into memory.",
+  "note": "It needs a verbal nail, usually a [[concept:slogan]].",
+  "books": [
+   {
+    "id": "15",
+    "page": 15
+   },
+   {
+    "id": "16"
+   }
+  ],
+  "related": [
+   "battlecry",
+   "identity",
+   "word"
+  ]
+ },
+ {
+  "id": "enemy",
+  "name": "Strategic enemy",
+  "definition": "Stand clearly against something so people know what you stand for.",
+  "note": "",
+  "books": [
+   {
+    "id": "19"
+   }
+  ],
+  "related": [
+   "against",
+   "opposite",
+   "candor",
+   "word"
+  ]
+ },
+ {
+  "id": "focus",
+  "name": "Sacrifice and focus",
+  "definition": "Give something up to stand for something.",
+  "note": "",
+  "books": [
+   {
+    "id": "06",
+    "page": 86
+   },
+   {
+    "id": "11",
+    "page": 204
+   },
+   {
+    "id": "01",
+    "page": 50
+   },
+   {
+    "id": "04",
+    "page": 73
+   },
+   {
+    "id": "08",
+    "page": 22
+   },
+   {
+    "id": "07"
+   },
+   {
+    "id": "09"
+   },
+   {
+    "id": "10"
+   },
+   {
+    "id": "12"
+   },
+   {
+    "id": "13"
+   }
+  ],
+  "related": [
+   "extension",
+   "word",
+   "force"
+  ]
+ },
+ {
+  "id": "opposite",
+  "name": "Take the opposite",
+  "definition": "Be the alternative to the leader, not a copy.",
+  "note": "",
+  "books": [
+   {
+    "id": "06",
+    "page": 60
+   },
+   {
+    "id": "11",
+    "page": 120
+   },
+   {
+    "id": "04",
+    "page": 69
+   },
+   {
+    "id": "05",
+    "page": 138
+   },
+   {
+    "id": "09"
+   },
+   {
+    "id": "12"
+   },
+   {
+    "id": "13"
+   },
+   {
+    "id": "14"
+   },
+   {
+    "id": "16"
+   }
+  ],
+  "related": [
+   "against",
+   "enemy",
+   "flank",
+   "word"
+  ]
+ },
+ {
+  "id": "candor",
+  "name": "Candor",
+  "definition": "Admit a weakness to earn belief.",
+  "note": "",
+  "books": [
+   {
+    "id": "06",
+    "page": 98
+   },
+   {
+    "id": "12"
+   }
+  ],
+  "related": [
+   "mind",
+   "publicity",
+   "against"
+  ]
+ },
+ {
+  "id": "trend",
+  "name": "Trends, not fads",
+  "definition": "Build on long movements and hold back short crazes.",
+  "note": "",
+  "books": [
+   {
+    "id": "06",
+    "page": 130
+   },
+   {
+    "id": "04",
+    "page": 64
+   }
+  ],
+  "related": [
+   "latest",
+   "mortality",
+   "focus"
+  ]
+ },
+ {
+  "id": "first",
+  "name": "Being first",
+  "definition": "The original is remembered and others look like copies.",
+  "note": "",
+  "books": [
+   {
+    "id": "11",
+    "page": 108
+   },
+   {
+    "id": "02",
+    "page": 27
+   },
+   {
+    "id": "09"
+   },
+   {
+    "id": "13"
+   }
+  ],
+  "related": [
+   "category",
+   "leadership",
+   "mind"
+  ]
+ },
+ {
+  "id": "leadership",
+  "name": "Leadership",
+  "definition": "Being the leader is itself a reason to buy.",
+  "note": "",
+  "books": [
+   {
+    "id": "11",
+    "page": 130
+   },
+   {
+    "id": "02",
+    "page": 51
+   },
+   {
+    "id": "08",
+    "page": 59
+   },
+   {
+    "id": "07"
+   },
+   {
+    "id": "10"
+   },
+   {
+    "id": "12"
+   },
+   {
+    "id": "14"
+   }
+  ],
+  "related": [
+   "first",
+   "ladder",
+   "defense",
+   "preference"
+  ]
+ },
+ {
+  "id": "heritage",
+  "name": "Heritage",
+  "definition": "History and origin reassure buyers.",
+  "note": "",
+  "books": [
+   {
+    "id": "11",
+    "page": 138
+   },
+   {
+    "id": "08",
+    "page": 55
+   },
+   {
+    "id": "10"
+   },
+   {
+    "id": "13"
+   },
+   {
+    "id": "14"
+   }
+  ],
+  "related": [
+   "leadership",
+   "identity",
+   "preference"
+  ]
+ },
+ {
+  "id": "preference",
+  "name": "Preference",
+  "definition": "Show that others choose you.",
+  "note": "",
+  "books": [
+   {
+    "id": "11",
+    "page": 158
+   }
+  ],
+  "related": [
+   "heritage",
+   "leadership"
+  ]
+ },
+ {
+  "id": "made",
+  "name": "How it is made",
+  "definition": "An ingredient or method that sets the product apart.",
+  "note": "",
+  "books": [
+   {
+    "id": "11",
+    "page": 168
+   },
+   {
+    "id": "01",
+    "page": 128
+   },
+   {
+    "id": "10"
+   },
+   {
+    "id": "12"
+   }
+  ],
+  "related": [
+   "usp",
+   "quality",
+   "latest"
+  ]
+ },
+ {
+  "id": "latest",
+  "name": "Next generation",
+  "definition": "Replace your own product before others do.",
+  "note": "",
+  "books": [
+   {
+    "id": "11",
+    "page": 178
+   },
+   {
+    "id": "13"
+   },
+   {
+    "id": "14"
+   },
+   {
+    "id": "16"
+   }
+  ],
+  "related": [
+   "category",
+   "trend",
+   "made",
+   "first"
+  ]
+ },
+ {
+  "id": "price",
+  "name": "Price as difference",
+  "definition": "It holds only with a structural cost advantage.",
+  "note": "",
+  "books": [
+   {
+    "id": "11",
+    "page": 68
+   },
+   {
+    "id": "04",
+    "page": 112
+   },
+   {
+    "id": "13"
+   },
+   {
+    "id": "14"
+   }
+  ],
+  "related": [
+   "quality",
+   "preference",
+   "opposite"
+  ]
+ },
+ {
+  "id": "places",
+  "name": "Different places",
+  "definition": "The same brand can need a different difference abroad.",
+  "note": "",
+  "books": [
+   {
+    "id": "11",
+    "page": 212
+   },
+   {
+    "id": "08",
+    "page": 149
+   }
+  ],
+  "related": [
+   "focus",
+   "category"
+  ]
+ },
+ {
+  "id": "pull",
+  "name": "Penetration and usage pull",
+  "definition": "Measure who remembers the message and how many more of them buy.",
+  "note": "",
+  "books": [
+   {
+    "id": "01",
+    "page": 22
+   }
+  ],
+  "related": [
+   "usp",
+   "mind"
+  ]
+ },
+ {
+  "id": "hole",
+  "name": "Find the hole",
+  "definition": "Look for a position nobody owns: size, price, user.",
+  "note": "",
+  "books": [
+   {
+    "id": "02",
+    "page": 62
+   }
+  ],
+  "related": [
+   "category",
+   "opposite",
+   "mind"
+  ]
+ },
+ {
+  "id": "reposition",
+  "name": "Repositioning the competition",
+  "definition": "Change how the rival is seen so your idea can enter.",
+  "note": "",
+  "books": [
+   {
+    "id": "02",
+    "page": 69
+   },
+   {
+    "id": "07",
+    "page": 7
+   },
+   {
+    "id": "14"
+   }
+  ],
+  "related": [
+   "against",
+   "mind",
+   "offense"
+  ]
+ },
+ {
+  "id": "name",
+  "name": "The power of the name",
+  "definition": "A name should start to tell the prospect what the product is.",
+  "note": "",
+  "books": [
+   {
+    "id": "02",
+    "page": 78
+   },
+   {
+    "id": "05",
+    "page": 51
+   },
+   {
+    "id": "08",
+    "page": 79
+   },
+   {
+    "id": "04"
+   },
+   {
+    "id": "07"
+   },
+   {
+    "id": "09"
+   },
+   {
+    "id": "13"
+   },
+   {
+    "id": "14"
+   },
+   {
+    "id": "15"
+   },
+   {
+    "id": "16"
+   }
+  ],
+  "related": [
+   "category",
+   "siblings",
+   "identity",
+   "mind"
+  ]
+ },
+ {
+  "id": "force",
+  "name": "The principle of force",
+  "definition": "The larger force usually wins the fight.",
+  "note": "",
+  "books": [
+   {
+    "id": "03",
+    "page": 32
+   }
+  ],
+  "related": [
+   "defense",
+   "offense",
+   "guerrilla"
+  ]
+ },
+ {
+  "id": "defense",
+  "name": "Defensive warfare",
+  "definition": "Only the leader defends; attack yourself and block strong moves.",
+  "note": "",
+  "books": [
+   {
+    "id": "03",
+    "page": 64
+   },
+   {
+    "id": "10"
+   }
+  ],
+  "related": [
+   "leadership",
+   "offense",
+   "force"
+  ]
+ },
+ {
+  "id": "offense",
+  "name": "Offensive warfare",
+  "definition": "Attack the weakness inside the leader's strength on a narrow front.",
+  "note": "",
+  "books": [
+   {
+    "id": "03",
+    "page": 76
+   },
+   {
+    "id": "10"
+   },
+   {
+    "id": "12"
+   }
+  ],
+  "related": [
+   "against",
+   "defense",
+   "flank"
+  ]
+ },
+ {
+  "id": "flank",
+  "name": "Flanking warfare",
+  "definition": "Go where nobody is, by surprise, and pursue.",
+  "note": "",
+  "books": [
+   {
+    "id": "03",
+    "page": 92
+   }
+  ],
+  "related": [
+   "hole",
+   "offense",
+   "guerrilla",
+   "category"
+  ]
+ },
+ {
+  "id": "guerrilla",
+  "name": "Guerrilla warfare",
+  "definition": "Own a small segment you can defend.",
+  "note": "",
+  "books": [
+   {
+    "id": "03",
+    "page": 110
+   },
+   {
+    "id": "10"
+   }
+  ],
+  "related": [
+   "focus",
+   "flank",
+   "force"
+  ]
+ },
+ {
+  "id": "bottomup",
+  "name": "Bottom-up marketing",
+  "definition": "Let a tactic that works at the front dictate the strategy.",
+  "note": "",
+  "books": [
+   {
+    "id": "04",
+    "page": 20
+   }
+  ],
+  "related": [
+   "shift",
+   "focus",
+   "mind"
+  ]
+ },
+ {
+  "id": "shift",
+  "name": "Shift the battlefield",
+  "definition": "Change audience, product, focus or distribution when losing.",
+  "note": "",
+  "books": [
+   {
+    "id": "04",
+    "page": 149
+   }
+  ],
+  "related": [
+   "bottomup",
+   "category",
+   "flank"
+  ]
+ },
+ {
+  "id": "horse",
+  "name": "Find a horse to ride",
+  "definition": "Success comes from a person, product or idea outside yourself.",
+  "note": "",
+  "books": [
+   {
+    "id": "05",
+    "page": 13
+   }
+  ],
+  "related": [
+   "publicity",
+   "focus"
+  ]
+ },
+ {
+  "id": "publicity",
+  "name": "Publicity builds brands",
+  "definition": "A new brand is born in the press more than in paid advertising.",
+  "note": "",
+  "books": [
+   {
+    "id": "05",
+    "page": 50
+   },
+   {
+    "id": "08",
+    "page": 31
+   },
+   {
+    "id": "07"
+   },
+   {
+    "id": "09"
+   },
+   {
+    "id": "15"
+   }
+  ],
+  "related": [
+   "category",
+   "candor",
+   "first"
+  ]
+ },
+ {
+  "id": "quality",
+  "name": "Quality is a perception",
+  "definition": "Buyers judge quality from focus, name and price.",
+  "note": "",
+  "books": [
+   {
+    "id": "08",
+    "page": 63
+   }
+  ],
+  "related": [
+   "preference",
+   "price",
+   "mind"
+  ]
+ },
+ {
+  "id": "siblings",
+  "name": "Sibling brands",
+  "definition": "A second brand kept distinct from the first.",
+  "note": "",
+  "books": [
+   {
+    "id": "08",
+    "page": 125
+   },
+   {
+    "id": "09",
+    "page": 24
+   },
+   {
+    "id": "07"
+   },
+   {
+    "id": "12"
+   },
+   {
+    "id": "13"
+   },
+   {
+    "id": "15"
+   }
+  ],
+  "related": [
+   "name",
+   "extension",
+   "divergence"
+  ]
+ },
+ {
+  "id": "identity",
+  "name": "Visual identity",
+  "definition": "Shape and colour that make the brand recognisable.",
+  "note": "",
+  "books": [
+   {
+    "id": "08",
+    "page": 134
+   }
+  ],
+  "related": [
+   "hammer",
+   "name",
+   "heritage"
+  ]
+ },
+ {
+  "id": "mortality",
+  "name": "Brands are mortal",
+  "definition": "Let old brands fade and launch new ones.",
+  "note": "",
+  "books": [
+   {
+    "id": "08",
+    "page": 171
+   }
+  ],
+  "related": [
+   "trend",
+   "divergence"
+  ]
+ },
+ {
+  "id": "service",
+  "name": "Customer service",
+  "definition": "A difference only when others will not match it.",
+  "note": "",
+  "books": [
+   {
+    "id": "11",
+    "page": 51
+   }
+  ],
+  "related": [
+   "quality",
+   "preference",
+   "focus"
+  ]
+ },
+ {
+  "id": "battlecry",
+  "name": "Verbal battlecry",
+  "definition": "A memorable line built by rhyme, alliteration, repetition, reversal or double meaning.",
+  "note": "",
+  "books": [
+   {
+    "id": "16",
+    "page": 41
+   }
+  ],
+  "related": [
+   "hammer",
+   "word"
+  ]
+ },
+ {
+  "id": "line",
+  "name": "The Straight Line sale",
+  "definition": "Raise certainty in product, seller and company along one line to the close.",
+  "note": "",
+  "books": [
+   {
+    "id": "17",
+    "page": 33
+   },
+   {
+    "id": "18"
+   }
+  ],
+  "related": [
+   "battlecry",
+   "mind"
+  ]
+ }
+]

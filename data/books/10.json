@@ -1,0 +1,68 @@
+{
+ "id": "10",
+ "title": "Trout on Strategy",
+ "author": "Jack Trout",
+ "year": 2004,
+ "core": "Strategy is about surviving in buyers' minds against competitors.",
+ "modelName": "Themes",
+ "model": [
+  "Perception",
+  "Being different",
+  "Competition",
+  "Specialisation",
+  "Simplicity",
+  "Leadership"
+ ],
+ "cover": "covers/10.jpg",
+ "ledger": "https://app.notion.com/p/43fbf7fa20a68138907ccc854fd2f6c7",
+ "chapters": [
+  {
+   "t": "Strategy is all about survival",
+   "from": 19,
+   "to": 30,
+   "s": "Choice has exploded, so strategy is how you survive."
+  },
+  {
+   "t": "All about perceptions",
+   "from": 31,
+   "to": 52,
+   "s": "[[concept:mind]]: minds are limited, hate confusion and resist change; line extension blurs them."
+  },
+  {
+   "t": "All about being different",
+   "from": 53,
+   "to": 74,
+   "s": "Ways to differentiate: [[concept:first]], attribute, [[concept:leadership]], [[concept:heritage]], how it is made, and proof."
+  },
+  {
+   "t": "All about competition",
+   "from": 75,
+   "to": 94,
+   "s": "Plan from the competitor: [[concept:defense]], [[concept:offense]], [[concept:flank]], [[concept:guerrilla]]."
+  },
+  {
+   "t": "All about specialization",
+   "from": 95,
+   "to": 108,
+   "s": "The specialist beats the generalist; resist the urge to grow."
+  },
+  {
+   "t": "All about simplicity",
+   "from": 109,
+   "to": 130,
+   "s": "Simple words and common sense; research and jargon can mislead."
+  },
+  {
+   "t": "All about leadership",
+   "from": 131,
+   "to": 148,
+   "s": "The leader must see the strategy through from the front."
+  },
+  {
+   "t": "All about reality",
+   "from": 149,
+   "to": 162,
+   "s": "Pressure for growth pushes companies into bad moves."
+  }
+ ]
+}

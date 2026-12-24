@@ -1,0 +1,4815 @@
+[
+ {
+  "id": "e12",
+  "concept": "category",
+  "title": "Tesla: electric cars",
+  "text": "A brand tied to a new branch of the car category.",
+  "source": {
+   "type": "email"
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "e13",
+  "concept": "category",
+  "title": "GoPro: action cameras",
+  "text": "The pioneer brand of the category.",
+  "source": {
+   "type": "email"
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "e14",
+  "concept": "category",
+  "title": "DJI: hobby drones",
+  "text": "Leader of a young category.",
+  "source": {
+   "type": "email"
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "e15",
+  "concept": "divergence",
+  "title": "Electric trucks and motorcycles",
+  "text": "New branches where leadership was still open.",
+  "source": {
+   "type": "email"
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "e16",
+  "concept": "extension",
+  "title": "Photoshop: ready to split",
+  "text": "A name grown generic, with room for specialists.",
+  "source": {
+   "type": "email"
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "e17",
+  "concept": "against",
+  "title": "Affinity Designer against Illustrator",
+  "text": "Illustrator looked open to attack.",
+  "source": {
+   "type": "email"
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "e18",
+  "concept": "enemy",
+  "title": "Liquid Death",
+  "text": "Water in tall aluminium cans, set against the plastic bottle. The name carries the line \"death to plastic\".",
+  "source": {
+   "type": "claude",
+   "url": "https://www.nbcnews.com/business/business-news/liquid-death-became-billion-dollar-beverage-brand-rcna143037",
+   "label": "NBC News"
+  },
+  "added": "claude",
+  "status": "proposed"
+ },
+ {
+  "id": "e19",
+  "concept": "category",
+  "title": "Zoom: video meetings",
+  "text": "The name turned into the everyday verb for a video meeting.",
+  "source": {
+   "type": "claude",
+   "url": "https://www.fastcompany.com/90639158/zoom-naming-strategy",
+   "label": "Fast Company, 2021"
+  },
+  "added": "claude",
+  "status": "proposed"
+ },
+ {
+  "id": "e20",
+  "concept": "word",
+  "title": "Dyson: no bag",
+  "text": "Dyson pioneered bagless cleaning, though Shark and others now sell bagless machines too.",
+  "source": {
+   "type": "claude",
+   "url": "https://rtings.com/vacuum/learn/dyson-vs-shark",
+   "label": "RTINGS"
+  },
+  "added": "claude",
+  "status": "proposed"
+ },
+ {
+  "id": "m1",
+  "concept": "category",
+  "title": "Smartphones",
+  "text": "The product people are closest to, led by iPhone and Samsung.",
+  "source": {
+   "type": "email"
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "m2",
+  "concept": "category",
+  "title": "Uber and Careem",
+  "text": "Ride apps as young giants, Careem in the Middle East and Asia.",
+  "source": {
+   "type": "email"
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "m3",
+  "concept": "divergence",
+  "title": "YouTube, ready to split",
+  "text": "Grown big and bulky; the question is what Vimeo should do.",
+  "source": {
+   "type": "email"
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "m4",
+  "concept": "divergence",
+  "title": "Gaming, review and music channels",
+  "text": "New branches of online video with large audiences.",
+  "source": {
+   "type": "email"
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "m5",
+  "concept": "flank",
+  "title": "Anti-virus and spam protection",
+  "text": "A mature market that is still hotly contested.",
+  "source": {
+   "type": "email"
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "m6",
+  "concept": "leadership",
+  "title": "Salesforce in CRM",
+  "text": "The CRM leader, now written into marketing job descriptions.",
+  "source": {
+   "type": "email"
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "m7",
+  "concept": "divergence",
+  "title": "2D and 3D animation software",
+  "text": "A fast growing and fast changing category.",
+  "source": {
+   "type": "email"
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "m8",
+  "concept": "category",
+  "title": "Online courses",
+  "text": "Udemy, Coursera and others in a young category.",
+  "source": {
+   "type": "email"
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "m9",
+  "concept": "against",
+  "title": "Google in search",
+  "text": "So dominant that someone needs to tame it.",
+  "source": {
+   "type": "email"
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "m10",
+  "concept": "reposition",
+  "title": "Game consoles",
+  "text": "A slowly declining category whose giants need to revive it.",
+  "source": {
+   "type": "email"
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "m11",
+  "concept": "offense",
+  "title": "Console games",
+  "text": "Newer studios keep attacking in a big-budget market.",
+  "source": {
+   "type": "email"
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "m12",
+  "concept": "shift",
+  "title": "Fortnite free to play",
+  "text": "Changed the model from buying a disc to a free download.",
+  "source": {
+   "type": "email"
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "p1",
+  "concept": "category",
+  "title": "Poppi prebiotic soda",
+  "text": "A newcomer helped build prebiotic soda, and PepsiCo agreed in March 2025 to buy it for $1.95 billion.",
+  "source": {
+   "type": "claude",
+   "url": "https://www.pepsico.com/newsroom/press-releases/2025/pepsico-to-acquire-poppi",
+   "label": "PepsiCo, 2025"
+  },
+  "added": "claude",
+  "status": "proposed"
+ },
+ {
+  "id": "p2",
+  "concept": "leadership",
+  "title": "BYD passes Tesla",
+  "text": "In 2025 BYD sold about 2.25 million pure electric cars to Tesla's 1.64 million. An early lead did not keep Tesla ahead.",
+  "source": {
+   "type": "claude",
+   "url": "https://electrek.co/2026/01/02/byd-crushes-tesla-all-electric-sales-for-2025-",
+   "label": "Electrek, 2026"
+  },
+  "added": "claude",
+  "status": "proposed"
+ },
+ {
+  "id": "p3",
+  "concept": "heritage",
+  "title": "Cracker Barrel keeps its old logo",
+  "text": "A plainer logo drew a backlash in August 2025, and the chain went back to the old one within about a week.",
+  "source": {
+   "type": "claude",
+   "url": "https://www.cbsnews.com/news/cracker-barrel-to-return-old-logo-after-backlash",
+   "label": "CBS News, 2025"
+  },
+  "added": "claude",
+  "status": "proposed"
+ },
+ {
+  "id": "p4",
+  "concept": "against",
+  "title": "Affinity goes free against Adobe",
+  "text": "In October 2025 Canva relaunched Affinity as one free app aimed at Photoshop and Illustrator. It follows the opening you saw in your email.",
+  "source": {
+   "type": "claude",
+   "url": "https://fastcompany.com/91426062/canvas-new-free-affinity-app-wants-to-sink-the-adobe-flagships",
+   "label": "Fast Company, 2025"
+  },
+  "added": "claude",
+  "status": "proposed"
+ },
+ {
+  "id": "b01-1",
+  "concept": "pull",
+  "title": "The two rooms",
+  "text": "Usage of 5% among those unaware against 25% among the aware gives the pull.",
+  "source": {
+   "type": "book",
+   "book": "01",
+   "page": 22
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b01-2",
+  "concept": "pull",
+  "title": "Two dentifrice brands",
+  "text": "Heavy spending by new brands pushed older shares down, whatever their ads.",
+  "source": {
+   "type": "book",
+   "book": "01",
+   "page": 20
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b01-3",
+  "concept": "focus",
+  "title": "Coolidge and the sermon",
+  "text": "Listeners take away very little from much talk.",
+  "source": {
+   "type": "book",
+   "book": "01",
+   "page": 50
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b01-4",
+  "concept": "pull",
+  "title": "Changed message, lost memory",
+  "text": "One advertiser dropped half the penetration it had paid for.",
+  "source": {
+   "type": "book",
+   "book": "01",
+   "page": 32
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b01-5",
+  "concept": "usp",
+  "title": "Listerine: stops halitosis",
+  "text": "A claim others could not take once it was owned.",
+  "source": {
+   "type": "book",
+   "book": "01",
+   "page": 73
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b01-6",
+  "concept": "usp",
+  "title": "George Washington Hill's tobacco claim",
+  "text": "A pre-empted claim can work as a uniqueness.",
+  "source": {
+   "type": "book",
+   "book": "01",
+   "page": 72
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b01-7",
+  "concept": "usp",
+  "title": "Clairol",
+  "text": "The full advertisement makes a larger proposition than its words.",
+  "source": {
+   "type": "book",
+   "book": "01",
+   "page": 84
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b01-8",
+  "concept": "usp",
+  "title": "Band-Aid and the egg",
+  "text": "A demonstration can carry the proposition.",
+  "source": {
+   "type": "book",
+   "book": "01",
+   "page": 85
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b01-9",
+  "concept": "focus",
+  "title": "Kool's second face",
+  "text": "The public saw something other than what the campaign meant.",
+  "source": {
+   "type": "book",
+   "book": "01",
+   "page": 103
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b01-10",
+  "concept": "focus",
+  "title": "Vampire video",
+  "text": "A charming presenter in changing dresses hid the message.",
+  "source": {
+   "type": "book",
+   "book": "01",
+   "page": 120
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b01-11",
+  "concept": "made",
+  "title": "A toothpaste with a decay inhibitor",
+  "text": "A few seconds showing the ingredient working changed the commercial.",
+  "source": {
+   "type": "book",
+   "book": "01",
+   "page": 128
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b01-12",
+  "concept": "usp",
+  "title": "Dodge and Chrysler campaigns",
+  "text": "The principles applied to cars and moved Dodge up the sales table.",
+  "source": {
+   "type": "book",
+   "book": "01",
+   "page": 152
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b02-13",
+  "concept": "mind",
+  "title": "Charles Lindbergh",
+  "text": "The first solo flyer of the Atlantic is remembered; the second is not.",
+  "source": {
+   "type": "book",
+   "book": "02",
+   "page": 27
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b02-14",
+  "concept": "first",
+  "title": "Kodak, Kleenex, Xerox, Hertz",
+  "text": "First into the mind is very hard to dislodge.",
+  "source": {
+   "type": "book",
+   "book": "02",
+   "page": 28
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b02-15",
+  "concept": "mind",
+  "title": "Michelob",
+  "text": "Not the first premium domestic beer, but first to take that place in the mind.",
+  "source": {
+   "type": "book",
+   "book": "02",
+   "page": 34
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b02-16",
+  "concept": "against",
+  "title": "Beck's against Lowenbrau",
+  "text": "Set itself against the German beer Americans already knew.",
+  "source": {
+   "type": "book",
+   "book": "02",
+   "page": 35
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b02-17",
+  "concept": "against",
+  "title": "Avis: only number two",
+  "text": "Took the position against Hertz and turned losses into profit.",
+  "source": {
+   "type": "book",
+   "book": "02",
+   "page": 41
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b02-18",
+  "concept": "against",
+  "title": "7-Up: the uncola",
+  "text": "Climbed onto the cola ladder as the alternative.",
+  "source": {
+   "type": "book",
+   "book": "02",
+   "page": 42
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b02-19",
+  "concept": "ladder",
+  "title": "Brands people can name",
+  "text": "Minds hold only a few names per category.",
+  "source": {
+   "type": "book",
+   "book": "02",
+   "page": 39
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b02-20",
+  "concept": "against",
+  "title": "RCA against IBM",
+  "text": "A head-on attack on the computer leader failed.",
+  "source": {
+   "type": "book",
+   "book": "02",
+   "page": 47
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b02-21",
+  "concept": "leadership",
+  "title": "Coca-Cola: the real thing",
+  "text": "A leader's strategy that makes all others imitations.",
+  "source": {
+   "type": "book",
+   "book": "02",
+   "page": 55
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b02-22",
+  "concept": "extension",
+  "title": "Procter & Gamble's separate brands",
+  "text": "New products get new names, not extensions.",
+  "source": {
+   "type": "book",
+   "book": "02",
+   "page": 58
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b02-23",
+  "concept": "hole",
+  "title": "Volkswagen: think small",
+  "text": "Stated the small-car position and challenged bigger-is-better.",
+  "source": {
+   "type": "book",
+   "book": "02",
+   "page": 63
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b02-24",
+  "concept": "hole",
+  "title": "Piaget and Michelob",
+  "text": "A high-price hole can be taken.",
+  "source": {
+   "type": "book",
+   "book": "02",
+   "page": 64
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b02-25",
+  "concept": "hole",
+  "title": "Charlie by Revlon",
+  "text": "A masculine-named perfume opened a new space.",
+  "source": {
+   "type": "book",
+   "book": "02",
+   "page": 66
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b02-26",
+  "concept": "reposition",
+  "title": "Tylenol against aspirin",
+  "text": "Raised aspirin's side effects and then offered itself.",
+  "source": {
+   "type": "book",
+   "book": "02",
+   "page": 71
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b02-27",
+  "concept": "reposition",
+  "title": "Stolichnaya",
+  "text": "Showed rival vodkas only sounded Russian.",
+  "source": {
+   "type": "book",
+   "book": "02",
+   "page": 72
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b02-28",
+  "concept": "reposition",
+  "title": "Scope against Listerine",
+  "text": "Attacked the leader's bad taste and took second place.",
+  "source": {
+   "type": "book",
+   "book": "02",
+   "page": 74
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b02-29",
+  "concept": "name",
+  "title": "Head & Shoulders, DieHard",
+  "text": "Names that begin to tell the benefit.",
+  "source": {
+   "type": "book",
+   "book": "02",
+   "page": 80
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b02-30",
+  "concept": "name",
+  "title": "Eastern Airlines",
+  "text": "A regional-sounding name limited a national airline.",
+  "source": {
+   "type": "book",
+   "book": "02",
+   "page": 87
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b02-31",
+  "concept": "name",
+  "title": "Goodyear gets Goodrich's credit",
+  "text": "Buyers gave Goodyear credit for Goodrich's tire.",
+  "source": {
+   "type": "book",
+   "book": "02",
+   "page": 89
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b02-32",
+  "concept": "name",
+  "title": "The fashion for initials",
+  "text": "RCA and others dropped names that carried meaning.",
+  "source": {
+   "type": "book",
+   "book": "02",
+   "page": 97
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b02-33",
+  "concept": "extension",
+  "title": "Xerox in computers",
+  "text": "Xerox means copier, not computer.",
+  "source": {
+   "type": "book",
+   "book": "02",
+   "page": 107
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b02-34",
+  "concept": "extension",
+  "title": "Protein 21",
+  "text": "Mennen's extensions blurred what the name stood for.",
+  "source": {
+   "type": "book",
+   "book": "02",
+   "page": 114
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b02-35",
+  "concept": "extension",
+  "title": "Bubble Yum against Life Savers",
+  "text": "A new name won where Life Savers gum did not.",
+  "source": {
+   "type": "book",
+   "book": "02",
+   "page": 116
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b02-36",
+  "concept": "extension",
+  "title": "The shopping-list test",
+  "text": "Write brand names on a list and see whether the right item comes back.",
+  "source": {
+   "type": "book",
+   "book": "02",
+   "page": 126
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b02-37",
+  "concept": "extension",
+  "title": "What is a Chevrolet?",
+  "text": "A name on everything stops meaning anything.",
+  "source": {
+   "type": "book",
+   "book": "02",
+   "page": 130
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b02-38",
+  "concept": "mind",
+  "title": "Sabena and Belgium",
+  "text": "The problem was the destination, not the airline.",
+  "source": {
+   "type": "book",
+   "book": "02",
+   "page": 146
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b02-39",
+  "concept": "against",
+  "title": "Milk Duds",
+  "text": "The long-lasting alternative to the candy bar.",
+  "source": {
+   "type": "book",
+   "book": "02",
+   "page": 159
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b02-40",
+  "concept": "against",
+  "title": "Mailgram",
+  "text": "Positioned against something already in the mind.",
+  "source": {
+   "type": "book",
+   "book": "02",
+   "page": 164
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b02-41",
+  "concept": "hole",
+  "title": "Long Island Trust",
+  "text": "Took the Long Island position against city banks.",
+  "source": {
+   "type": "book",
+   "book": "02",
+   "page": 171
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b02-42",
+  "concept": "mind",
+  "title": "Stowe",
+  "text": "Placed among the world's top ten ski resorts.",
+  "source": {
+   "type": "book",
+   "book": "02",
+   "page": 182
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b03-43",
+  "concept": "force",
+  "title": "The firefight arithmetic",
+  "text": "Nine against six ends with the larger side far ahead.",
+  "source": {
+   "type": "book",
+   "book": "03",
+   "page": 32
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b03-44",
+  "concept": "force",
+  "title": "IBM's computer war",
+  "text": "Sheer size beat rivals who hoped to field cleverer people.",
+  "source": {
+   "type": "book",
+   "book": "03",
+   "page": 37
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b03-45",
+  "concept": "defense",
+  "title": "Gillette attacks itself",
+  "text": "Kept replacing its own blades so rivals could not.",
+  "source": {
+   "type": "book",
+   "book": "03",
+   "page": 66
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b03-46",
+  "concept": "defense",
+  "title": "Good News against Bic",
+  "text": "A leader blocked a disposable rival by copying quickly.",
+  "source": {
+   "type": "book",
+   "book": "03",
+   "page": 67
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b03-47",
+  "concept": "defense",
+  "title": "Tylenol blocks Datril",
+  "text": "Cut price before the challenger's launch and crushed it.",
+  "source": {
+   "type": "book",
+   "book": "03",
+   "page": 71
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b03-48",
+  "concept": "offense",
+  "title": "Avis against Hertz",
+  "text": "The leader's size was turned into its weakness.",
+  "source": {
+   "type": "book",
+   "book": "03",
+   "page": 80
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b03-49",
+  "concept": "offense",
+  "title": "A proposal against Kodak",
+  "text": "Attack Kodak's ubiquity with film made and sold fresh.",
+  "source": {
+   "type": "book",
+   "book": "03",
+   "page": 85
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b03-50",
+  "concept": "offense",
+  "title": "Federal Express",
+  "text": "Succeeded after narrowing its attack.",
+  "source": {
+   "type": "book",
+   "book": "03",
+   "page": 87
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b03-51",
+  "concept": "flank",
+  "title": "Miller Lite",
+  "text": "First into light beer, and created the market.",
+  "source": {
+   "type": "book",
+   "book": "03",
+   "page": 94
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b03-52",
+  "concept": "flank",
+  "title": "Orville Redenbacher",
+  "text": "A much higher price opened a gourmet popcorn segment.",
+  "source": {
+   "type": "book",
+   "book": "03",
+   "page": 100
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b03-53",
+  "concept": "flank",
+  "title": "Prince racquet",
+  "text": "An oversize racquet that the market had not asked for.",
+  "source": {
+   "type": "book",
+   "book": "03",
+   "page": 103
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b03-54",
+  "concept": "flank",
+  "title": "L'eggs",
+  "text": "Flanked by distribution, through food and drug stores.",
+  "source": {
+   "type": "book",
+   "book": "03",
+   "page": 104
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b03-55",
+  "concept": "guerrilla",
+  "title": "Rolls-Royce stays small",
+  "text": "A segment a leader will not bother with can be held.",
+  "source": {
+   "type": "book",
+   "book": "03",
+   "page": 113
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b03-56",
+  "concept": "guerrilla",
+  "title": "Packard Clipper",
+  "text": "Behaving like the big company ended Packard's prestige.",
+  "source": {
+   "type": "book",
+   "book": "03",
+   "page": 114
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b03-57",
+  "concept": "guerrilla",
+  "title": "City business publications",
+  "text": "A local version of a national format.",
+  "source": {
+   "type": "book",
+   "book": "03",
+   "page": 118
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b03-58",
+  "concept": "offense",
+  "title": "Pepsi against Coke",
+  "text": "Attacked the bottle and then the age of the Coke drinker.",
+  "source": {
+   "type": "book",
+   "book": "03",
+   "page": 129
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b03-59",
+  "concept": "against",
+  "title": "7-Up the uncola",
+  "text": "The alternative to the colas.",
+  "source": {
+   "type": "book",
+   "book": "03",
+   "page": 137
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b03-60",
+  "concept": "extension",
+  "title": "Diet Coke and Tab",
+  "text": "The Coke name on a diet drink drained Tab.",
+  "source": {
+   "type": "book",
+   "book": "03",
+   "page": 142
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b03-61",
+  "concept": "defense",
+  "title": "New Coke",
+  "text": "The leader undercut its own position as the original.",
+  "source": {
+   "type": "book",
+   "book": "03",
+   "page": 143
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b03-62",
+  "concept": "flank",
+  "title": "Heineken",
+  "text": "Took the high-priced import position almost unopposed.",
+  "source": {
+   "type": "book",
+   "book": "03",
+   "page": 148
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b03-63",
+  "concept": "flank",
+  "title": "Michelob",
+  "text": "An American premium beer answered the imports.",
+  "source": {
+   "type": "book",
+   "book": "03",
+   "page": 152
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b03-64",
+  "concept": "extension",
+  "title": "Miller High Life and Lite",
+  "text": "One name could not serve two brands.",
+  "source": {
+   "type": "book",
+   "book": "03",
+   "page": 159
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b03-65",
+  "concept": "offense",
+  "title": "Burger King against McDonald's",
+  "text": "Attacked the leader's middle with a direct burger comparison.",
+  "source": {
+   "type": "book",
+   "book": "03",
+   "page": 172
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b03-66",
+  "concept": "flank",
+  "title": "Wendy's: where's the beef",
+  "text": "A bigger burger for adults.",
+  "source": {
+   "type": "book",
+   "book": "03",
+   "page": 174
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b03-67",
+  "concept": "guerrilla",
+  "title": "White Castle",
+  "text": "A small chain that outsells the leader store for store.",
+  "source": {
+   "type": "book",
+   "book": "03",
+   "page": 175
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b03-68",
+  "concept": "flank",
+  "title": "DEC minicomputer",
+  "text": "A classic flank of IBM with a smaller machine.",
+  "source": {
+   "type": "book",
+   "book": "03",
+   "page": 179
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b03-69",
+  "concept": "against",
+  "title": "IBM's personal computer",
+  "text": "The first business brand took the office while others hesitated.",
+  "source": {
+   "type": "book",
+   "book": "03",
+   "page": 184
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b04-70",
+  "concept": "bottomup",
+  "title": "Domino's home delivery",
+  "text": "A tactic nobody owned in the mind became the whole strategy.",
+  "source": {
+   "type": "book",
+   "book": "04",
+   "page": 26
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b04-71",
+  "concept": "bottomup",
+  "title": "Vicks and the night-time cold remedy",
+  "text": "A research finding led to the positioning.",
+  "source": {
+   "type": "book",
+   "book": "04",
+   "page": 24
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b04-72",
+  "concept": "bottomup",
+  "title": "Little Caesars two-for-one",
+  "text": "A continuing promotion became the company's direction.",
+  "source": {
+   "type": "book",
+   "book": "04",
+   "page": 119
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b04-73",
+  "concept": "bottomup",
+  "title": "Coors and light beer",
+  "text": "The company had a light beer before the market knew it.",
+  "source": {
+   "type": "book",
+   "book": "04",
+   "page": 42
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b04-74",
+  "concept": "trend",
+  "title": "Trends against fads",
+  "text": "Smoking's decline was slow and had a cause.",
+  "source": {
+   "type": "book",
+   "book": "04",
+   "page": 65
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b04-75",
+  "concept": "opposite",
+  "title": "Budget Gourmet reverses Lean Cuisine",
+  "text": "There is a market for the opposite view.",
+  "source": {
+   "type": "book",
+   "book": "04",
+   "page": 70
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b04-76",
+  "concept": "focus",
+  "title": "Haagen-Dazs shops",
+  "text": "Ice cream parlours struggled as the focus was lost.",
+  "source": {
+   "type": "book",
+   "book": "04",
+   "page": 75
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b04-77",
+  "concept": "focus",
+  "title": "Goodyear diversifies",
+  "text": "Buying into oil and gas took it out of focus.",
+  "source": {
+   "type": "book",
+   "book": "04",
+   "page": 92
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b04-78",
+  "concept": "focus",
+  "title": "Philadelphia cream cheese",
+  "text": "A specialist name holds most of its market.",
+  "source": {
+   "type": "book",
+   "book": "04",
+   "page": 87
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b04-79",
+  "concept": "extension",
+  "title": "Scott",
+  "text": "The name on many products began to mean little.",
+  "source": {
+   "type": "book",
+   "book": "04",
+   "page": 82
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b04-80",
+  "concept": "word",
+  "title": "Federal Express and Scotch tape",
+  "text": "Narrow focus made the brand name the generic word.",
+  "source": {
+   "type": "book",
+   "book": "04",
+   "page": 90
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b04-81",
+  "concept": "against",
+  "title": "BMW against Mercedes",
+  "text": "Took on the engineering leader with a different idea.",
+  "source": {
+   "type": "book",
+   "book": "04",
+   "page": 106
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b04-82",
+  "concept": "price",
+  "title": "A high price says something",
+  "text": "Low price on a luxury item signals a fake.",
+  "source": {
+   "type": "book",
+   "book": "04",
+   "page": 112
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b04-83",
+  "concept": "focus",
+  "title": "What is an Avon?",
+  "text": "Deciding between product and channel before planning.",
+  "source": {
+   "type": "book",
+   "book": "04",
+   "page": 135
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b04-84",
+  "concept": "name",
+  "title": "Western Union",
+  "text": "A nineteenth-century name in a changed world.",
+  "source": {
+   "type": "book",
+   "book": "04",
+   "page": 143
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b04-85",
+  "concept": "shift",
+  "title": "Marlboro changes audience",
+  "text": "Failed as a woman's cigarette and was relaunched to men.",
+  "source": {
+   "type": "book",
+   "book": "04",
+   "page": 152
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b04-86",
+  "concept": "shift",
+  "title": "Burger King: grow up",
+  "text": "Aim at the age group McDonald's does not own.",
+  "source": {
+   "type": "book",
+   "book": "04",
+   "page": 154
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b04-87",
+  "concept": "shift",
+  "title": "Touchstone Pictures",
+  "text": "Disney made adult films under a new label.",
+  "source": {
+   "type": "book",
+   "book": "04",
+   "page": 160
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b04-88",
+  "concept": "shift",
+  "title": "L'eggs and Hanes",
+  "text": "A new distribution channel with a separate brand.",
+  "source": {
+   "type": "book",
+   "book": "04",
+   "page": 162
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b04-89",
+  "concept": "shift",
+  "title": "Uniroyal tyres",
+  "text": "Stop fighting a war that cannot be won.",
+  "source": {
+   "type": "book",
+   "book": "04",
+   "page": 151
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b04-90",
+  "concept": "against",
+  "title": "Avis buttons",
+  "text": "A tactic is tested by how a rival would have to respond.",
+  "source": {
+   "type": "book",
+   "book": "04",
+   "page": 170
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b04-91",
+  "concept": "name",
+  "title": "Acura, not Honda",
+  "text": "A new name for the expensive car was a hard internal sale.",
+  "source": {
+   "type": "book",
+   "book": "04",
+   "page": 186
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b04-92",
+  "concept": "extension",
+  "title": "Cadillac Allante",
+  "text": "A high-priced car under a name that did not fit it.",
+  "source": {
+   "type": "book",
+   "book": "04",
+   "page": 187
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b05-93",
+  "concept": "horse",
+  "title": "Brian Epstein and the Beatles",
+  "text": "McCartney's success came through a manager he found.",
+  "source": {
+   "type": "book",
+   "book": "05",
+   "page": 37
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b05-94",
+  "concept": "horse",
+  "title": "Ray Kroc and the McDonalds",
+  "text": "The man who saw the potential rode the product.",
+  "source": {
+   "type": "book",
+   "book": "05",
+   "page": 56
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b05-95",
+  "concept": "horse",
+  "title": "Perrier",
+  "text": "A bottler of an existing water made the fortune.",
+  "source": {
+   "type": "book",
+   "book": "05",
+   "page": 58
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b05-96",
+  "concept": "horse",
+  "title": "Iacocca's Mustang",
+  "text": "Recognising another's work took him to the top.",
+  "source": {
+   "type": "book",
+   "book": "05",
+   "page": 55
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b05-97",
+  "concept": "horse",
+  "title": "Bill Gates and the Altair",
+  "text": "A basic program for the first personal computer.",
+  "source": {
+   "type": "book",
+   "book": "05",
+   "page": 98
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b05-98",
+  "concept": "horse",
+  "title": "Sony's Walkman",
+  "text": "A product horse spotted beside a tennis court.",
+  "source": {
+   "type": "book",
+   "book": "05",
+   "page": 122
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b05-99",
+  "concept": "horse",
+  "title": "Phil Knight and Japanese running shoes",
+  "text": "An imported idea built into a company.",
+  "source": {
+   "type": "book",
+   "book": "05",
+   "page": 133
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b05-100",
+  "concept": "horse",
+  "title": "Swanson and Boyer",
+  "text": "Genentech came from riding the right other person.",
+  "source": {
+   "type": "book",
+   "book": "05",
+   "page": 147
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b05-101",
+  "concept": "horse",
+  "title": "Hewlett and Packard",
+  "text": "The partner horse at its most successful.",
+  "source": {
+   "type": "book",
+   "book": "05",
+   "page": 64
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b05-102",
+  "concept": "horse",
+  "title": "Estee Lauder and Marriott",
+  "text": "Family businesses as a horse to ride.",
+  "source": {
+   "type": "book",
+   "book": "05",
+   "page": 181
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b05-103",
+  "concept": "publicity",
+  "title": "Zagat surveys",
+  "text": "A lawyer's side idea became a known guide.",
+  "source": {
+   "type": "book",
+   "book": "05",
+   "page": 45
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b05-104",
+  "concept": "publicity",
+  "title": "Swim With the Sharks",
+  "text": "A striking title helped make the book.",
+  "source": {
+   "type": "book",
+   "book": "05",
+   "page": 43
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b05-105",
+  "concept": "name",
+  "title": "Kiwi from Chinese gooseberry",
+  "text": "A rename that helped a fruit sell.",
+  "source": {
+   "type": "book",
+   "book": "05",
+   "page": 52
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b05-106",
+  "concept": "opposite",
+  "title": "Cosmetics for black women",
+  "text": "An unserved segment as an idea horse.",
+  "source": {
+   "type": "book",
+   "book": "05",
+   "page": 138
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b06-107",
+  "concept": "category",
+  "title": "Heineken: first imported beer",
+  "text": "Heineken made its name first among imports in America and stayed number one.",
+  "source": {
+   "type": "book",
+   "book": "06",
+   "page": 13
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b06-108",
+  "concept": "category",
+  "title": "Michelob: first premium domestic",
+  "text": "Anheuser-Busch opened a high-priced domestic beer category instead of copying an import.",
+  "source": {
+   "type": "book",
+   "book": "06",
+   "page": 20
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b06-109",
+  "concept": "category",
+  "title": "Amstel Light",
+  "text": "Became the leading imported light beer by opening that category.",
+  "source": {
+   "type": "book",
+   "book": "06",
+   "page": 20
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b06-110",
+  "concept": "category",
+  "title": "DEC: minicomputers",
+  "text": "IBM led in computers, so DEC led in a new kind, minicomputers.",
+  "source": {
+   "type": "book",
+   "book": "06",
+   "page": 21
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b06-111",
+  "concept": "category",
+  "title": "Dell: computers by phone",
+  "text": "Dell was first to sell computers by phone in a crowded market.",
+  "source": {
+   "type": "book",
+   "book": "06",
+   "page": 22
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b06-112",
+  "concept": "category",
+  "title": "Charles Schwab",
+  "text": "Not a better broker but the first discount broker.",
+  "source": {
+   "type": "book",
+   "book": "06",
+   "page": 22
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b06-113",
+  "concept": "mind",
+  "title": "Apple's simple name",
+  "text": "A short, memorable name helped Apple into minds ahead of rivals with awkward names.",
+  "source": {
+   "type": "book",
+   "book": "06",
+   "page": 26
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b06-114",
+  "concept": "mind",
+  "title": "Honda in Japan and America",
+  "text": "Seen in Japan as a motorcycle maker, so it sells fewer cars there than in the US.",
+  "source": {
+   "type": "book",
+   "book": "06",
+   "page": 31
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b06-115",
+  "concept": "mind",
+  "title": "New Coke",
+  "text": "Won taste tests but lost in the market to the original.",
+  "source": {
+   "type": "book",
+   "book": "06",
+   "page": 32
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b06-116",
+  "concept": "mind",
+  "title": "Audi's acceleration scare",
+  "text": "Sales collapsed on a perception that testers could not reproduce.",
+  "source": {
+   "type": "book",
+   "book": "06",
+   "page": 33
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b06-117",
+  "concept": "word",
+  "title": "Federal Express: overnight",
+  "text": "Narrowed to overnight delivery and owned the word.",
+  "source": {
+   "type": "book",
+   "book": "06",
+   "page": 36
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b06-118",
+  "concept": "word",
+  "title": "Heinz and Prego",
+  "text": "Heinz took slow to mean thick; Prego took thicker against Ragu.",
+  "source": {
+   "type": "book",
+   "book": "06",
+   "page": 37
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b06-119",
+  "concept": "word",
+  "title": "BMW: driving",
+  "text": "Lost ground when large sedans blurred the idea of driving, then returned to it.",
+  "source": {
+   "type": "book",
+   "book": "06",
+   "page": 41
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b06-120",
+  "concept": "word",
+  "title": "Nintendo takes what Atari left",
+  "text": "Atari walked away from video games and Nintendo took the position.",
+  "source": {
+   "type": "book",
+   "book": "06",
+   "page": 40
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b06-121",
+  "concept": "word",
+  "title": "Duracell: long-lasting",
+  "text": "Got there first, so Eveready's bunny could not take the idea.",
+  "source": {
+   "type": "book",
+   "book": "06",
+   "page": 45
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b06-122",
+  "concept": "word",
+  "title": "Burger King: fast",
+  "text": "Tried to take McDonald's word and failed.",
+  "source": {
+   "type": "book",
+   "book": "06",
+   "page": 46
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b06-123",
+  "concept": "against",
+  "title": "Avis is only No. 2",
+  "text": "Admitting its rung turned years of losses into profit.",
+  "source": {
+   "type": "book",
+   "book": "06",
+   "page": 48
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b06-124",
+  "concept": "against",
+  "title": "7-Up: the uncola",
+  "text": "Climbed onto the much bigger cola ladder as the alternative.",
+  "source": {
+   "type": "book",
+   "book": "06",
+   "page": 52
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b06-125",
+  "concept": "against",
+  "title": "Pepsi Generation",
+  "text": "Made Coke the old choice and itself the young one.",
+  "source": {
+   "type": "book",
+   "book": "06",
+   "page": 60
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b06-126",
+  "concept": "against",
+  "title": "Scope against Listerine",
+  "text": "Sold itself as the good-tasting one and hung medicine breath on the leader.",
+  "source": {
+   "type": "book",
+   "book": "06",
+   "page": 61
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b06-127",
+  "concept": "against",
+  "title": "Stolichnaya",
+  "text": "Presented American vodkas as imitators of the real Russian one.",
+  "source": {
+   "type": "book",
+   "book": "06",
+   "page": 62
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b06-128",
+  "concept": "divergence",
+  "title": "Computers keep splitting",
+  "text": "One category became mainframes, minis, workstations, PCs and more.",
+  "source": {
+   "type": "book",
+   "book": "06",
+   "page": 66
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b06-129",
+  "concept": "divergence",
+  "title": "Honda launches Acura",
+  "text": "A new name for the luxury category, with its own dealers.",
+  "source": {
+   "type": "book",
+   "book": "06",
+   "page": 70
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b06-130",
+  "concept": "extension",
+  "title": "Volkswagen in America",
+  "text": "Stretched from small cars to everything and lost most of its share.",
+  "source": {
+   "type": "book",
+   "book": "06",
+   "page": 69
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b06-131",
+  "concept": "extension",
+  "title": "Miller High Life and Lite",
+  "text": "Sales rose at first, then the parent brand fell for years.",
+  "source": {
+   "type": "book",
+   "book": "06",
+   "page": 75
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b06-132",
+  "concept": "extension",
+  "title": "A-1 poultry sauce",
+  "text": "The name meant steak sauce, so the poultry version failed.",
+  "source": {
+   "type": "book",
+   "book": "06",
+   "page": 80
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b06-133",
+  "concept": "extension",
+  "title": "IBM in everything",
+  "text": "Spread across many products and began losing money.",
+  "source": {
+   "type": "book",
+   "book": "06",
+   "page": 78
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b06-134",
+  "concept": "focus",
+  "title": "Toys \"R\" Us",
+  "text": "Dropped other lines for toys and became a large, profitable specialist.",
+  "source": {
+   "type": "book",
+   "book": "06",
+   "page": 89
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b06-135",
+  "concept": "focus",
+  "title": "Marlboro's cowboy",
+  "text": "Aimed at one kind of man and sold to everyone.",
+  "source": {
+   "type": "book",
+   "book": "06",
+   "page": 91
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b06-136",
+  "concept": "focus",
+  "title": "White Castle",
+  "text": "Never changed its position.",
+  "source": {
+   "type": "book",
+   "book": "06",
+   "page": 92
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b06-137",
+  "concept": "opposite",
+  "title": "Gillette Good News",
+  "text": "Took the disposable attribute seriously instead of laughing at it.",
+  "source": {
+   "type": "book",
+   "book": "06",
+   "page": 95
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b06-138",
+  "concept": "candor",
+  "title": "Listerine: the taste you hate",
+  "text": "Admitted the bad taste to support the germ-killing claim.",
+  "source": {
+   "type": "book",
+   "book": "06",
+   "page": 100
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b06-139",
+  "concept": "candor",
+  "title": "Smucker's name",
+  "text": "Joked about its own name and led jams and jellies.",
+  "source": {
+   "type": "book",
+   "book": "06",
+   "page": 98
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b06-140",
+  "concept": "trend",
+  "title": "Domino's home delivery",
+  "text": "A short-term angle built into a long-term direction.",
+  "source": {
+   "type": "book",
+   "book": "06",
+   "page": 109
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b06-141",
+  "concept": "trend",
+  "title": "Healthy Choice",
+  "text": "A simple name riding the health trend before being over-extended.",
+  "source": {
+   "type": "book",
+   "book": "06",
+   "page": 110
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b06-142",
+  "concept": "trend",
+  "title": "Barbie against Ninja Turtles",
+  "text": "Restraint made a lasting trend; over-merchandising made a short fad.",
+  "source": {
+   "type": "book",
+   "book": "06",
+   "page": 131
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b07-143",
+  "concept": "mind",
+  "title": "The rule of seven",
+  "text": "Only a few names per category stay in memory, such as the car rental firms.",
+  "source": {
+   "type": "book",
+   "book": "07",
+   "page": 2
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b07-144",
+  "concept": "mind",
+  "title": "Western Union",
+  "text": "Years of effort did not move its old telegraph image.",
+  "source": {
+   "type": "book",
+   "book": "07",
+   "page": 5
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b07-145",
+  "concept": "mind",
+  "title": "New Coke",
+  "text": "Money spent to change minds about the Real Thing failed.",
+  "source": {
+   "type": "book",
+   "book": "07",
+   "page": 5
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b07-146",
+  "concept": "extension",
+  "title": "Which Bud?",
+  "text": "Variants made the slogan's meaning unclear.",
+  "source": {
+   "type": "book",
+   "book": "07",
+   "page": 6
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b07-147",
+  "concept": "reposition",
+  "title": "General Motors price ladder",
+  "text": "A once clear ladder of brands lost its separation.",
+  "source": {
+   "type": "book",
+   "book": "07",
+   "page": 7
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b07-148",
+  "concept": "reposition",
+  "title": "Lotus",
+  "text": "A spreadsheet company looked for a new focus.",
+  "source": {
+   "type": "book",
+   "book": "07",
+   "page": 8
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b07-149",
+  "concept": "focus",
+  "title": "Carvel",
+  "text": "Line extension lost the soft ice cream chain its focus.",
+  "source": {
+   "type": "book",
+   "book": "07",
+   "page": 9
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b07-150",
+  "concept": "reposition",
+  "title": "KPMG",
+  "text": "A firm lumped with its rivals looked for its own idea.",
+  "source": {
+   "type": "book",
+   "book": "07",
+   "page": 10
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b07-151",
+  "concept": "reposition",
+  "title": "Weicker and Lieberman",
+  "text": "The challenger reframed a well-known incumbent.",
+  "source": {
+   "type": "book",
+   "book": "07",
+   "page": 11
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b07-152",
+  "concept": "siblings",
+  "title": "Repsol",
+  "text": "A new corporate brand and several inherited brands needed separate roles.",
+  "source": {
+   "type": "book",
+   "book": "07",
+   "page": 13
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b07-153",
+  "concept": "name",
+  "title": "Apple Bank",
+  "text": "A new name freed Harlem Savings Bank to expand.",
+  "source": {
+   "type": "book",
+   "book": "07",
+   "page": 16
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b07-154",
+  "concept": "name",
+  "title": "All-initial names",
+  "text": "Initials give the mind nothing to hold.",
+  "source": {
+   "type": "book",
+   "book": "07",
+   "page": 15
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b07-155",
+  "concept": "category",
+  "title": "Newton",
+  "text": "It never said in simple words what it was.",
+  "source": {
+   "type": "book",
+   "book": "07",
+   "page": 17
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b07-156",
+  "concept": "leadership",
+  "title": "Coca-Cola's Real Thing",
+  "text": "The obvious position, often drifted from.",
+  "source": {
+   "type": "book",
+   "book": "07",
+   "page": 20
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b07-157",
+  "concept": "publicity",
+  "title": "Editorial beats ads",
+  "text": "News about a product is read far more than advertising.",
+  "source": {
+   "type": "book",
+   "book": "07",
+   "page": 19
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b08-158",
+  "concept": "extension",
+  "title": "Chevrolet",
+  "text": "A name on many cars lost share to Ford.",
+  "source": {
+   "type": "book",
+   "book": "08",
+   "page": 15
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b08-159",
+  "concept": "extension",
+  "title": "American Express cards",
+  "text": "Many new cards, falling share.",
+  "source": {
+   "type": "book",
+   "book": "08",
+   "page": 17
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b08-160",
+  "concept": "focus",
+  "title": "Starbucks",
+  "text": "A coffee shop narrowed to coffee.",
+  "source": {
+   "type": "book",
+   "book": "08",
+   "page": 23
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b08-161",
+  "concept": "focus",
+  "title": "Toys \"R\" Us",
+  "text": "Narrowed a children's store to toys.",
+  "source": {
+   "type": "book",
+   "book": "08",
+   "page": 26
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b08-162",
+  "concept": "publicity",
+  "title": "The Body Shop",
+  "text": "Built by press coverage with virtually no advertising.",
+  "source": {
+   "type": "book",
+   "book": "08",
+   "page": 32
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b08-163",
+  "concept": "leadership",
+  "title": "Heinz",
+  "text": "Most people believe the leader makes the best.",
+  "source": {
+   "type": "book",
+   "book": "08",
+   "page": 42
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b08-164",
+  "concept": "word",
+  "title": "Volvo and Mercedes",
+  "text": "Safety for one, prestige for the other.",
+  "source": {
+   "type": "book",
+   "book": "08",
+   "page": 46
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b08-165",
+  "concept": "word",
+  "title": "Federal Express: overnight",
+  "text": "Owning overnight built the category.",
+  "source": {
+   "type": "book",
+   "book": "08",
+   "page": 44
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b08-166",
+  "concept": "heritage",
+  "title": "Coca-Cola: the real thing",
+  "text": "Credentials that make all else imitation.",
+  "source": {
+   "type": "book",
+   "book": "08",
+   "page": 55
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b08-167",
+  "concept": "leadership",
+  "title": "ACT and Datastream",
+  "text": "Leadership of a small category is still a credential.",
+  "source": {
+   "type": "book",
+   "book": "08",
+   "page": 59
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b08-168",
+  "concept": "quality",
+  "title": "Rolex against Timex",
+  "text": "Perceived quality matters more than timekeeping.",
+  "source": {
+   "type": "book",
+   "book": "08",
+   "page": 63
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b08-169",
+  "concept": "category",
+  "title": "EatZi's meal market",
+  "text": "A new category that the leader should promote.",
+  "source": {
+   "type": "book",
+   "book": "08",
+   "page": 70
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b08-170",
+  "concept": "name",
+  "title": "Xerox",
+  "text": "A short distinct name outlasts the original product difference.",
+  "source": {
+   "type": "book",
+   "book": "08",
+   "page": 80
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b08-171",
+  "concept": "extension",
+  "title": "Miller High Life",
+  "text": "Line extensions stopped its rise toward Budweiser.",
+  "source": {
+   "type": "book",
+   "book": "08",
+   "page": 84
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b08-172",
+  "concept": "extension",
+  "title": "Bayer Select",
+  "text": "The extension sold little and Bayer aspirin fell.",
+  "source": {
+   "type": "book",
+   "book": "08",
+   "page": 92
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b08-173",
+  "concept": "category",
+  "title": "Coke needed Pepsi",
+  "text": "A rival helps build the category.",
+  "source": {
+   "type": "book",
+   "book": "08",
+   "page": 96
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b08-174",
+  "concept": "category",
+  "title": "Planet Hollywood by Hard Rock",
+  "text": "A good site is beside the rival.",
+  "source": {
+   "type": "book",
+   "book": "08",
+   "page": 100
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b08-175",
+  "concept": "name",
+  "title": "Blockbuster, not General Video",
+  "text": "A distinctive name beats a generic one.",
+  "source": {
+   "type": "book",
+   "book": "08",
+   "page": 102
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b08-176",
+  "concept": "extension",
+  "title": "Holiday Inn Crowne Plaza",
+  "text": "The hotel did better once the parent name went.",
+  "source": {
+   "type": "book",
+   "book": "08",
+   "page": 121
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b08-177",
+  "concept": "name",
+  "title": "Acura from Honda",
+  "text": "A new brand for the expensive car.",
+  "source": {
+   "type": "book",
+   "book": "08",
+   "page": 124
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b08-178",
+  "concept": "siblings",
+  "title": "Wrigley's gums",
+  "text": "Separate brands, each with one identity.",
+  "source": {
+   "type": "book",
+   "book": "08",
+   "page": 127
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b08-179",
+  "concept": "identity",
+  "title": "Tiffany blue",
+  "text": "One colour reinforces the name.",
+  "source": {
+   "type": "book",
+   "book": "08",
+   "page": 140
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b08-180",
+  "concept": "identity",
+  "title": "Avis picks red",
+  "text": "The second brand took the opposite colour.",
+  "source": {
+   "type": "book",
+   "book": "08",
+   "page": 144
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b08-181",
+  "concept": "places",
+  "title": "Heineken abroad",
+  "text": "The first beer with a global strategy.",
+  "source": {
+   "type": "book",
+   "book": "08",
+   "page": 152
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b08-182",
+  "concept": "places",
+  "title": "Corona Extra",
+  "text": "Travelled with the boom in Mexican food.",
+  "source": {
+   "type": "book",
+   "book": "08",
+   "page": 153
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b08-183",
+  "concept": "focus",
+  "title": "Little Caesars",
+  "text": "Lost consistency and lost its identity.",
+  "source": {
+   "type": "book",
+   "book": "08",
+   "page": 162
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b08-184",
+  "concept": "focus",
+  "title": "Intel drops memory chips",
+  "text": "A change that made sense for a weak brand position.",
+  "source": {
+   "type": "book",
+   "book": "08",
+   "page": 166
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b08-185",
+  "concept": "mortality",
+  "title": "Kodak and digital",
+  "text": "Put the film name on digital instead of launching a new brand.",
+  "source": {
+   "type": "book",
+   "book": "08",
+   "page": 175
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b08-186",
+  "concept": "word",
+  "title": "Volvo: safe car",
+  "text": "One brand stands for safety.",
+  "source": {
+   "type": "book",
+   "book": "08",
+   "page": 176
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b09-187",
+  "concept": "divergence",
+  "title": "ESPN",
+  "text": "A sports channel split off from general television.",
+  "source": {
+   "type": "book",
+   "book": "09",
+   "page": 21
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b09-188",
+  "concept": "divergence",
+  "title": "Computers",
+  "text": "Mainframe, then minicomputer and personal computer, each with new leaders.",
+  "source": {
+   "type": "book",
+   "book": "09",
+   "page": 24
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b09-189",
+  "concept": "divergence",
+  "title": "Pizza chains",
+  "text": "Pizza Hut's success was followed by more specialised chains.",
+  "source": {
+   "type": "book",
+   "book": "09",
+   "page": 133
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b09-190",
+  "concept": "divergence",
+  "title": "Department store departments",
+  "text": "Single departments became specialist chains.",
+  "source": {
+   "type": "book",
+   "book": "09",
+   "page": 136
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b09-191",
+  "concept": "divergence",
+  "title": "Beverages",
+  "text": "Water and soft drinks branched into many named kinds.",
+  "source": {
+   "type": "book",
+   "book": "09",
+   "page": 148
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b09-192",
+  "concept": "category",
+  "title": "Lite beer against Gablinger's",
+  "text": "The category name won where a person's name failed.",
+  "source": {
+   "type": "book",
+   "book": "09",
+   "page": 15
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b09-193",
+  "concept": "category",
+  "title": "Red Bull",
+  "text": "The first energy drink built a category and led it.",
+  "source": {
+   "type": "book",
+   "book": "09",
+   "page": 238
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b09-194",
+  "concept": "name",
+  "title": "Zima",
+  "text": "A hard-to-explain category left the brand stranded.",
+  "source": {
+   "type": "book",
+   "book": "09",
+   "page": 238
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b09-195",
+  "concept": "name",
+  "title": "Motorola against Nokia",
+  "text": "A name standing for many things lost to one meaning a cellphone.",
+  "source": {
+   "type": "book",
+   "book": "09",
+   "page": 31
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b09-196",
+  "concept": "focus",
+  "title": "Marlboro",
+  "text": "A cigarette made clearly masculine went on to lead the whole market.",
+  "source": {
+   "type": "book",
+   "book": "09",
+   "page": 32
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b09-197",
+  "concept": "opposite",
+  "title": "Lowe's",
+  "text": "The number two did the home warehouse differently.",
+  "source": {
+   "type": "book",
+   "book": "09",
+   "page": 202
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b09-198",
+  "concept": "opposite",
+  "title": "Dell",
+  "text": "It sold direct, unlike the leaders.",
+  "source": {
+   "type": "book",
+   "book": "09",
+   "page": 301
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b09-199",
+  "concept": "opposite",
+  "title": "Reebok",
+  "text": "A strong second by doing it differently.",
+  "source": {
+   "type": "book",
+   "book": "09",
+   "page": 203
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b09-200",
+  "concept": "siblings",
+  "title": "Spinning off Lexus, Dockers, DeWalt",
+  "text": "Separate branches can stand alone.",
+  "source": {
+   "type": "book",
+   "book": "09",
+   "page": 235
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b09-201",
+  "concept": "extension",
+  "title": "Xerox computers and Kleenex",
+  "text": "Stretching a category name into other goods failed.",
+  "source": {
+   "type": "book",
+   "book": "09",
+   "page": 252
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b09-202",
+  "concept": "publicity",
+  "title": "Viagra",
+  "text": "A news-driven launch worked where an ad claim would not have.",
+  "source": {
+   "type": "book",
+   "book": "09",
+   "page": 282
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b09-203",
+  "concept": "publicity",
+  "title": "Segway",
+  "text": "Heavy advance hype before the product was on sale.",
+  "source": {
+   "type": "book",
+   "book": "09",
+   "page": 287
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b09-204",
+  "concept": "first",
+  "title": "Gore-Tex, Heineken, Hoover",
+  "text": "Firsts that stayed leaders.",
+  "source": {
+   "type": "book",
+   "book": "09",
+   "page": 180
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b10-205",
+  "concept": "mind",
+  "title": "Seven-digit limits",
+  "text": "Lists of seven show how little the mind holds.",
+  "source": {
+   "type": "book",
+   "book": "10",
+   "page": 33
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b10-206",
+  "concept": "extension",
+  "title": "Scott tissue",
+  "text": "Stretching the name across products blurred what Scott meant.",
+  "source": {
+   "type": "book",
+   "book": "10",
+   "page": 49
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b10-207",
+  "concept": "extension",
+  "title": "Mazola to Fleischmann",
+  "text": "The specialist margarine took the idea the stretched brand followed.",
+  "source": {
+   "type": "book",
+   "book": "10",
+   "page": 50
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b10-208",
+  "concept": "heritage",
+  "title": "Glenlivet",
+  "text": "The first licensed distillery presents itself as the father of Scotch.",
+  "source": {
+   "type": "book",
+   "book": "10",
+   "page": 44
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b10-209",
+  "concept": "heritage",
+  "title": "Tabasco",
+  "text": "An old sauce kept up to date for new generations.",
+  "source": {
+   "type": "book",
+   "book": "10",
+   "page": 65
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b10-210",
+  "concept": "leadership",
+  "title": "Fidelity's leadership line",
+  "text": "People believe a brand they see as the leader.",
+  "source": {
+   "type": "book",
+   "book": "10",
+   "page": 61
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b10-211",
+  "concept": "leadership",
+  "title": "Lenzing",
+  "text": "Not the sales leader, but the leader in its fibre technology.",
+  "source": {
+   "type": "book",
+   "book": "10",
+   "page": 62
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b10-212",
+  "concept": "made",
+  "title": "Sony Trinitron",
+  "text": "A named piece of technology set the product apart.",
+  "source": {
+   "type": "book",
+   "book": "10",
+   "page": 68
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b10-213",
+  "concept": "made",
+  "title": "Fresh-packed tomato sauce",
+  "text": "A process without concentration became the difference.",
+  "source": {
+   "type": "book",
+   "book": "10",
+   "page": 69
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b10-214",
+  "concept": "made",
+  "title": "Streit's matzo",
+  "text": "Made the old-fashioned way.",
+  "source": {
+   "type": "book",
+   "book": "10",
+   "page": 70
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b10-215",
+  "concept": "offense",
+  "title": "Papa John's",
+  "text": "It attacked Pizza Hut on ingredients.",
+  "source": {
+   "type": "book",
+   "book": "10",
+   "page": 84
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b10-216",
+  "concept": "offense",
+  "title": "AccuRay against Measurex",
+  "text": "A new scanning method attacked the leader's weak point.",
+  "source": {
+   "type": "book",
+   "book": "10",
+   "page": 85
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b10-217",
+  "concept": "defense",
+  "title": "Gillette against Bic",
+  "text": "The leader answered the disposable razor quickly.",
+  "source": {
+   "type": "book",
+   "book": "10",
+   "page": 83
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b10-218",
+  "concept": "guerrilla",
+  "title": "Michael Dell's start",
+  "text": "He avoided shop shelves where he could not compete.",
+  "source": {
+   "type": "book",
+   "book": "10",
+   "page": 86
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b10-219",
+  "concept": "focus",
+  "title": "Toys R Us",
+  "text": "Dropping other lines made it the specialist.",
+  "source": {
+   "type": "book",
+   "book": "10",
+   "page": 98
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b10-220",
+  "concept": "focus",
+  "title": "Federal Express: overnight",
+  "text": "Sacrificing its line let it own one word.",
+  "source": {
+   "type": "book",
+   "book": "10",
+   "page": 121
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b10-221",
+  "concept": "focus",
+  "title": "Southwest Airlines",
+  "text": "Kelleher turned down a move that would blur the airline.",
+  "source": {
+   "type": "book",
+   "book": "10",
+   "page": 138
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b10-222",
+  "concept": "word",
+  "title": "Toothpaste words",
+  "text": "Each brand preempted one benefit: cavities, whitening, breath.",
+  "source": {
+   "type": "book",
+   "book": "10",
+   "page": 120
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b11-223",
+  "concept": "usp",
+  "title": "Colgate and Lifebuoy",
+  "text": "Early claims such as cleaning breath or stopping odour won by being first to say them.",
+  "source": {
+   "type": "book",
+   "book": "11",
+   "page": 40
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b11-224",
+  "concept": "usp",
+  "title": "Hopkins and the brewery",
+  "text": "Claude Hopkins made a common cleaning step a point of difference by claiming it first.",
+  "source": {
+   "type": "book",
+   "book": "11",
+   "page": 40
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b11-225",
+  "concept": "service",
+  "title": "Zane's Cycles lifetime warranty",
+  "text": "One dealer made service a true difference.",
+  "source": {
+   "type": "book",
+   "book": "11",
+   "page": 51
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b11-226",
+  "concept": "focus",
+  "title": "American Airlines miles",
+  "text": "A loyalty scheme stopped differentiating once rivals copied it.",
+  "source": {
+   "type": "book",
+   "book": "11",
+   "page": 52
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b11-227",
+  "concept": "word",
+  "title": "Volvo: safety",
+  "text": "Volvo pioneered the safe car and risked blurring it with sporty models.",
+  "source": {
+   "type": "book",
+   "book": "11",
+   "page": 45
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b11-228",
+  "concept": "usp",
+  "title": "Gillette keeps upgrading",
+  "text": "A product difference kept alive by replacing its own razors.",
+  "source": {
+   "type": "book",
+   "book": "11",
+   "page": 44
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b11-229",
+  "concept": "price",
+  "title": "Southwest Airlines",
+  "text": "Low fares backed by a low-cost structure.",
+  "source": {
+   "type": "book",
+   "book": "11",
+   "page": 70
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b11-230",
+  "concept": "price",
+  "title": "Dell sold direct",
+  "text": "Price worked because going direct gave a cost advantage.",
+  "source": {
+   "type": "book",
+   "book": "11",
+   "page": 71
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b11-231",
+  "concept": "word",
+  "title": "Heinz: ketchup",
+  "text": "Heinz went on from owning ketchup to owning slowness.",
+  "source": {
+   "type": "book",
+   "book": "11",
+   "page": 131
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b11-232",
+  "concept": "word",
+  "title": "Visa: everywhere",
+  "text": "Visa took the attribute of being accepted everywhere.",
+  "source": {
+   "type": "book",
+   "book": "11",
+   "page": 120
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b11-233",
+  "concept": "word",
+  "title": "Maker's Mark: handmade",
+  "text": "A small bourbon owned how it is made.",
+  "source": {
+   "type": "book",
+   "book": "11",
+   "page": 117
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b11-234",
+  "concept": "opposite",
+  "title": "Gillette Good News",
+  "text": "Took the disposable attribute seriously and led it.",
+  "source": {
+   "type": "book",
+   "book": "11",
+   "page": 120
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b11-235",
+  "concept": "first",
+  "title": "Coke: the real thing",
+  "text": "The original makes others look like copies.",
+  "source": {
+   "type": "book",
+   "book": "11",
+   "page": 108
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b11-236",
+  "concept": "first",
+  "title": "Oreo and Hydrox",
+  "text": "The follower, Oreo, overtook the pioneer.",
+  "source": {
+   "type": "book",
+   "book": "11",
+   "page": 111
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b11-237",
+  "concept": "leadership",
+  "title": "Hertz",
+  "text": "Has kept a leadership story fresh for decades.",
+  "source": {
+   "type": "book",
+   "book": "11",
+   "page": 133
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b11-238",
+  "concept": "leadership",
+  "title": "Brahma against Antarctica",
+  "text": "The number two in Brazil claimed leadership in its advertising.",
+  "source": {
+   "type": "book",
+   "book": "11",
+   "page": 132
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b11-239",
+  "concept": "heritage",
+  "title": "Steinway and Cross",
+  "text": "Long history used as proof of quality.",
+  "source": {
+   "type": "book",
+   "book": "11",
+   "page": 140
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b11-240",
+  "concept": "heritage",
+  "title": "Stolichnaya",
+  "text": "Turned rivals' heritage against them by being actually Russian.",
+  "source": {
+   "type": "book",
+   "book": "11",
+   "page": 145
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b11-241",
+  "concept": "heritage",
+  "title": "Countries own products",
+  "text": "Where you come from can support or undermine a claim.",
+  "source": {
+   "type": "book",
+   "book": "11",
+   "page": 144
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b11-242",
+  "concept": "focus",
+  "title": "Toys \"R\" Us and the specialists",
+  "text": "Retail winners tend to be specialists.",
+  "source": {
+   "type": "book",
+   "book": "11",
+   "page": 153
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b11-243",
+  "concept": "focus",
+  "title": "Subaru: all-wheel drive",
+  "text": "Recovered by deciding what it was good at.",
+  "source": {
+   "type": "book",
+   "book": "11",
+   "page": 156
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b11-244",
+  "concept": "preference",
+  "title": "Tylenol: hospitals prefer it",
+  "text": "Borrowed preference made the leading pain reliever.",
+  "source": {
+   "type": "book",
+   "book": "11",
+   "page": 159
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b11-245",
+  "concept": "preference",
+  "title": "Becker beer in Chile",
+  "text": "A preference claim for a quality brand.",
+  "source": {
+   "type": "book",
+   "book": "11",
+   "page": 160
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b11-246",
+  "concept": "preference",
+  "title": "Nike: what athletes wear",
+  "text": "Its real difference is who wears it, more than its slogan.",
+  "source": {
+   "type": "book",
+   "book": "11",
+   "page": 66
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b11-247",
+  "concept": "made",
+  "title": "Papa John's sauce",
+  "text": "The way the ingredient is made carried the difference.",
+  "source": {
+   "type": "book",
+   "book": "11",
+   "page": 173
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b11-248",
+  "concept": "made",
+  "title": "Sony's technology name",
+  "text": "Naming a component makes buyers think it matters.",
+  "source": {
+   "type": "book",
+   "book": "11",
+   "page": 169
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b11-249",
+  "concept": "latest",
+  "title": "Zantac to Prilosec",
+  "text": "Next generations took over the ulcer drug market.",
+  "source": {
+   "type": "book",
+   "book": "11",
+   "page": 182
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b11-250",
+  "concept": "extension",
+  "title": "Miller keeps adding",
+  "text": "Each new Miller brand weakened the total.",
+  "source": {
+   "type": "book",
+   "book": "11",
+   "page": 205
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b11-251",
+  "concept": "extension",
+  "title": "ESPN everywhere",
+  "text": "The authors question a long list of extensions.",
+  "source": {
+   "type": "book",
+   "book": "11",
+   "page": 197
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b11-252",
+  "concept": "places",
+  "title": "Corona abroad",
+  "text": "Cheap at home in Mexico, upscale in the United States.",
+  "source": {
+   "type": "book",
+   "book": "11",
+   "page": 218
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b11-253",
+  "concept": "places",
+  "title": "McDonald's in India",
+  "text": "The menu changed to suit local taste.",
+  "source": {
+   "type": "book",
+   "book": "11",
+   "page": 217
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b11-254",
+  "concept": "extension",
+  "title": "General Motors prices alike",
+  "text": "Brands priced and styled alike lost their difference.",
+  "source": {
+   "type": "book",
+   "book": "11",
+   "page": 221
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b11-255",
+  "concept": "word",
+  "title": "BMW: driving",
+  "text": "BMW preempted driving and carried it into online films.",
+  "source": {
+   "type": "book",
+   "book": "11",
+   "page": 236
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b12-256",
+  "concept": "mind",
+  "title": "Honda's motorcycle past",
+  "text": "In Japan the car was seen through the maker's motorcycles.",
+  "source": {
+   "type": "book",
+   "book": "12",
+   "page": 158
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b12-257",
+  "concept": "against",
+  "title": "Tylenol and Stolichnaya",
+  "text": "Each gained by reframing the established alternative.",
+  "source": {
+   "type": "book",
+   "book": "12",
+   "page": 113
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b12-258",
+  "concept": "against",
+  "title": "Ban naming rivals",
+  "text": "An ad that listed competitors showed the wrong way to compare.",
+  "source": {
+   "type": "book",
+   "book": "12",
+   "page": 114
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b12-259",
+  "concept": "opposite",
+  "title": "Exploit the rival's weakness",
+  "text": "When a competitor owns one thing, be known for another.",
+  "source": {
+   "type": "book",
+   "book": "12",
+   "page": 115
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b12-260",
+  "concept": "offense",
+  "title": "Avis tries harder",
+  "text": "The leader can quickly remove a claimed advantage.",
+  "source": {
+   "type": "book",
+   "book": "12",
+   "page": 116
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b12-261",
+  "concept": "leadership",
+  "title": "Hertz",
+  "text": "Its strength is being seen as the leader.",
+  "source": {
+   "type": "book",
+   "book": "12",
+   "page": 129
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b12-262",
+  "concept": "leadership",
+  "title": "Porsche 911",
+  "text": "Performance leadership shown by one famous car.",
+  "source": {
+   "type": "book",
+   "book": "12",
+   "page": 129
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b12-263",
+  "concept": "focus",
+  "title": "Volkswagen Phaeton",
+  "text": "An expensive car ignored what the name stood for.",
+  "source": {
+   "type": "book",
+   "book": "12",
+   "page": 77
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b12-264",
+  "concept": "extension",
+  "title": "Cadillac Allante",
+  "text": "Going upmarket from a lower perception did not work.",
+  "source": {
+   "type": "book",
+   "book": "12",
+   "page": 154
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b12-265",
+  "concept": "extension",
+  "title": "Leinenkugel's and beer variants",
+  "text": "Too many versions leave drinkers confused.",
+  "source": {
+   "type": "book",
+   "book": "12",
+   "page": 183
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b12-266",
+  "concept": "word",
+  "title": "Toyota and reliability",
+  "text": "The word was taken before others could claim it.",
+  "source": {
+   "type": "book",
+   "book": "12",
+   "page": 144
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b12-267",
+  "concept": "against",
+  "title": "Coke's Real Thing",
+  "text": "The one idea that used what only Coke had.",
+  "source": {
+   "type": "book",
+   "book": "12",
+   "page": 162
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b12-268",
+  "concept": "candor",
+  "title": "Seagram and other mission statements",
+  "text": "Long grand statements say little.",
+  "source": {
+   "type": "book",
+   "book": "12",
+   "page": 126
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b12-269",
+  "concept": "siblings",
+  "title": "Lexus and Acura",
+  "text": "Separate names kept buyers from feeling they bought a dressed-up economy car.",
+  "source": {
+   "type": "book",
+   "book": "12",
+   "page": 174
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b12-270",
+  "concept": "focus",
+  "title": "Sears",
+  "text": "Home of favourite brands is offered as its obvious position.",
+  "source": {
+   "type": "book",
+   "book": "12",
+   "page": 196
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b12-271",
+  "concept": "made",
+  "title": "Rolex",
+  "text": "An expensive product needs its reason, such as how long it takes to build.",
+  "source": {
+   "type": "book",
+   "book": "12",
+   "page": 185
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b13-272",
+  "concept": "mind",
+  "title": "Mercedes reliability",
+  "text": "Sales stayed ahead despite poor reliability ratings, because perception held.",
+  "source": {
+   "type": "book",
+   "book": "13",
+   "page": 42
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b13-273",
+  "concept": "mind",
+  "title": "Coke and Pepsi taste tests",
+  "text": "Blind tasters pick Pepsi, yet drinkers who see the brand pick Coke.",
+  "source": {
+   "type": "book",
+   "book": "13",
+   "page": 60
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b13-274",
+  "concept": "focus",
+  "title": "Southwest's one aircraft",
+  "text": "A single rabbit lets the airline run one type of plane.",
+  "source": {
+   "type": "book",
+   "book": "13",
+   "page": 87
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b13-275",
+  "concept": "focus",
+  "title": "Motorola chasing rabbits",
+  "text": "Spreading into many businesses weakened the whole.",
+  "source": {
+   "type": "book",
+   "book": "13",
+   "page": 83
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b13-276",
+  "concept": "first",
+  "title": "iPod against the first mover",
+  "text": "An earlier, larger player lost to the one that reached the mind.",
+  "source": {
+   "type": "book",
+   "book": "13",
+   "page": 95
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b13-277",
+  "concept": "name",
+  "title": "Simple names",
+  "text": "Short names such as energy drink suit a new category.",
+  "source": {
+   "type": "book",
+   "book": "13",
+   "page": 100
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b13-278",
+  "concept": "latest",
+  "title": "Red Bull's slow start",
+  "text": "A new category built with publicity over years.",
+  "source": {
+   "type": "book",
+   "book": "13",
+   "page": 112
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b13-279",
+  "concept": "extension",
+  "title": "What's a Hilton?",
+  "text": "A name on many kinds of hotel loses meaning.",
+  "source": {
+   "type": "book",
+   "book": "13",
+   "page": 125
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b13-280",
+  "concept": "word",
+  "title": "Volvo is safety",
+  "text": "One attribute leads the buyer to infer others.",
+  "source": {
+   "type": "book",
+   "book": "13",
+   "page": 130
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b13-281",
+  "concept": "siblings",
+  "title": "DeWalt",
+  "text": "A second brand served professionals where Black & Decker could not.",
+  "source": {
+   "type": "book",
+   "book": "13",
+   "page": 154
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b13-282",
+  "concept": "siblings",
+  "title": "Nescaf\u00e9 Taster's Choice",
+  "text": "Double branding saddles a successful name.",
+  "source": {
+   "type": "book",
+   "book": "13",
+   "page": 181
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b13-283",
+  "concept": "category",
+  "title": "Miller Lite against Bud Light",
+  "text": "The leader brand took the light beer war.",
+  "source": {
+   "type": "book",
+   "book": "13",
+   "page": 204
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b13-284",
+  "concept": "opposite",
+  "title": "Monster against Red Bull",
+  "text": "A much bigger can made it the opposite.",
+  "source": {
+   "type": "book",
+   "book": "13",
+   "page": 232
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b13-285",
+  "concept": "heritage",
+  "title": "Champagne",
+  "text": "A place name that owns sparkling wine in the mind.",
+  "source": {
+   "type": "book",
+   "book": "13",
+   "page": 238
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b13-286",
+  "concept": "opposite",
+  "title": "Pepsi Generation",
+  "text": "Pepsi became the opposite of the real thing.",
+  "source": {
+   "type": "book",
+   "book": "13",
+   "page": 234
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b13-287",
+  "concept": "price",
+  "title": "Coupons",
+  "text": "Constant discounts train buyers to wait.",
+  "source": {
+   "type": "book",
+   "book": "13",
+   "page": 227
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b13-288",
+  "concept": "extension",
+  "title": "Playboy",
+  "text": "Stretching into many ventures lost money.",
+  "source": {
+   "type": "book",
+   "book": "13",
+   "page": 264
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b13-289",
+  "concept": "siblings",
+  "title": "Grey Goose as an analogy",
+  "text": "Offer managers a case of a new high-end brand, not an abstraction.",
+  "source": {
+   "type": "book",
+   "book": "13",
+   "page": 289
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b14-290",
+  "concept": "against",
+  "title": "Scope against Listerine",
+  "text": "A bad taste negative set up a good tasting idea.",
+  "source": {
+   "type": "book",
+   "book": "14",
+   "page": 41
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b14-291",
+  "concept": "against",
+  "title": "Stolichnaya",
+  "text": "Real Russian vodka made other brands look borrowed.",
+  "source": {
+   "type": "book",
+   "book": "14",
+   "page": 48
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b14-292",
+  "concept": "against",
+  "title": "Jiu Long Zhai plum juice",
+  "text": "Unnatural is hung on the big competitor to set up the challenger.",
+  "source": {
+   "type": "book",
+   "book": "14",
+   "page": 54
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b14-293",
+  "concept": "opposite",
+  "title": "Spanish olive oil",
+  "text": "Italy was reframed as a user of Spain's oil.",
+  "source": {
+   "type": "book",
+   "book": "14",
+   "page": 51
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b14-294",
+  "concept": "name",
+  "title": "Global Impact",
+  "text": "A confusing charity name was replaced.",
+  "source": {
+   "type": "book",
+   "book": "14",
+   "page": 68
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b14-295",
+  "concept": "latest",
+  "title": "Seiko moves to quartz",
+  "text": "A maker evolved with the new technology.",
+  "source": {
+   "type": "book",
+   "book": "14",
+   "page": 78
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b14-296",
+  "concept": "heritage",
+  "title": "White Castle",
+  "text": "Staying the same kept it strong.",
+  "source": {
+   "type": "book",
+   "book": "14",
+   "page": 98
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b14-297",
+  "concept": "extension",
+  "title": "Charmin passes Scott",
+  "text": "The specialist took the lead from a stretched name.",
+  "source": {
+   "type": "book",
+   "book": "14",
+   "page": 107
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b14-298",
+  "concept": "reposition",
+  "title": "General Motors brands",
+  "text": "Give Chevrolet, Buick and the others separate jobs.",
+  "source": {
+   "type": "book",
+   "book": "14",
+   "page": 124
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b14-299",
+  "concept": "price",
+  "title": "Sam Bridge Nursery",
+  "text": "Service and value held customers against cheaper chains.",
+  "source": {
+   "type": "book",
+   "book": "14",
+   "page": 137
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b14-300",
+  "concept": "price",
+  "title": "Coach handbags",
+  "text": "A luxury maker faced pressure to sell cheaper.",
+  "source": {
+   "type": "book",
+   "book": "14",
+   "page": 141
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b14-301",
+  "concept": "price",
+  "title": "Price promotions",
+  "text": "Buyers accept cuts as normal and they add little.",
+  "source": {
+   "type": "book",
+   "book": "14",
+   "page": 146
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b14-302",
+  "concept": "reposition",
+  "title": "Mauritius as Cyber Island",
+  "text": "A country readjusted how business saw it.",
+  "source": {
+   "type": "book",
+   "book": "14",
+   "page": 159
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b14-303",
+  "concept": "reposition",
+  "title": "Lotus and groupware",
+  "text": "Perceptions were readjusted rather than reversed.",
+  "source": {
+   "type": "book",
+   "book": "14",
+   "page": 156
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b14-304",
+  "concept": "reposition",
+  "title": "Orange Regional Medical Center",
+  "text": "It shook off the small community hospital image.",
+  "source": {
+   "type": "book",
+   "book": "14",
+   "page": 204
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b14-305",
+  "concept": "mind",
+  "title": "Xerox computers",
+  "text": "Money could not make the copier name mean computers.",
+  "source": {
+   "type": "book",
+   "book": "14",
+   "page": 151
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b14-306",
+  "concept": "leadership",
+  "title": "Hertz answers the number two",
+  "text": "The leader laid out its improvements.",
+  "source": {
+   "type": "book",
+   "book": "14",
+   "page": 128
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b15-307",
+  "concept": "hammer",
+  "title": "Coca-Cola contour bottle",
+  "text": "People recall the bottle more than the slogan.",
+  "source": {
+   "type": "book",
+   "book": "15",
+   "page": 18
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b15-308",
+  "concept": "hammer",
+  "title": "BMW on winding roads",
+  "text": "Films of happy drivers put driving into the mind.",
+  "source": {
+   "type": "book",
+   "book": "15",
+   "page": 25
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b15-309",
+  "concept": "hammer",
+  "title": "Monster's oversize can",
+  "text": "The big can and the name link up.",
+  "source": {
+   "type": "book",
+   "book": "15",
+   "page": 22
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b15-310",
+  "concept": "hammer",
+  "title": "Tiffany blue",
+  "text": "One colour became the sign of high-end jewellery.",
+  "source": {
+   "type": "book",
+   "book": "15",
+   "page": 43
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b15-311",
+  "concept": "hammer",
+  "title": "Cheerios",
+  "text": "The hole makes the cereal recognisable in the bowl.",
+  "source": {
+   "type": "book",
+   "book": "15",
+   "page": 67
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b15-312",
+  "concept": "hammer",
+  "title": "Absolut's bottle",
+  "text": "Research disliked it; advertising made it the star.",
+  "source": {
+   "type": "book",
+   "book": "15",
+   "page": 77
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b15-313",
+  "concept": "hammer",
+  "title": "Aflac duck",
+  "text": "An animal lifted a little known insurer.",
+  "source": {
+   "type": "book",
+   "book": "15",
+   "page": 132
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b15-314",
+  "concept": "hammer",
+  "title": "Chick-fil-A cows",
+  "text": "Humorous cows have carried the message for years.",
+  "source": {
+   "type": "book",
+   "book": "15",
+   "page": 131
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b15-315",
+  "concept": "hammer",
+  "title": "Colonel Sanders",
+  "text": "A founder's figure stands for the chicken.",
+  "source": {
+   "type": "book",
+   "book": "15",
+   "page": 95
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b15-316",
+  "concept": "hammer",
+  "title": "Lacoste and Ralph Lauren",
+  "text": "The animal or player on the shirt marks the brand, and only one signals leadership.",
+  "source": {
+   "type": "book",
+   "book": "15",
+   "page": 63
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b15-317",
+  "concept": "name",
+  "title": "Volvo's lost decline",
+  "text": "Safety is hard to turn into a picture and sales slid.",
+  "source": {
+   "type": "book",
+   "book": "15",
+   "page": 28
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b15-318",
+  "concept": "siblings",
+  "title": "Kodak Gallery",
+  "text": "A new web business should have had its own name.",
+  "source": {
+   "type": "book",
+   "book": "15",
+   "page": 45
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b15-319",
+  "concept": "extension",
+  "title": "Crocs",
+  "text": "Too many colours and styles flooded the market.",
+  "source": {
+   "type": "book",
+   "book": "15",
+   "page": 68
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b15-320",
+  "concept": "extension",
+  "title": "Planters and line extension",
+  "text": "A name that owns a category can't be stretched.",
+  "source": {
+   "type": "book",
+   "book": "15",
+   "page": 148
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b15-321",
+  "concept": "against",
+  "title": "Old Spice against Axe",
+  "text": "A clear verbal idea used as a direct attack.",
+  "source": {
+   "type": "book",
+   "book": "15",
+   "page": 119
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b15-322",
+  "concept": "publicity",
+  "title": "Richard Branson",
+  "text": "A founder who attracts publicity for the brand.",
+  "source": {
+   "type": "book",
+   "book": "15",
+   "page": 97
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b15-323",
+  "concept": "publicity",
+  "title": "PR for the new, advertising for the established",
+  "text": "Launch with news; defend with advertising.",
+  "source": {
+   "type": "book",
+   "book": "15",
+   "page": 157
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b15-324",
+  "concept": "word",
+  "title": "Heinz slowest ketchup",
+  "text": "A verbal nail tied to the bottle.",
+  "source": {
+   "type": "book",
+   "book": "15",
+   "page": 74
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b16-325",
+  "concept": "battlecry",
+  "title": "Where's the beef?",
+  "text": "A short line that carried into a presidential primary.",
+  "source": {
+   "type": "book",
+   "book": "16",
+   "page": 21
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b16-326",
+  "concept": "battlecry",
+  "title": "The ultimate driving machine",
+  "text": "A slogan that lasted more than three decades.",
+  "source": {
+   "type": "book",
+   "book": "16",
+   "page": 120
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b16-327",
+  "concept": "battlecry",
+  "title": "Diamonds are forever",
+  "text": "A slogan that became part of the culture.",
+  "source": {
+   "type": "book",
+   "book": "16",
+   "page": 24
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b16-328",
+  "concept": "battlecry",
+  "title": "Smucker's",
+  "text": "A rhyming name and line.",
+  "source": {
+   "type": "book",
+   "book": "16",
+   "page": 69
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b16-329",
+  "concept": "battlecry",
+  "title": "Motel 6",
+  "text": "An ad-libbed closing line became the brand's signature.",
+  "source": {
+   "type": "book",
+   "book": "16",
+   "page": 47
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b16-330",
+  "concept": "battlecry",
+  "title": "FedEx overnight",
+  "text": "A specific promise remembered long after it changed.",
+  "source": {
+   "type": "book",
+   "book": "16",
+   "page": 83
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b16-331",
+  "concept": "battlecry",
+  "title": "State Farm repeats a word",
+  "text": "Repetition of state builds the line.",
+  "source": {
+   "type": "book",
+   "book": "16",
+   "page": 92
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b16-332",
+  "concept": "battlecry",
+  "title": "Old Spice reversal",
+  "text": "A campaign that turned the usual order around.",
+  "source": {
+   "type": "book",
+   "book": "16",
+   "page": 93
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b16-333",
+  "concept": "latest",
+  "title": "Little Caesars",
+  "text": "A two-for-one idea faded as the company added other things.",
+  "source": {
+   "type": "book",
+   "book": "16",
+   "page": 90
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b16-334",
+  "concept": "extension",
+  "title": "Kraft Recipe Makers",
+  "text": "A heavy budget behind a name few would link to the product.",
+  "source": {
+   "type": "book",
+   "book": "16",
+   "page": 116
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b16-335",
+  "concept": "category",
+  "title": "Fage",
+  "text": "The first Greek yogurt should say it leads.",
+  "source": {
+   "type": "book",
+   "book": "16",
+   "page": 123
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b16-336",
+  "concept": "opposite",
+  "title": "Lexus takes the high end",
+  "text": "The second Japanese luxury brand claimed the top position.",
+  "source": {
+   "type": "book",
+   "book": "16",
+   "page": 124
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b16-337",
+  "concept": "hammer",
+  "title": "Coke bottle and Marlboro cowboy",
+  "text": "Visual and words work as a pair.",
+  "source": {
+   "type": "book",
+   "book": "16",
+   "page": 131
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b16-338",
+  "concept": "name",
+  "title": "BlackBerry",
+  "text": "An alliterative name, helped by two capitals.",
+  "source": {
+   "type": "book",
+   "book": "16",
+   "page": 80
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b17-339",
+  "concept": "line",
+  "title": "The three certainties",
+  "text": "Product, salesperson and company each have to score high.",
+  "source": {
+   "type": "book",
+   "book": "17",
+   "page": 147
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b17-340",
+  "concept": "line",
+  "title": "Keeping the prospect off Pluto",
+  "text": "Steer back when the talk drifts.",
+  "source": {
+   "type": "book",
+   "book": "17",
+   "page": 126
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b17-341",
+  "concept": "line",
+  "title": "Calming his son",
+  "text": "Matching the mood first, then leading it, settled a child's upset.",
+  "source": {
+   "type": "book",
+   "book": "17",
+   "page": 103
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b17-342",
+  "concept": "line",
+  "title": "Expert rather than novice",
+  "text": "Delivery marks an expert within seconds.",
+  "source": {
+   "type": "book",
+   "book": "17",
+   "page": 130
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b17-343",
+  "concept": "line",
+  "title": "Benefits over features",
+  "text": "Sellers drift to features when buyers want benefits.",
+  "source": {
+   "type": "book",
+   "book": "17",
+   "page": 136
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b17-344",
+  "concept": "line",
+  "title": "Amazon's fewer clicks",
+  "text": "Each extra step loses buyers.",
+  "source": {
+   "type": "book",
+   "book": "17",
+   "page": 141
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b17-345",
+  "concept": "line",
+  "title": "Looping after an objection",
+  "text": "Do not answer head on; ask whether the idea makes sense and build again.",
+  "source": {
+   "type": "book",
+   "book": "17",
+   "page": 158
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b18-346",
+  "concept": "line",
+  "title": "Kinds of prospect",
+  "text": "From ready to buy, through shopping and curious, to those dragged along.",
+  "source": {
+   "type": "book",
+   "book": "18",
+   "page": 10
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b18-347",
+  "concept": "line",
+  "title": "Questions in the right tone",
+  "text": "How a question is asked changes the answer.",
+  "source": {
+   "type": "book",
+   "book": "18",
+   "page": 21
+  },
+  "added": "source",
+  "status": "approved"
+ },
+ {
+  "id": "b18-348",
+  "concept": "line",
+  "title": "Stay on track without interrupting",
+  "text": "Let the client speak but keep control.",
+  "source": {
+   "type": "book",
+   "book": "18",
+   "page": 24
+  },
+  "added": "source",
+  "status": "approved"
+ }
+]

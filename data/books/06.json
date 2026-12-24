@@ -1,0 +1,150 @@
+{
+ "id": "06",
+ "title": "The 22 Immutable Laws of Marketing",
+ "author": "Al Ries and Jack Trout",
+ "year": 1993,
+ "core": "Marketing has laws; be first in a [[concept:category]] and own one word.",
+ "modelName": "Laws linked so far",
+ "model": [
+  "Leadership: be first rather than better",
+  "Category: if not first, open a new one",
+  "Focus: own a word in the mind",
+  "Line extension: resist it"
+ ],
+ "cover": "covers/06.jpg",
+ "ledger": "https://app.notion.com/p/43fbf7fa20a6811891dae85a590cb637",
+ "chapters": [
+  {
+   "t": "1. Leadership",
+   "from": 11,
+   "to": 18,
+   "s": "Being first beats being better. The first brand into the mind usually leads, and its name can become the generic word."
+  },
+  {
+   "t": "2. The Category",
+   "from": 19,
+   "to": 22,
+   "s": "If you cannot be first, set up a new [[concept:category]] you can be first in, then promote the category, not the brand."
+  },
+  {
+   "t": "3. The Mind",
+   "from": 23,
+   "to": 26,
+   "s": "Being first in the mind matters more than being first on the market. Minds rarely change once made up."
+  },
+  {
+   "t": "4. Perception",
+   "from": 27,
+   "to": 34,
+   "s": "Marketing is a contest of perceptions, not products. People buy on what they believe, even second-hand."
+  },
+  {
+   "t": "5. Focus",
+   "from": 35,
+   "to": 42,
+   "s": "Own one simple word in the prospect's mind, and give up the rest to get it."
+  },
+  {
+   "t": "6. Exclusivity",
+   "from": 43,
+   "to": 46,
+   "s": "Two companies cannot own the same word. Attacking a rival's word strengthens the rival."
+  },
+  {
+   "t": "7. The Ladder",
+   "from": 47,
+   "to": 52,
+   "s": "Your strategy depends on which rung you hold. Admit the rung and relate to the one above."
+  },
+  {
+   "t": "8. Duality",
+   "from": 53,
+   "to": 58,
+   "s": "Over time most markets become a two-brand race; a weak third should find a niche."
+  },
+  {
+   "t": "9. The Opposite",
+   "from": 59,
+   "to": 64,
+   "s": "A number two should turn the leader's strength into a weakness and be the alternative."
+  },
+  {
+   "t": "10. Division",
+   "from": 65,
+   "to": 70,
+   "s": "Categories split. A leader should meet each new one with a new brand name."
+  },
+  {
+   "t": "11. Perspective",
+   "from": 71,
+   "to": 76,
+   "s": "Effects play out over time. Sales, coupons and extensions can help now and hurt later."
+  },
+  {
+   "t": "12. Line Extension",
+   "from": 77,
+   "to": 84,
+   "s": "Putting a strong name on more products is the most broken law and weakens the brand."
+  },
+  {
+   "t": "13. Sacrifice",
+   "from": 85,
+   "to": 92,
+   "s": "Give up product range, target market or constant change in order to gain a position."
+  },
+  {
+   "t": "14. Attributes",
+   "from": 93,
+   "to": 96,
+   "s": "Do not copy the leader's attribute; take the opposite or another one and dramatise it."
+  },
+  {
+   "t": "15. Candor",
+   "from": 97,
+   "to": 100,
+   "s": "Admit a negative that buyers already believe, then turn it quickly into a benefit."
+  },
+  {
+   "t": "16. Singularity",
+   "from": 101,
+   "to": 106,
+   "s": "In any situation one bold, unexpected move works, not many small efforts."
+  },
+  {
+   "t": "17. Unpredictability",
+   "from": 107,
+   "to": 112,
+   "s": "Nobody can predict competitors or the future. Follow trends, keep a long-term direction and stay flexible."
+  },
+  {
+   "t": "18. Success",
+   "from": 113,
+   "to": 118,
+   "s": "Success breeds ego, ego breeds line extension. Leaders must go to the front and see for themselves."
+  },
+  {
+   "t": "19. Failure",
+   "from": 119,
+   "to": 122,
+   "s": "Expect failure, admit it early and cut losses; beware personal agendas."
+  },
+  {
+   "t": "20. Hype",
+   "from": 123,
+   "to": 128,
+   "s": "Loud coverage often signals trouble. Real revolutions start quietly."
+  },
+  {
+   "t": "21. Acceleration",
+   "from": 129,
+   "to": 132,
+   "s": "Build on trends, not fads; dampen a fad so it can last."
+  },
+  {
+   "t": "22. Resources",
+   "from": 133,
+   "to": 135,
+   "s": "An idea without money goes nowhere; it costs money to get into a mind and stay there."
+  }
+ ]
+}

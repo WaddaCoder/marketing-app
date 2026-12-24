@@ -1,0 +1,44 @@
+{
+ "version": 1,
+ "tabs": [
+  {
+   "id": "books",
+   "label": "Books"
+  },
+  {
+   "id": "concepts",
+   "label": "Concepts"
+  },
+  {
+   "id": "search",
+   "label": "Search"
+  },
+  {
+   "id": "approvals",
+   "label": "Approvals"
+  }
+ ],
+ "books": [
+  "data/books/01.json",
+  "data/books/02.json",
+  "data/books/03.json",
+  "data/books/04.json",
+  "data/books/05.json",
+  "data/books/06.json",
+  "data/books/07.json",
+  "data/books/08.json",
+  "data/books/09.json",
+  "data/books/10.json",
+  "data/books/11.json",
+  "data/books/12.json",
+  "data/books/13.json",
+  "data/books/14.json",
+  "data/books/15.json",
+  "data/books/16.json",
+  "data/books/17.json",
+  "data/books/18.json",
+  "data/books/19.json"
+ ],
+ "concepts": "data/concepts.json",
+ "examples": "data/examples.json"
+}

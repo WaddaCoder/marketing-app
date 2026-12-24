@@ -1,0 +1,78 @@
+{
+ "id": "12",
+ "title": "In Search of the Obvious",
+ "author": "Jack Trout",
+ "year": 2008,
+ "core": "The best marketing answer is usually the obvious one that others overlook.",
+ "modelName": "The test of an obvious idea",
+ "model": [
+  "It is simple",
+  "It fits human nature",
+  "People can explain it on paper",
+  "Its time has come"
+ ],
+ "cover": "covers/12.jpg",
+ "ledger": "https://app.notion.com/p/43fbf7fa20a681cdbaf3f846c3f157bd",
+ "chapters": [
+  {
+   "t": "In Search of the Obvious",
+   "from": 19,
+   "to": 28,
+   "s": "The book Obvious Adams and its tests of an obvious idea."
+  },
+  {
+   "t": "What Gets in the Way of the Obvious",
+   "from": 29,
+   "to": 42,
+   "s": "Chief executives, Wall Street, lack of time and research."
+  },
+  {
+   "t": "The Internet Can Be an Obvious Problem",
+   "from": 43,
+   "to": 56,
+   "s": "Information overload and overrated word of mouth."
+  },
+  {
+   "t": "Advertising People Can Be an Obvious Problem",
+   "from": 57,
+   "to": 74,
+   "s": "Creativity and emotion crowd out the reason to buy."
+  },
+  {
+   "t": "Marketing People Can Be an Obvious Problem",
+   "from": 75,
+   "to": 84,
+   "s": "Tinkering, convergence and mixed brand messages."
+  },
+  {
+   "t": "An Obvious Look at the Marketing Process",
+   "from": 85,
+   "to": 110,
+   "s": "Make sense in context, find the differentiating idea, have credentials, communicate."
+  },
+  {
+   "t": "Some Help in That Search for the Obvious",
+   "from": 111,
+   "to": 146,
+   "s": "Start with the competition: [[concept:reposition]], [[concept:leadership]], borrowing, size."
+  },
+  {
+   "t": "You Must Be Aware of Some Obvious Ground Rules",
+   "from": 147,
+   "to": 168,
+   "s": "The laws of ear, division, perception, singularity, duality and resources."
+  },
+  {
+   "t": "Some Observations about Obvious Marketing Problems",
+   "from": 169,
+   "to": 208,
+   "s": "Applied to General Motors, Wal-Mart, Coke, beer, Starbucks, Sears and countries."
+  },
+  {
+   "t": "At the Heart of the Search Is the Concept of Simplicity",
+   "from": 209,
+   "to": 212,
+   "s": "Find the problem and state it simply."
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "id": "09",
+ "title": "The Origin of Brands",
+ "author": "Al Ries and Laura Ries",
+ "year": 2004,
+ "core": "New brands come from [[concept:divergence]]: categories split, as species do.",
+ "modelName": "Divergence",
+ "model": [
+  "A category appears",
+  "It splits into branches",
+  "Each branch needs its own brand",
+  "The first brand in the branch can lead it"
+ ],
+ "cover": "covers/09.jpg",
+ "ledger": "https://app.notion.com/p/43fbf7fa20a681b98316e4a83fbe7818",
+ "chapters": [
+  {
+   "t": "Opening and The Great Tree",
+   "from": 6,
+   "to": 18,
+   "s": "Darwin's tree as a model: brands come from [[concept:divergence]] as well as evolution."
+  },
+  {
+   "t": "Predicting the future; divide and conquer",
+   "from": 19,
+   "to": 46,
+   "s": "New categories split off old ones and each opens room for a new brand."
+  },
+  {
+   "t": "Convergence versus divergence",
+   "from": 47,
+   "to": 62,
+   "s": "Why the convergence forecast misleads, from the clock radio on."
+  },
+  {
+   "t": "Swiss Army Knife thinking; bad ideas never die",
+   "from": 63,
+   "to": 98,
+   "s": "All-in-one products keep being launched and keep disappointing."
+  },
+  {
+   "t": "The trees of high-tech and low-tech brands",
+   "from": 99,
+   "to": 160,
+   "s": "Divergence traced through computers, phones, restaurants, retail and drinks."
+  },
+  {
+   "t": "The missing links",
+   "from": 161,
+   "to": 170,
+   "s": "In-between products and brands die out."
+  },
+  {
+   "t": "Survival of the first and of the second",
+   "from": 171,
+   "to": 214,
+   "s": "The first in a category leads; the second should be its opposite."
+  },
+  {
+   "t": "Pruning and growth",
+   "from": 215,
+   "to": 236,
+   "s": "Spin off or cut branches; one name cannot cover everything."
+  },
+  {
+   "t": "Creating a category",
+   "from": 237,
+   "to": 265,
+   "s": "Name the category simply, then give the brand its own name."
+  },
+  {
+   "t": "Every brand needs an enemy",
+   "from": 266,
+   "to": 274,
+   "s": "A new category grows by setting itself against the old one."
+  },
+  {
+   "t": "Time, patience and publicity",
+   "from": 275,
+   "to": 294,
+   "s": "Launch slowly, with [[concept:publicity]] before advertising."
+  },
+  {
+   "t": "Wrapping things up",
+   "from": 295,
+   "to": 304,
+   "s": "Build the next branch when the present one stops growing."
+  }
+ ]
+}

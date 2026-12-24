@@ -1,0 +1,108 @@
+{
+ "id": "05",
+ "title": "Horse Sense",
+ "author": "Al Ries and Jack Trout",
+ "year": 1991,
+ "core": "Success comes from riding the right horse: an idea, product, company or person, more than from effort alone.",
+ "modelName": "Horses to ride",
+ "model": [
+  "Your company",
+  "Your product",
+  "An idea",
+  "Other people and partners"
+ ],
+ "cover": "covers/05.jpg",
+ "ledger": "https://app.notion.com/p/43fbf7fa20a681dfabbafa997325fe03",
+ "chapters": [
+  {
+   "t": "1. You're Wrong, Norman Vincent",
+   "from": 14,
+   "to": 20,
+   "s": "Success comes less from self-belief and goal-setting than from finding a [[concept:horse]] outside yourself."
+  },
+  {
+   "t": "2. Hey, Dad, How About $50 Million?",
+   "from": 21,
+   "to": 25,
+   "s": "A rich start or a horse to ride matters more than effort alone."
+  },
+  {
+   "t": "3. The Long Shots",
+   "from": 26,
+   "to": 35,
+   "s": "Hard work, IQ, education and the company are poor bets."
+  },
+  {
+   "t": "4. The Medium Shots",
+   "from": 36,
+   "to": 53,
+   "s": "Creativity, hobby, geography and publicity depend partly on outsiders."
+  },
+  {
+   "t": "5. The Short Shots",
+   "from": 54,
+   "to": 69,
+   "s": "Product, idea, other person, partner, spouse and family horses."
+  },
+  {
+   "t": "6. The Company Horse",
+   "from": 70,
+   "to": 93,
+   "s": "Join early, know the people at the top and be where the action is."
+  },
+  {
+   "t": "7. The Product Horse",
+   "from": 94,
+   "to": 125,
+   "s": "Recognise a good product; you need not invent it."
+  },
+  {
+   "t": "8. The Idea Horse",
+   "from": 126,
+   "to": 144,
+   "s": "Judge ideas well and push one through the organisation."
+  },
+  {
+   "t": "9. The Other-Person Horse",
+   "from": 145,
+   "to": 161,
+   "s": "Attach yourself to a rising person, often your boss or a friend."
+  },
+  {
+   "t": "10. The Partner Horse",
+   "from": 162,
+   "to": 171,
+   "s": "Two people with complementary strengths go further."
+  },
+  {
+   "t": "11. The Spouse Horse",
+   "from": 172,
+   "to": 179,
+   "s": "Marriage as an economic partnership."
+  },
+  {
+   "t": "12. The Family Horse",
+   "from": 180,
+   "to": 202,
+   "s": "Family businesses and names are a powerful start."
+  },
+  {
+   "t": "13. Changing Horses",
+   "from": 203,
+   "to": 218,
+   "s": "Fear keeps people from moving to a better horse."
+  },
+  {
+   "t": "14. There Are No Second Acts",
+   "from": 219,
+   "to": 233,
+   "s": "A second success is harder, mostly because of ego."
+  },
+  {
+   "t": "15. Excuses, Excuses",
+   "from": 234,
+   "to": 241,
+   "s": "Stop explaining and look for your horse, especially on the frontier."
+  }
+ ]
+}

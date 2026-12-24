@@ -1,0 +1,43 @@
+{
+ "id": "18",
+ "title": "Straight Line Persuasion (7 Steps guide)",
+ "author": "Jordan Belfort",
+ "year": null,
+ "core": "Keep every exchange moving in a straight line toward the decision.",
+ "modelName": "The line",
+ "model": [
+  "Take control early",
+  "Build rapport",
+  "Gather what the buyer needs",
+  "Build certainty",
+  "Ask, and handle objections"
+ ],
+ "cover": "covers/18.jpg",
+ "ledger": "https://app.notion.com/p/43fbf7fa20a6814dac8bc3ec21642481",
+ "chapters": [
+  {
+   "t": "The system and its tenets",
+   "from": 2,
+   "to": 8,
+   "s": "The [[concept:line]] is the perfect sale; three tenets keep it on course."
+  },
+  {
+   "t": "Prospecting",
+   "from": 9,
+   "to": 11,
+   "s": "Buyers range from ready to never; sort them early."
+  },
+  {
+   "t": "The first moments and tonality",
+   "from": 12,
+   "to": 23,
+   "s": "Be sharp and an authority; rapport, questions and tone."
+  },
+  {
+   "t": "Presenting and closing",
+   "from": 24,
+   "to": 40,
+   "s": "Stay on track, ask for the sale, deflect and loop."
+  }
+ ]
+}

@@ -1,9 +1,10 @@
-// Network first; the saved copy (shell and locked content only) is used offline.
-const CACHE='marketing-app-v2';
+// Network first, so content updates show at once; the saved copy is used offline.
+const CACHE='marketing-app-v3';
 self.addEventListener('install',e=>e.waitUntil((async()=>{
   const c=await caches.open(CACHE);
-  await c.addAll(['./','index.html','styles.css','app.js','app.webmanifest']);
-  await c.add('content.enc').catch(()=>{});
+  const m=await (await fetch('data/manifest.json',{cache:'no-cache'})).json();
+  const books=await Promise.all(m.books.map(async p=>(await fetch(p)).json()));
+  await c.addAll(['./','index.html','styles.css','app.js','app.webmanifest','data/manifest.json',m.concepts,m.examples,...m.books,...books.map(b=>b.cover)]);
   self.skipWaiting();
 })()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{

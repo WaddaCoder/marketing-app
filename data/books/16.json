@@ -1,0 +1,73 @@
+{
+ "id": "16",
+ "title": "Battlecry",
+ "author": "Laura Ries",
+ "year": 2015,
+ "core": "A [[concept:slogan]] that is remembered is a positioning tool.",
+ "modelName": "Five memory devices",
+ "model": [
+  "Rhyme",
+  "Alliteration",
+  "Repetition",
+  "Reversal",
+  "Double-entendre"
+ ],
+ "cover": "covers/16.jpg",
+ "ledger": "https://app.notion.com/p/43fbf7fa20a68197a408df640e221d37",
+ "chapters": [
+  {
+   "t": "Introduction: words and sounds",
+   "from": 11,
+   "to": 24,
+   "s": "The mind works by sound; specific words stick better than abstract ones."
+  },
+  {
+   "t": "Specific words and images",
+   "from": 25,
+   "to": 40,
+   "s": "Words that call up a picture are remembered."
+  },
+  {
+   "t": "Selling slogans and talking slogans",
+   "from": 41,
+   "to": 54,
+   "s": "A slogan should give the buyer a reason to repeat, a [[concept:battlecry]]."
+  },
+  {
+   "t": "Rhyme",
+   "from": 55,
+   "to": 68,
+   "s": "Rhyme makes a line memorable."
+  },
+  {
+   "t": "Alliteration",
+   "from": 69,
+   "to": 82,
+   "s": "Repeated first sounds in slogans and names."
+  },
+  {
+   "t": "Repetition",
+   "from": 83,
+   "to": 94,
+   "s": "Repeating a word lifts an ordinary line."
+  },
+  {
+   "t": "Reversal",
+   "from": 95,
+   "to": 104,
+   "s": "Turning a phrase around."
+  },
+  {
+   "t": "Double-entendre",
+   "from": 105,
+   "to": 114,
+   "s": "A second meaning adds interest."
+  },
+  {
+   "t": "Putting a battlecry to work",
+   "from": 115,
+   "to": 134,
+   "s": "Position first, then link the line with a [[concept:hammer]]."
+  }
+ ]
+}

@@ -35,7 +35,7 @@ const screens={
       <h2>Linked ideas</h2>${chips(c.related,'concept',D.concepts)}`,{back:1})},
   search(){page('Search','Books, concepts and examples',`<input id="q" type="search" placeholder="Try Volvo, leader, slogan" aria-label="Search"><div id="res"></div>`);
     const run=()=>{const q=$('q').value.trim().toLowerCase();if(q.length<2){$('res').innerHTML='';return}
-      const has=o=>JSON.stringify(o,(k,v)=>k==='cover'?undefined:v).toLowerCase().includes(q);
+      const has=o=>JSON.stringify(o).toLowerCase().includes(q);
       const rows=[...D.concepts.filter(has).map(cRow),...D.books.filter(has).map(b=>`<a class="row" href="#book-${b.id}"><b>${esc(b.title)}</b><small>Book</small></a>`),...shown().filter(has).map(exRow)];
       $('res').innerHTML=list(rows,'Nothing found.')};
     $('q').oninput=run},
@@ -50,17 +50,11 @@ function route(){const h=location.hash.slice(1)||'books',i=h.indexOf('-'),name=i
   const tab={book:'books',concept:'concepts'}[name]||name;
   $('nav').innerHTML=`<div class="in">${D.manifest.tabs.map(t=>`<a href="#${t.id}" class="${t.id===tab?'on':''}">${t.label}</a>`).join('')}</div>`;
   window.scrollTo(0,0)}
-async function unlock(buf,pass){
-  const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(pass),'PBKDF2',false,['deriveKey']);
-  const key=await crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt:buf.slice(0,16),iterations:600000},base,{name:'AES-GCM',length:256},false,['decrypt']);
-  return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:buf.slice(16,28)},key,buf.slice(28))));
-}
-(async()=>{
-  const res=await fetch('content.enc').catch(()=>null);
-  if(!res||!res.ok){$('view').textContent='The locked content has not been added yet.';return}
-  const buf=new Uint8Array(await res.arrayBuffer());
-  $('view').innerHTML='<form id="f"><h2>Locked</h2><p><input id="pw" type="password" autocomplete="current-password" placeholder="Password" aria-label="Password" required></p><p><button class="btn">Unlock</button></p><p class="note" id="msg"></p></form>';
-  $('f').onsubmit=async ev=>{ev.preventDefault();$('msg').textContent='Unlocking…';
-    try{D=await unlock(buf,$('pw').value)}catch(e){$('msg').textContent='Wrong password.';return}
-    addEventListener('hashchange',route);route()};
-})();
+(async()=>{try{
+  const get=async p=>{const r=await fetch(p);if(!r.ok)throw Error(p);return r.json()};
+  D.manifest=await get('data/manifest.json');
+  D.books=await Promise.all(D.manifest.books.map(get));
+  D.concepts=await get(D.manifest.concepts);
+  D.examples=await get(D.manifest.examples);
+  addEventListener('hashchange',route);route();
+}catch(e){$('view').textContent='Could not load the content files. Reload to try again.'}})();

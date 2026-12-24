@@ -1,0 +1,150 @@
+{
+ "id": "08",
+ "title": "The 22 Immutable Laws of Branding",
+ "author": "Al Ries and Laura Ries",
+ "year": 1998,
+ "core": "A brand grows stronger by narrowing and weaker by stretching.",
+ "modelName": "Laws linked so far",
+ "model": [
+  "Expansion weakens a brand",
+  "Contraction strengthens it",
+  "Own a word",
+  "Lead the category, not only the brand"
+ ],
+ "cover": "covers/08.jpg",
+ "ledger": "https://app.notion.com/p/43fbf7fa20a6815fa4edc50145c4a636",
+ "chapters": [
+  {
+   "t": "1. Expansion",
+   "from": 15,
+   "to": 21,
+   "s": "A brand loses power as its name spreads over more things."
+  },
+  {
+   "t": "2. Contraction",
+   "from": 22,
+   "to": 30,
+   "s": "A brand grows stronger when it narrows its focus."
+  },
+  {
+   "t": "3. Publicity",
+   "from": 31,
+   "to": 37,
+   "s": "New brands are born through publicity, usually by being first in something."
+  },
+  {
+   "t": "4. Advertising",
+   "from": 39,
+   "to": 43,
+   "s": "Advertising maintains a brand once born, mostly as insurance for the leader."
+  },
+  {
+   "t": "5. The Word",
+   "from": 45,
+   "to": 54,
+   "s": "Own one word in the mind."
+  },
+  {
+   "t": "6. Credentials",
+   "from": 55,
+   "to": 61,
+   "s": "Authenticity, above all leadership, makes claims believable."
+  },
+  {
+   "t": "7. Quality",
+   "from": 63,
+   "to": 69,
+   "s": "Quality lives in perception: narrow focus, a better name and a higher price build it."
+  },
+  {
+   "t": "8. The Category",
+   "from": 71,
+   "to": 77,
+   "s": "A leader should promote the category."
+  },
+  {
+   "t": "9. The Name",
+   "from": 79,
+   "to": 83,
+   "s": "In the long run a brand is nothing more than its name."
+  },
+  {
+   "t": "10. Extensions",
+   "from": 85,
+   "to": 93,
+   "s": "Putting the name on everything is the quickest way to destroy it."
+  },
+  {
+   "t": "11. Fellowship",
+   "from": 95,
+   "to": 101,
+   "s": "Competitors help build a category."
+  },
+  {
+   "t": "12. The Generic",
+   "from": 103,
+   "to": 109,
+   "s": "Generic names cannot separate a brand."
+  },
+  {
+   "t": "13. The Company",
+   "from": 111,
+   "to": 117,
+   "s": "Brand names matter to customers more than company names."
+  },
+  {
+   "t": "14. Subbrands",
+   "from": 119,
+   "to": 123,
+   "s": "Subbranding erodes what branding builds."
+  },
+  {
+   "t": "15. Siblings",
+   "from": 125,
+   "to": 133,
+   "s": "A second brand needs its own separate identity."
+  },
+  {
+   "t": "16. Shape",
+   "from": 134,
+   "to": 139,
+   "s": "A logotype should fit the eyes: wide and legible."
+  },
+  {
+   "t": "17. Color",
+   "from": 141,
+   "to": 147,
+   "s": "Use a colour opposite to the main competitor's."
+  },
+  {
+   "t": "18. Borders",
+   "from": 149,
+   "to": 157,
+   "s": "A focused brand can go global if it fits its country's perception."
+  },
+  {
+   "t": "19. Consistency",
+   "from": 159,
+   "to": 163,
+   "s": "Brands are built over years of standing for the same thing."
+  },
+  {
+   "t": "20. Change",
+   "from": 165,
+   "to": 169,
+   "s": "Change rarely and only in particular conditions."
+  },
+  {
+   "t": "21. Mortality",
+   "from": 171,
+   "to": 175,
+   "s": "No brand lives forever; launch new ones."
+  },
+  {
+   "t": "22. Singularity",
+   "from": 177,
+   "to": 178,
+   "s": "A brand's most important quality is single-mindedness."
+  }
+ ]
+}

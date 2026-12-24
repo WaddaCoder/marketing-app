@@ -1,0 +1,102 @@
+{
+ "id": "04",
+ "title": "Bottom-Up Marketing",
+ "author": "Al Ries and Jack Trout",
+ "year": 1989,
+ "core": "Find a tactic that works in the market first, then build the strategy around it.",
+ "modelName": "Tactic to strategy",
+ "model": [
+  "Go to the front and watch real buyers",
+  "Find one tactic that gives an edge",
+  "Turn it into one consistent strategy",
+  "Commit resources to it"
+ ],
+ "cover": "covers/04.jpg",
+ "ledger": "https://app.notion.com/p/43fbf7fa20a6812993d4d2a1ef7cf564",
+ "chapters": [
+  {
+   "t": "1. Tactics Dictate Strategy",
+   "from": 20,
+   "to": 34,
+   "s": "Find a tactic that works in the mind, then build the strategy around it: [[concept:bottomup]]."
+  },
+  {
+   "t": "2. Going Down to the Front",
+   "from": 35,
+   "to": 54,
+   "s": "Leave the office and observe customers and rivals where the battle happens."
+  },
+  {
+   "t": "3. Monitoring the Trends",
+   "from": 55,
+   "to": 72,
+   "s": "Watch long-term trends, distrust fads and do not try to predict the future."
+  },
+  {
+   "t": "4. Narrowing Your Focus",
+   "from": 73,
+   "to": 96,
+   "s": "Concentrate the forces; specialists beat generalists."
+  },
+  {
+   "t": "5. Finding Your Tactic",
+   "from": 97,
+   "to": 113,
+   "s": "The tactic is a competitive mental angle that hits a rival's weak point, not a company goal."
+  },
+  {
+   "t": "6. A Tactic to Fight Drug Abuse",
+   "from": 114,
+   "to": 117,
+   "s": "The method applied to a public problem: change the social message."
+  },
+  {
+   "t": "7. Building Your Strategy",
+   "from": 118,
+   "to": 130,
+   "s": "Turn the one tactic into a coherent, continuing direction for the whole company."
+  },
+  {
+   "t": "8. A Strategy for Avon",
+   "from": 131,
+   "to": 138,
+   "s": "A worked case: decide whether Avon is a product or a channel, then focus."
+  },
+  {
+   "t": "9. Making the Changes",
+   "from": 139,
+   "to": 148,
+   "s": "Change the company, product, name or price, not the prospect's mind."
+  },
+  {
+   "t": "10. Shifting the Battlefield",
+   "from": 149,
+   "to": 167,
+   "s": "If losing, change the audience, product, focus or distribution."
+  },
+  {
+   "t": "11. Testing Your Strategy",
+   "from": 168,
+   "to": 178,
+   "s": "Test the tactic in a realistic competitive setting and with sales force and press."
+  },
+  {
+   "t": "12. Selling Your Strategy",
+   "from": 179,
+   "to": 189,
+   "s": "Win the internal sale: keep it simple and offer few alternatives."
+  },
+  {
+   "t": "13. Getting the Resources",
+   "from": 190,
+   "to": 195,
+   "s": "A programme needs money and top management's involvement."
+  },
+  {
+   "t": "14. Calling In the Outsider",
+   "from": 196,
+   "to": 205,
+   "s": "An outsider's objectivity helps pick the tactic."
+  }
+ ]
+}

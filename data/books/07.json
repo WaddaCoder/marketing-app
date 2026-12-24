@@ -1,0 +1,146 @@
+{
+ "id": "07",
+ "title": "The New Positioning",
+ "author": "Jack Trout with Steve Rivkin",
+ "year": 1996,
+ "core": "Positioning updated around how minds actually behave.",
+ "modelName": "How minds work",
+ "model": [
+  "Minds are limited",
+  "Minds hate confusion",
+  "Minds are insecure",
+  "Minds do not change easily",
+  "Minds lose focus"
+ ],
+ "cover": "covers/07.jpg",
+ "ledger": "https://app.notion.com/p/43fbf7fa20a681a38101e60d31caf75b",
+ "chapters": [
+  {
+   "t": "1. Minds Can't Cope",
+   "from": 1,
+   "to": 1,
+   "s": "Overcommunication means most messages never get in."
+  },
+  {
+   "t": "2. Minds Are Limited",
+   "from": 2,
+   "to": 2,
+   "s": "[[concept:mind]]: the mind screens and holds only a few names per category."
+  },
+  {
+   "t": "3. Minds Hate Confusion",
+   "from": 3,
+   "to": 3,
+   "s": "Simplicity wins; complexity is rejected."
+  },
+  {
+   "t": "4. Minds Are Insecure",
+   "from": 4,
+   "to": 4,
+   "s": "Buyers feel risk and follow what others buy."
+  },
+  {
+   "t": "5. Minds Don't Change",
+   "from": 5,
+   "to": 5,
+   "s": "Changing an established perception rarely works."
+  },
+  {
+   "t": "6. Minds Can Lose Focus",
+   "from": 6,
+   "to": 6,
+   "s": "[[concept:extension]] blurs what a brand stands for."
+  },
+  {
+   "t": "7. Repositioning: Where Positioning Is At",
+   "from": 7,
+   "to": 7,
+   "s": "[[concept:reposition]] as markets, technology and tastes move."
+  },
+  {
+   "t": "8. Repositioning a Software Company",
+   "from": 8,
+   "to": 8,
+   "s": "The Lotus case."
+  },
+  {
+   "t": "9. Repositioning an Ice Cream Company",
+   "from": 9,
+   "to": 9,
+   "s": "The Carvel case."
+  },
+  {
+   "t": "10. Repositioning an Accounting Firm",
+   "from": 10,
+   "to": 10,
+   "s": "The KPMG case."
+  },
+  {
+   "t": "11. Repositioning Political Candidates",
+   "from": 11,
+   "to": 11,
+   "s": "Positioning the opponent as well as yourself."
+  },
+  {
+   "t": "12. Repositioning a Television Show",
+   "from": 12,
+   "to": 12,
+   "s": "The Entertainment Tonight case."
+  },
+  {
+   "t": "13. Repositioning an Oil Company",
+   "from": 13,
+   "to": 13,
+   "s": "Giving several brands distinct roles."
+  },
+  {
+   "t": "14. Minds Work by Ear",
+   "from": 14,
+   "to": 14,
+   "s": "Ideas are verbal first; pictures support them."
+  },
+  {
+   "t": "15. Secrets to Finding a Good Name",
+   "from": 15,
+   "to": 15,
+   "s": "The [[concept:name]] is the key decision."
+  },
+  {
+   "t": "16. Getting Around a Bad Name",
+   "from": 16,
+   "to": 16,
+   "s": "Change it, revive one, or work around it."
+  },
+  {
+   "t": "17. Naming a Category",
+   "from": 17,
+   "to": 17,
+   "s": "Say in simple words what you are selling."
+  },
+  {
+   "t": "18. Research Can Confuse You",
+   "from": 18,
+   "to": 18,
+   "s": "Treat research like doubtful intelligence."
+  },
+  {
+   "t": "19. The Positioning Power of PR",
+   "from": 19,
+   "to": 19,
+   "s": "[[concept:publicity]] first, advertising second."
+  },
+  {
+   "t": "20. Six Positioning Pitfalls",
+   "from": 20,
+   "to": 20,
+   "s": "Ignoring the obvious, waiting for the future, being cute and more."
+  },
+  {
+   "t": "21. The Right People in the Room",
+   "from": 21,
+   "to": 21,
+   "s": "New positions die when top decision makers are absent."
+  }
+ ],
+ "unit": "ch."
+}

@@ -1,0 +1,233 @@
+{
+ "id": "01",
+ "title": "Reality in Advertising",
+ "author": "Rosser Reeves",
+ "year": 1961,
+ "core": "Advertising sells when it carries one clear, unique proposition and repeats it.",
+ "modelName": "Unique Selling Proposition",
+ "model": [
+  "Make a proposition: buy this and get this benefit",
+  "Make it one the competitor cannot or does not offer",
+  "Make it strong enough to move people, then keep it"
+ ],
+ "cover": "covers/01.jpg",
+ "ledger": "https://app.notion.com/p/43fbf7fa20a68155b1cde95fa4ed7815",
+ "chapters": [
+  {
+   "t": "1. A Common Fallacy",
+   "from": 19,
+   "to": 21,
+   "s": "Sales alone cannot judge advertising; many other factors move them."
+  },
+  {
+   "t": "2. The Pulled and the Unpulled",
+   "from": 22,
+   "to": 24,
+   "s": "Compare usage among people who remember the advertising with those who do not: [[concept:pull]]."
+  },
+  {
+   "t": "3. Inside 180,000,000 Heads",
+   "from": 25,
+   "to": 28,
+   "s": "Research can measure what advertising puts into people's heads."
+  },
+  {
+   "t": "4. The Penetrated People",
+   "from": 29,
+   "to": 33,
+   "s": "How many people remember the message, which changing it can halve."
+  },
+  {
+   "t": "5. The Pulled-over People",
+   "from": 34,
+   "to": 38,
+   "s": "Some admired campaigns are remembered yet move nobody to buy."
+  },
+  {
+   "t": "6. The Extra Edge",
+   "from": 39,
+   "to": 40,
+   "s": "Better principles make the same budget work harder."
+  },
+  {
+   "t": "7. The Life Expectancy of Advertising",
+   "from": 41,
+   "to": 44,
+   "s": "Memory of a message decays unless it keeps running."
+  },
+  {
+   "t": "8. The Multi-Million Dollar Error",
+   "from": 45,
+   "to": 49,
+   "s": "Changing campaigns throws away penetration already paid for."
+  },
+  {
+   "t": "9. The Advertising Burning Glass",
+   "from": 50,
+   "to": 52,
+   "s": "Focus the message; the mind carries only a little."
+  },
+  {
+   "t": "10. No More Room in the Box",
+   "from": 53,
+   "to": 56,
+   "s": "One brand's gain in memory is another's loss."
+  },
+  {
+   "t": "11. The Beginning of Reality",
+   "from": 57,
+   "to": 59,
+   "s": "A good campaign can run for years."
+  },
+  {
+   "t": "12. The Window Dressers",
+   "from": 60,
+   "to": 61,
+   "s": "Attractive display without a selling message."
+  },
+  {
+   "t": "13. The Copy Leverage",
+   "from": 62,
+   "to": 65,
+   "s": "The [[concept:usp]] and its three-part definition."
+  },
+  {
+   "t": "14. The Tired Art of Puffery",
+   "from": 66,
+   "to": 69,
+   "s": "Most campaigns make no real proposition."
+  },
+  {
+   "t": "15. The Three Big Roads to Rome",
+   "from": 70,
+   "to": 75,
+   "s": "Unique product, pre-empted claim, or assumed uniqueness."
+  },
+  {
+   "t": "16. The Deceptive Differential",
+   "from": 76,
+   "to": 78,
+   "s": "Differences must be real enough for the buyer to notice."
+  },
+  {
+   "t": "17. The Emersonian Mousetrap",
+   "from": 79,
+   "to": 82,
+   "s": "A better product still has to be told well."
+  },
+  {
+   "t": "18. No Bed for Procrustes",
+   "from": 83,
+   "to": 85,
+   "s": "A proposition may be shown as well as said."
+  },
+  {
+   "t": "19. The Freudian Hoax",
+   "from": 86,
+   "to": 90,
+   "s": "Doubts about depth-psychology research."
+  },
+  {
+   "t": "20. The Madison Avenue Lure",
+   "from": 91,
+   "to": 92,
+   "s": "Where motivation research is and is not useful."
+  },
+  {
+   "t": "21. The Brand Imagists",
+   "from": 93,
+   "to": 99,
+   "s": "Image advertising tends to obscure the claim."
+  },
+  {
+   "t": "22. The Law of Calculated Risk",
+   "from": 100,
+   "to": 102,
+   "s": "Feeling campaigns succeed much less often than claim campaigns."
+  },
+  {
+   "t": "23. The Two Faces of Advertising",
+   "from": 103,
+   "to": 107,
+   "s": "What a commercial says to the public may differ from what was intended."
+  },
+  {
+   "t": "24. The Good and the Awful",
+   "from": 108,
+   "to": 111,
+   "s": "Testing separates commercials that transfer the idea from those that do not."
+  },
+  {
+   "t": "25. How Repetitive Is Repetitive?",
+   "from": 112,
+   "to": 114,
+   "s": "A commercial can keep selling long after its makers tire of it."
+  },
+  {
+   "t": "26. The Vampire Claim",
+   "from": 115,
+   "to": 118,
+   "s": "Secondary claims drain the main claim."
+  },
+  {
+   "t": "27. The Vampire Video",
+   "from": 119,
+   "to": 123,
+   "s": "Distracting pictures steal from the message."
+  },
+  {
+   "t": "28. The Advertising Tool",
+   "from": 124,
+   "to": 129,
+   "s": "Lock the picture to the words."
+  },
+  {
+   "t": "29. The Most Dangerous Word",
+   "from": 130,
+   "to": 135,
+   "s": "Originality pursued for itself."
+  },
+  {
+   "t": "30. A New Definition",
+   "from": 136,
+   "to": 139,
+   "s": "Advertising redefined as getting a proposition into heads."
+  },
+  {
+   "t": "31. The Best Way to Sow the Seeds",
+   "from": 140,
+   "to": 145,
+   "s": "Reach more homes rather than the same homes."
+  },
+  {
+   "t": "32. Reality Sell",
+   "from": 147,
+   "to": 149,
+   "s": "A case that applied all the principles."
+  },
+  {
+   "t": "33. Some Principles About Principles",
+   "from": 150,
+   "to": 153,
+   "s": "They apply to cars, appliances and institutions too."
+  },
+  {
+   "t": "34. The Madison Avenue Myth",
+   "from": 154,
+   "to": 160,
+   "s": "Advertising cannot create needs at will; the product comes first."
+  },
+  {
+   "t": "35. The New Entrepreneurs",
+   "from": 161,
+   "to": 166,
+   "s": "Advertising lets new products force entrenched firms to improve."
+  },
+  {
+   "t": "36. A Call for Cannon Balls",
+   "from": 167,
+   "to": 170,
+   "s": "Test advertising theories by experiment."
+  }
+ ]
+}

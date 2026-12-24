@@ -1,0 +1,71 @@
+{
+ "id": "17",
+ "title": "Way of the Wolf",
+ "author": "Jordan Belfort",
+ "year": 2017,
+ "core": "A sale closes when the buyer is certain about the product, you and the company.",
+ "modelName": "Three certainties",
+ "model": [
+  "The product",
+  "You",
+  "The company behind it"
+ ],
+ "cover": "covers/17.jpg",
+ "ledger": "https://app.notion.com/p/43fbf7fa20a6810887cfea3967013661",
+ "chapters": [
+  {
+   "t": "Prologue and cracking the code",
+   "from": 6,
+   "to": 26,
+   "s": "Every sale is the same: the buyer must be certain about the product, the seller and the company."
+  },
+  {
+   "t": "Inventing the Straight Line",
+   "from": 27,
+   "to": 46,
+   "s": "Keep the prospect on a [[concept:line]] from opening to close."
+  },
+  {
+   "t": "The first four seconds",
+   "from": 47,
+   "to": 62,
+   "s": "Be seen as sharp, enthusiastic and an authority at once."
+  },
+  {
+   "t": "State management",
+   "from": 63,
+   "to": 81,
+   "s": "Anchoring certainty, clarity, confidence and courage."
+  },
+  {
+   "t": "Tonality and body language",
+   "from": 82,
+   "to": 108,
+   "s": "Ten tonalities, listening, space and pacing."
+  },
+  {
+   "t": "Prospecting and intelligence",
+   "from": 109,
+   "to": 127,
+   "s": "Sift out those who will not buy and ask questions with permission."
+  },
+  {
+   "t": "Certainty, charisma and scripts",
+   "from": 128,
+   "to": 152,
+   "s": "Sound like an expert and write the presentation."
+  },
+  {
+   "t": "Looping and closing",
+   "from": 153,
+   "to": 182,
+   "s": "Deflect objections, raise certainty and ask again."
+  },
+  {
+   "t": "Close",
+   "from": 183,
+   "to": 184,
+   "s": "Persuade without giving up ethics."
+  }
+ ]
+}

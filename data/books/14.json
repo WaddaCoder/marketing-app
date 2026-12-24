@@ -1,0 +1,89 @@
+{
+ "id": "14",
+ "title": "Repositioning",
+ "author": "Jack Trout with Steve Rivkin",
+ "year": 2009,
+ "core": "Adjust how people see you when competition, change or crisis moves the ground.",
+ "modelName": "The three pressures",
+ "model": [
+  "Competition",
+  "Change",
+  "Crisis"
+ ],
+ "cover": "covers/14.jpg",
+ "ledger": "https://app.notion.com/p/43fbf7fa20a6819f9c67d026ead3e401",
+ "chapters": [
+  {
+   "t": "Prologue and The Foundation",
+   "from": 6,
+   "to": 24,
+   "s": "[[concept:reposition]] rests on how minds work: limited, confused, insecure, fixed, and able to lose focus."
+  },
+  {
+   "t": "The Rise of Competition",
+   "from": 25,
+   "to": 38,
+   "s": "Choice has exploded through the law of division."
+  },
+  {
+   "t": "Repositioning the competition",
+   "from": 39,
+   "to": 56,
+   "s": "Hang a negative that makes sense at once, and set up your positive."
+  },
+  {
+   "t": "Change: evolving the brand",
+   "from": 57,
+   "to": 79,
+   "s": "Sustaining technology, renaming, new uses and convergence."
+  },
+  {
+   "t": "Bigness",
+   "from": 80,
+   "to": 95,
+   "s": "Size brings complexity and inward focus."
+  },
+  {
+   "t": "Perils of growth",
+   "from": 96,
+   "to": 116,
+   "s": "Wall Street targets and the loss of focus."
+  },
+  {
+   "t": "Crisis",
+   "from": 117,
+   "to": 130,
+   "s": "Repositioning when the game suddenly changes, with cars and nuclear power."
+  },
+  {
+   "t": "Price and value",
+   "from": 131,
+   "to": 148,
+   "s": "Answer low price with service, value or a better way to sell expensive goods."
+  },
+  {
+   "t": "Minds, time and publicity",
+   "from": 149,
+   "to": 168,
+   "s": "Readjust perceptions rather than change minds; [[concept:publicity]] first, advertising second."
+  },
+  {
+   "t": "The CEO and the right people",
+   "from": 169,
+   "to": 194,
+   "s": "Repositioning begins and ends with the chief executive."
+  },
+  {
+   "t": "Repositioning is obvious",
+   "from": 195,
+   "to": 210,
+   "s": "Obvious strategies for General Motors, a hospital, New Zealand and Sears."
+  },
+  {
+   "t": "Epilogue",
+   "from": 211,
+   "to": 213,
+   "s": "A journey that began with positioning in 1969."
+  }
+ ]
+}

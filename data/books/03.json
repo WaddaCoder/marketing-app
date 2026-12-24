@@ -1,0 +1,120 @@
+{
+ "id": "03",
+ "title": "Marketing Warfare",
+ "author": "Al Ries and Jack Trout",
+ "year": 1986,
+ "core": "Marketing is a battle for the mind, and your rank decides your strategy.",
+ "modelName": "Four kinds of war",
+ "model": [
+  "Defensive: only the leader",
+  "Offensive: attack a weakness in the leader's strength",
+  "Flanking: move into uncontested ground",
+  "Guerrilla: hold a segment small enough to defend"
+ ],
+ "cover": "covers/03.jpg",
+ "ledger": "https://app.notion.com/p/43fbf7fa20a6816eba5edb5e96773c69",
+ "chapters": [
+  {
+   "t": "Introduction. Marketing Is War",
+   "from": 10,
+   "to": 17,
+   "s": "Marketing is a contest with competitors, not only a matter of serving customer needs."
+  },
+  {
+   "t": "1. 2500 Years of War",
+   "from": 18,
+   "to": 31,
+   "s": "Military history, from Marathon to the world wars, supplies the lessons."
+  },
+  {
+   "t": "2. The Principle of Force",
+   "from": 32,
+   "to": 39,
+   "s": "Larger forces usually win; better people or products do not cancel the arithmetic."
+  },
+  {
+   "t": "3. The Superiority of the Defense",
+   "from": 40,
+   "to": 45,
+   "s": "An entrenched position is very hard to take; surprise is rare."
+  },
+  {
+   "t": "4. The New Era of Competition",
+   "from": 46,
+   "to": 51,
+   "s": "Business borrows military language and should also borrow military thinking."
+  },
+  {
+   "t": "5. The Nature of the Battleground",
+   "from": 52,
+   "to": 57,
+   "s": "The battleground is the prospect's mind, mapped as mountains held or free."
+  },
+  {
+   "t": "6. The Strategic Square",
+   "from": 58,
+   "to": 63,
+   "s": "Position decides the type of warfare: defensive, offensive, flanking or guerrilla."
+  },
+  {
+   "t": "7. Principles of Defensive Warfare",
+   "from": 64,
+   "to": 75,
+   "s": "For the leader only: attack yourself and always block strong moves."
+  },
+  {
+   "t": "8. Principles of Offensive Warfare",
+   "from": 76,
+   "to": 91,
+   "s": "For number two or three: find a weakness in the leader's strength and attack narrowly."
+  },
+  {
+   "t": "9. Principles of Flanking Warfare",
+   "from": 92,
+   "to": 109,
+   "s": "Move into uncontested ground, keep surprise, and pursue hard."
+  },
+  {
+   "t": "10. Principles of Guerrilla Warfare",
+   "from": 110,
+   "to": 125,
+   "s": "Hold a segment small enough to defend, never act like the leader, be ready to leave."
+  },
+  {
+   "t": "11. The Cola War",
+   "from": 126,
+   "to": 145,
+   "s": "Pepsi's attacks and Coke's mistakes, ending with New Coke."
+  },
+  {
+   "t": "12. The Beer War",
+   "from": 146,
+   "to": 163,
+   "s": "Budweiser, Heineken, Miller and Coors, and the cost of flanking yourself."
+  },
+  {
+   "t": "13. The Burger War",
+   "from": 164,
+   "to": 175,
+   "s": "McDonald's line extension and the openings used by Burger King, Wendy's and White Castle."
+  },
+  {
+   "t": "14. The Computer War",
+   "from": 176,
+   "to": 195,
+   "s": "IBM, DEC and Apple on defense, flank and attack."
+  },
+  {
+   "t": "15. Strategy and Tactics",
+   "from": 196,
+   "to": 213,
+   "s": "Strategy should be built up from tactics, with one point of attack and reserves."
+  },
+  {
+   "t": "16. The Marketing General",
+   "from": 214,
+   "to": 222,
+   "s": "Flexibility, mental courage, boldness and knowledge of the facts."
+  }
+ ]
+}

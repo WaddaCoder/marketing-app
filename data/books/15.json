@@ -1,0 +1,59 @@
+{
+ "id": "15",
+ "title": "Visual Hammer",
+ "author": "Laura Ries",
+ "year": 2012,
+ "core": "A [[concept:hammer]] drives the verbal idea into the mind.",
+ "modelName": "Hammer and nail",
+ "model": [
+  "Choose the word you want to own (the nail)",
+  "Find a visual that proves it (the hammer)",
+  "Use both consistently"
+ ],
+ "cover": "covers/15.jpg",
+ "ledger": "https://app.notion.com/p/43fbf7fa20a68120a78ec25c65601880",
+ "chapters": [
+  {
+   "t": "Introduction: words and the visual",
+   "from": 9,
+   "to": 14,
+   "s": "A verbal idea enters the mind with the help of a [[concept:hammer]]."
+  },
+  {
+   "t": "The hammer and the verbal nail",
+   "from": 15,
+   "to": 40,
+   "s": "Coke's bottle, BMW's driving and what happens when a trademark has no idea behind it."
+  },
+  {
+   "t": "Shape, colour and product",
+   "from": 41,
+   "to": 70,
+   "s": "Colour, shape and the product itself as the visual."
+  },
+  {
+   "t": "Packaging, action and demonstration",
+   "from": 71,
+   "to": 100,
+   "s": "Bottles, motion, founders and demonstrations."
+  },
+  {
+   "t": "Symbols and celebrities",
+   "from": 101,
+   "to": 124,
+   "s": "Company symbols and the risks of borrowed fame."
+  },
+  {
+   "t": "Animals and characters",
+   "from": 125,
+   "to": 150,
+   "s": "Animals, mascots and invented characters."
+  },
+  {
+   "t": "Making a visual hammer",
+   "from": 151,
+   "to": 159,
+   "s": "Verbal habits and the left brain get in the way."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "id": "13",
+ "title": "War in the Boardroom",
+ "author": "Al Ries and Laura Ries",
+ "year": 2009,
+ "core": "Left-brain management and right-brain marketing think differently, and brands suffer when management wins by default.",
+ "modelName": "Contrasts",
+ "model": [
+  "Reality versus perception",
+  "Better product versus different product",
+  "Expanding the brand versus narrowing it",
+  "Words versus visuals"
+ ],
+ "cover": "covers/13.jpg",
+ "ledger": "https://app.notion.com/p/43fbf7fa20a6811d8253d17c9d057aae",
+ "chapters": [
+  {
+   "t": "Preface and Introduction: the velvet curtain",
+   "from": 11,
+   "to": 30,
+   "s": "Left-brain management and right-brain marketing see the same question differently."
+  },
+  {
+   "t": "Reality against perception",
+   "from": 31,
+   "to": 58,
+   "s": "Managers defend the better product; marketers work on how it is seen."
+  },
+  {
+   "t": "Products, lines and focus",
+   "from": 59,
+   "to": 104,
+   "s": "Better products, full lines and many targets against one narrow idea."
+  },
+  {
+   "t": "Time, names and consistency",
+   "from": 105,
+   "to": 200,
+   "s": "New categories grow slowly and deserve new names; ideas need years."
+  },
+  {
+   "t": "Holes and differentiation",
+   "from": 201,
+   "to": 260,
+   "s": "Name the pigeonhole, avoid initials and coupons, and be the opposite."
+  },
+  {
+   "t": "Focus, growth and persuading management",
+   "from": 261,
+   "to": 290,
+   "s": "Expansion erodes brands; sell ideas to managers by analogy."
+  }
+ ]
+}
