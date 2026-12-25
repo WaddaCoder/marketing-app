@@ -10,7 +10,7 @@ function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;
 function by(a,i){return a.filter(function(x){return x.id===i})[0]}
 // [[concept:id]] and [[book:id|words to show]] in any data text become links
 function rich(s){return esc(s||'').replace(/\[\[(concept|book):([\w-]+)(?:\|([^\]]+))?\]\]/g,function(m,t,i,label){var o=by(t==='book'?D.books:D.concepts,i);return o?'<a class="link" href="'+(t==='book'?'#book-'+i:conceptHref(i))+'">'+(label||esc(o.title||o.name))+'</a>':(label||'')})}
-function moduleFor(c){return D.modules.filter(function(m){return m.conceptId===c})[0]}
+function moduleFor(c){return D.modules.filter(function(m){return m.covers.indexOf(c)>-1})[0]}
 function conceptHref(c){var m=moduleFor(c);return m?'#module-'+m.id:'#concept-'+c}
 function size(n){step=Math.max(0,Math.min(LADDER.length-1,n));document.documentElement.style.setProperty('--fs',LADDER[step]);set('mk_fs',step)}
 function li(a){return'<ul>'+a.map(function(x){return'<li>'+esc(x)+'</li>'}).join('')+'</ul>'}
@@ -21,6 +21,7 @@ var G='#C9A84C',O='#4CAF7A',W='#D9A441';
 function box(x,y,w,t,c){return'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="42" rx="8" fill="#142033" stroke="'+c+'"/><text x="'+(x+w/2)+'" y="'+(y+26)+'" text-anchor="middle">'+t+'</text>'}
 function svg(h,b,l){return'<svg viewBox="0 0 340 '+h+'" role="img" aria-label="'+l+'">'+b+'</svg>'}
 var FIG={
+ladder:svg(200,'<path d="M90 10V190M250 10V190" stroke="#25374F" stroke-width="4"/>'+box(80,14,180,'1  Leader',G)+box(80,66,180,'2  Against the leader',O)+box(80,118,180,'3  Find a hole',W),'A ladder with the leader on the top rung, the challenger second and the third looking for a hole'),
 spectrum:svg(150,box(8,12,100,'Generic name',W)+box(120,12,100,'Almost generic',G)+box(232,12,100,'Coined',G)+'<path d="M10 76H330" stroke="#25374F" stroke-width="2"/><text x="10" y="96">describes the category</text><text x="330" y="96" text-anchor="end">means nothing yet</text>'+box(70,104,200,'Goal: your brand = the word',O),'Spectrum from generic to coined, with the goal of the brand becoming the word'),
 two:svg(130,box(70,10,200,'Category: energy drink',G)+'<path d="M170 52V76" stroke="#C9A84C" stroke-width="2"/>'+box(70,76,200,'Brand: Red Bull',O),'Category name above brand name'),
 seesaw:svg(130,'<path d="M40 40L300 90" stroke="#C9A84C" stroke-width="5"/><path d="M170 65l-22 45h44z" fill="#25374F"/><text x="40" y="28">New product up</text><text x="300" y="116" text-anchor="end">Old product down</text>','Seesaw: new product rises, old sinks')};
@@ -48,11 +49,12 @@ function crumb(href,l){return'<p><a class="pill" href="'+href+'">‹ '+l+'</a></
 
 var screens={
 home:function(){var n=D.modules.length;
-return'<div class="banner">'+n+' topic is written in depth. The other '+shortConcepts().length+' are short entries, to be rewritten one at a time.</div><input type="search" id="q" placeholder="Search topics, books, examples" aria-label="Search"><div id="res"></div>'},
-module:function(){var m=by(D.modules,id);if(!m)return null;var b=m.boundary,c=by(D.concepts,m.conceptId);
+return'<div class="banner">'+n+' topics are written in depth, covering '+(D.concepts.length-shortConcepts().length)+' of '+D.concepts.length+' ideas. The other '+shortConcepts().length+' are short entries, still to be written.</div><input type="search" id="q" placeholder="Search topics, books, examples" aria-label="Search"><div id="res"></div>'},
+module:function(){var m=by(D.modules,id);if(!m)return null;var b=m.boundary;
 var h=crumb('#home','Modules')+'<div class="hero"><h3>'+esc(m.title)+'</h3><div class="mute">'+esc(m.coverage)+'</div><q>'+esc(m.hero)+'</q><div class="mute">'+esc(m.heroBy)+'</div></div><div class="banner">'+esc(m.note)+'</div>'+expandTools+m.rails.map(moduleRail).join('')+
 '<div class="sec"><h4>'+esc(b.title)+'</h4><p class="mute">'+esc(b.intro)+'</p>'+table(b.head,b.rows)+'</div>';
-if(c){h+='<h2>Examples from the books</h2>'+rows(shown().filter(function(e){return e.concept===c.id}).map(exRow),'None added yet.')+'<h2>Linked ideas</h2><p>'+c.related.map(function(r){var x=by(D.concepts,r);return x?'<a class="pill" href="'+conceptHref(r)+'">'+esc(x.name)+'</a>':''}).join(' ')+'</p>'}
+var linked=[];m.covers.forEach(function(k){by(D.concepts,k).related.forEach(function(r){if(m.covers.indexOf(r)<0&&linked.indexOf(r)<0)linked.push(r)})});
+h+='<h2>Examples from the books</h2>'+rows(shown().filter(function(e){return m.covers.indexOf(e.concept)>-1}).map(exRow),'None added yet.')+'<h2>Linked ideas</h2><p>'+linked.map(function(r){var x=by(D.concepts,r);return x?'<a class="pill" href="'+conceptHref(r)+'">'+esc(x.name)+'</a>':''}).join(' ')+'</p>';
 h+='<div class="fork"><b>Where next?</b><div class="tools"><button class="pill'+(fork==='spar'?' on':'')+'" data-fork="spar">Spar on this</button><button class="pill'+(fork!=='spar'?' on':'')+'" data-fork="explore">Keep exploring</button></div>';
 if(fork==='spar')h+='<p class="mute">'+esc(m.challenge.intro)+'</p>'+m.challenge.items.map(function(q){return'<div class="q">'+esc(q[0])+'<div><button class="pill" data-line="1">Show the line</button><div class="ans" hidden>'+esc(q[1])+'</div></div></div>'}).join('');
 return h+'</div><details><summary>Sources and further reading</summary>'+li(m.sources)+'</details><details><summary>Honest caveats</summary>'+li(m.caveats)+'</details>'},

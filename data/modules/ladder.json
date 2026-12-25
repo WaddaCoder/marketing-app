@@ -1,0 +1,379 @@
+{
+ "id": "ladder",
+ "covers": [
+  "mind",
+  "ladder",
+  "against",
+  "first",
+  "leadership",
+  "hole"
+ ],
+ "unit": "P",
+ "title": "Positioning and the ladder",
+ "subtitle": "The mind, the rungs, and what to do from each one",
+ "hero": "The mind is the battleground.",
+ "heroBy": "Al Ries and Jack Trout, Positioning, p.24 (wording shortened)",
+ "coverage": "12 rails. Status: Draft",
+ "status": "Draft",
+ "note": "Built from chapters 1 to 7 of Positioning, read in full, and the passages in the other books that mention a ladder or rung. The other books were not reread cover to cover.",
+ "rails": [
+  {
+   "t": "The crowded mind",
+   "s": "Why positioning exists",
+   "claim": [
+    "People receive far more messages than the mind can hold, so it protects itself: it screens out most of them and keeps what fits what it already knows.",
+    "The answer to a sharper problem is not a louder message. It is a simpler one, built from the receiver's end."
+   ],
+   "points": [
+    "Changing a mind that is made up is close to impossible, and advertising is a weak tool for it.",
+    "Select the one thing most likely to get through; do not try to say everything.",
+    "Look for the answer inside the prospect's mind, not inside the product.",
+    "Perception is what you work with, whether or not it matches your view of the truth.",
+    "The book's picture of the change: from the product era (a unique selling proposition), to the image era, to positioning."
+   ],
+   "pin": "Positioning, pp.14-26, 31-32",
+   "hook": "A brief lists eight messages the company wants the market to remember.",
+   "analogy": "A full sponge. Pouring harder only pushes something else out."
+  },
+  {
+   "t": "Get there first",
+   "s": "The easy way into the mind",
+   "claim": [
+    "The easiest way into a mind is to be the first to arrive. The first name is remembered and is very hard to dislodge; the second is often forgotten.",
+    "First means first in the mind, not first to invent."
+   ],
+   "points": [
+    "Lindbergh and Armstrong are remembered; the people who came next mostly are not.",
+    "Kodak, Kleenex, Xerox and Hertz held what they reached first.",
+    "Sperry-Rand built the computer, but IBM was first to take the computer position.",
+    "Columbus arrived first; Amerigo wrote about it and positioned it as a new continent, and got the name.",
+    "Michelob was not the first premium domestic beer, only the first to claim that place in the mind.",
+    "If you cannot be first, look for something you can be first in."
+   ],
+   "pin": "Positioning, pp.27-33",
+   "hook": "The team says: our product is better than the one already known.",
+   "analogy": "Footprints in fresh snow. The second walker mostly deepens the first set."
+  },
+  {
+   "t": "You see what you expect",
+   "s": "The filter at the door",
+   "claim": [
+    "The mind accepts new information only when it matches what is already there. Expectation shapes what people see and even what they taste."
+   ],
+   "points": [
+    "The same wine poured from a French bottle is judged differently.",
+    "Gablinger's beer was introduced as a diet product, people expected it to taste bad, and it did.",
+    "The average mind handles about seven units at a time, and for low-interest goods people can name only one or two brands.",
+    "To cope, people simplify and rank."
+   ],
+   "pin": "Positioning, pp.37-39",
+   "hook": "Someone plans to correct what the market wrongly believes.",
+   "analogy": "A doorman with a guest list. Names he does not recognise stay outside."
+  },
+  {
+   "t": "The product ladder",
+   "s": "One ladder per category",
+   "claim": [
+    "People rank brands in the mind. Picture a ladder for each category, with one brand on each rung.",
+    "To gain share you must dislodge the brand above, which is usually impossible, or relate your brand to it."
+   ],
+   "points": [
+    "A high-interest product (cola, toothpaste, cars) has many rungs; a low-interest one has few; a few, such as caskets, have none.",
+    "The mind uses the ladder to decide what to believe: a claim that does not fit your rung is ignored.",
+    "The books' rule of thumb: you hold about twice the share of the brand below and half that of the brand above.",
+    "A new category needs a new ladder, and it is easier to carry in when tied to an old one: the horseless carriage.",
+    "One brand name cannot sit on two ladders at once."
+   ],
+   "pin": "Positioning, pp.39-40; 22 Laws of Marketing, pp.48-51; In Search of the Obvious, pp.190-191; Trout on Strategy, pp.33-34",
+   "hook": "You are about to write a plan that never mentions the competitor.",
+   "analogy": "A school merit list kept from memory: the top few names come easily, the rest blur.",
+   "fig": "ladder"
+  },
+  {
+   "t": "Which rung are you on?",
+   "s": "Strategy follows position",
+   "claim": [
+    "Your strategy depends on how early you entered the mind and therefore which rung you hold. Be honest about the rung before writing a word of advertising."
+   ],
+   "points": [
+    "Ask: are we on the top rung, the second, lower, or not on the ladder at all?",
+    "A small ladder may be worse than a lower rung on a big one.",
+    "7-Up led the small lemon-lime ladder, then tied itself to the much bigger cola ladder.",
+    "Over time many categories settle into two main rungs."
+   ],
+   "pin": "22 Laws of Marketing, pp.47-52, 54-57; Positioning, p.42",
+   "hook": "A target is set to become number one with no weakness in the leader to exploit.",
+   "analogy": "You cannot plan a climb without knowing which step your foot is on.",
+   "table": {
+    "title": "The Avis lesson",
+    "head": [
+     "Move",
+     "What happened",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Claimed to have the finest service",
+      "Not believed",
+      "Not on the top rung of the reader's ladder"
+     ],
+     [
+      "Admitted being No. 2",
+      "Made money after 13 years of losses",
+      "Related itself to Hertz"
+     ],
+     [
+      "Announced it would be No. 1",
+      "Dropped the one idea it owned",
+      "Advertised a wish"
+     ]
+    ]
+   }
+  },
+  {
+   "t": "Position against the leader",
+   "s": "Make the leader your reference point",
+   "claim": [
+    "The competitor's position matters as much as your own, sometimes more. A company that was not first can be first to occupy the place opposite the leader."
+   ],
+   "points": [
+    "Avis is only number two, so it tries harder: the line worked because it pointed at Hertz, not because of the trying.",
+    "Avis made $1.2 million in the first year, $2.6 million in the second and $5 million in the third.",
+    "Study where the leader is strong and turn that strength into a weakness.",
+    "Burger King and Pepsi are given as brands doing the same in their ladders."
+   ],
+   "pin": "Positioning, pp.40-42; 22 Laws of Marketing, p.60",
+   "hook": "You are second and tempted to copy the leader.",
+   "analogy": "A judo throw: the bigger the opponent, the more weight there is to use."
+  },
+  {
+   "t": "Climb another ladder",
+   "s": "Borrow, or build a new one",
+   "claim": [
+    "If your own ladder is small or your idea is new, attach yourself to a ladder that is already in the mind."
+   ],
+   "points": [
+    "7-Up called itself the uncola and became the alternative to colas, which made up almost two of every three soft drinks.",
+    "WLKW in Providence went from also-ran to number one as the unrock station.",
+    "Name a new thing by what it is not: lead-free, sugar-free, off-track.",
+    "The idea is found in the drinker's head, not inside the can."
+   ],
+   "pin": "Positioning, pp.40, 42; 22 Laws of Marketing, p.52",
+   "hook": "Buyers have no word yet for what you sell.",
+   "analogy": "A creeper climbing a standing wall instead of growing its own trunk."
+  },
+  {
+   "t": "Stay with what worked",
+   "s": "The trap after success",
+   "claim": [
+    "Success needs consistency over years. The usual failure is to forget what made you successful."
+   ],
+   "points": [
+    "After being bought, Avis announced it would be number one, leaving the underdog position that had won sympathy.",
+    "Avis then ran many themes; the one people still recall is number two.",
+    "You cannot ignore the competitor's position, and you should not walk away from your own."
+   ],
+   "pin": "Positioning, pp.42-43",
+   "hook": "New management wants a new theme because it is tired of the old one.",
+   "analogy": "A singer tired of her one great song, though the audience came to hear it."
+  },
+  {
+   "t": "You can't get there from here",
+   "s": "Some positions cannot be reached",
+   "claim": [
+    "Some targets cannot be reached from where you stand, whatever the budget or effort. Recognising this early saves money."
+   ],
+   "points": [
+    "RCA attacked IBM head-on in computers and lost about $250 million.",
+    "Ries and Trout had written in 1969 that a head-on attack on IBM could not work.",
+    "The better route is to build on a position you already own: RCA in communications, NCR in retail cash registers.",
+    "Where the case is hopeless, leave. GE's Reginald Jones recommended getting out of computers, and later headed the company.",
+    "Extra effort pays early, while leadership is still open."
+   ],
+   "pin": "Positioning, pp.45-50",
+   "hook": "The answer on the table is: try harder and spend more.",
+   "analogy": "Pushing a door marked pull."
+  },
+  {
+   "t": "The leader's job",
+   "s": "Hold the top rung",
+   "claim": [
+    "The first brand into the mind gets, on average, twice the long-term share of the second. Its task is to keep the original idea alive and not to brag."
+   ],
+   "points": [
+    "Do not advertise that you are number one; it sounds insecure. Sell the category.",
+    "The real thing: Coca-Cola's line makes every other cola an imitation.",
+    "Cover moves: adopt a promising development early, as cheap insurance.",
+    "Cover with a new brand, as Procter & Gamble does with Tide beside Ivory, not by stretching the old name.",
+    "The power comes from the position the product owns, not from the size of the company: Xerox in computers started at zero."
+   ],
+   "pin": "Positioning, pp.51-59",
+   "hook": "The leader wants a campaign announcing its own leadership.",
+   "analogy": "A king who keeps saying he is king invites the question."
+  },
+  {
+   "t": "The follower finds a hole",
+   "s": "Cherchez le creneau",
+   "claim": [
+    "A better copy of the leader usually fails. Look for a space in the mind that nobody owns, then fill it."
+   ],
+   "points": [
+    "Size: Volkswagen's think small stated a position and challenged bigger is better.",
+    "High price: Michelob, Piaget. Be first, with a real product story, in a category ready to pay.",
+    "Low price: often suits new products that buyers see as a risk.",
+    "Sex and age: Marlboro, Virginia Slims, Charlie, Aim toothpaste.",
+    "Time of day, distribution and heavy users: Nyquil, L'eggs, Schaefer.",
+    "Timing decides: Lorillard's Luke and the feminine Eve came too late."
+   ],
+   "pin": "Positioning, pp.61-66",
+   "hook": "The launch plan is the leader's product, slightly improved.",
+   "analogy": "Do not queue at the crowded counter; find the window that has no one at it.",
+   "table": {
+    "title": "Kinds of hole",
+    "head": [
+     "Hole",
+     "Example",
+     "Condition"
+    ],
+    "rows": [
+     [
+      "Size",
+      "Volkswagen",
+      "No one else has claimed it"
+     ],
+     [
+      "High price",
+      "Michelob",
+      "First in the category, with a reason"
+     ],
+     [
+      "Low price",
+      "Video players, fax machines",
+      "New or risky-seeming products"
+     ],
+     [
+      "Sex",
+      "Marlboro, Virginia Slims",
+      "The obvious choice is not always best"
+     ],
+     [
+      "Age",
+      "Geritol, Aim",
+      "A clear group"
+     ],
+     [
+      "Time of day",
+      "Nyquil",
+      "A moment no one owns"
+     ],
+     [
+      "Distribution",
+      "L'eggs",
+      "A new place to buy"
+     ],
+     [
+      "Heavy user",
+      "Schaefer",
+      "Speaks to the frequent buyer"
+     ]
+    ]
+   }
+  },
+  {
+   "t": "Three traps",
+   "s": "Holes that are not there",
+   "claim": [
+    "A hole must exist in the prospect's mind. A gap in your factory or your laboratory is not one."
+   ],
+   "points": [
+    "Factory: the Edsel filled a gap in Ford's own range; the National Observer kept idle presses busy.",
+    "Technology: Frost 8/80 was sold as the first dry white whisky, but gin, vodka, rum and tequila were already there.",
+    "Everybody: trying to please all leaves no position, which is deadly for a brand starting from nothing."
+   ],
+   "pin": "Positioning, pp.66-68",
+   "hook": "The case for a product begins with: we have spare capacity.",
+   "analogy": "A key cut to fit your own drawer, not the customer's lock."
+  }
+ ],
+ "boundary": {
+  "title": "Where do you stand?",
+  "intro": "Every position the books describe, with the move for each. The grouping is mine.",
+  "head": [
+   "Your position",
+   "Do",
+   "Do not"
+  ],
+  "rows": [
+   [
+    "Leader, secure",
+    "Sell the category; keep the original idea; cover new moves",
+    "Advertise that you are No. 1"
+   ],
+   [
+    "Two brands neck and neck",
+    "Put in extra effort now; the winner tends to stay ahead",
+    "Assume a tie will last"
+   ],
+   [
+    "Clear No. 2",
+    "Position against the leader",
+    "Copy it, or claim you will pass it without a weakness to exploit"
+   ],
+   [
+    "No. 3 or lower",
+    "Find a hole, or move to a ladder where you can rank",
+    "Launch a me-too"
+   ],
+   [
+    "Not on any ladder yet",
+    "Get first into an open space",
+    "Try to please everybody"
+   ],
+   [
+    "New category",
+    "Carry in a new ladder, tied to an old one",
+    "Describe it with no point of reference"
+   ],
+   [
+    "Low-interest category (one or two rungs)",
+    "Aim to be the one name recalled",
+    "Expect buyers to weigh a long list"
+   ],
+   [
+    "Head-on against an entrenched leader",
+    "Build on a position you own, or withdraw",
+    "Spend more and try harder"
+   ]
+  ]
+ },
+ "challenge": {
+  "intro": "Say your answer first, then open the line.",
+  "items": [
+   [
+    "A third-ranked firm wants to say it is the best. What happens in the reader's mind?",
+    "The claim does not fit its rung, so it is set aside. It needs a hole or a different ladder."
+   ],
+   [
+    "Why did Avis succeed: because it tried harder, or for another reason?",
+    "It tied itself to Hertz. The effort line worked because it admitted the rung."
+   ],
+   [
+    "When is leaving a market the better strategy?",
+    "When the position cannot be reached from where you stand, as with GE in computers."
+   ]
+  ]
+ },
+ "sources": [
+  "Al Ries and Jack Trout, Positioning: The Battle for Your Mind (1981)",
+  "Al Ries and Jack Trout, The 22 Immutable Laws of Marketing (1993)",
+  "Jack Trout, Trout on Strategy (2004)",
+  "Jack Trout, In Search of the Obvious (2008)",
+  "Publication years are from my own knowledge and were not checked online. Page numbers are your files' pages."
+ ],
+ "caveats": [
+  "The figures on share and the rule of seven are the authors' claims, not tested by me.",
+  "The examples are from the books' own era; several companies have since changed or gone.",
+  "The analogies marked my gloss and the grouping in the position table are mine.",
+  "Only Positioning chapters 1 to 7 were read in full for this topic."
+ ]
+}
