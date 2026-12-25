@@ -21,6 +21,7 @@ var G='#C9A84C',O='#4CAF7A',W='#D9A441';
 function box(x,y,w,t,c){return'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="42" rx="8" fill="#142033" stroke="'+c+'"/><text x="'+(x+w/2)+'" y="'+(y+26)+'" text-anchor="middle">'+t+'</text>'}
 function svg(h,b,l){return'<svg viewBox="0 0 340 '+h+'" role="img" aria-label="'+l+'">'+b+'</svg>'}
 var FIG={
+line:svg(150,box(60,10,220,'Open',G)+box(60,90,220,'Close: certainty is high',O),'A straight line of rising certainty from the open to the close'),
 publicity:svg(150,box(60,10,220,'Publicity: the birth',G)+box(60,90,220,'Advertising: the upkeep',O),'Publicity launches a brand and advertising maintains it'),
 bottomup:svg(150,box(60,90,220,'Tactic that works at the front',G)+box(60,10,220,'Strategy built from it',O),'Strategy built upward from a working tactic'),
 enemy:svg(150,box(60,10,220,'Old idea in the mind',G)+box(60,90,220,'Your idea, set against it',O),'A new idea defined against the old one it opposes'),
@@ -57,7 +58,7 @@ function crumb(href,l){return'<p><a class="pill" href="'+href+'">‹ '+l+'</a></
 
 var screens={
 home:function(){var n=D.modules.length;
-return'<div class="banner">'+n+' topics are written in depth, covering '+(D.concepts.length-shortConcepts().length)+' of '+D.concepts.length+' ideas. The other '+shortConcepts().length+' are short entries, still to be written.</div><input type="search" id="q" placeholder="Search topics, books, examples" aria-label="Search"><div id="res"></div>'},
+return'<div class="banner">'+n+' topics are written in depth, covering '+(D.concepts.length-shortConcepts().length)+' of '+D.concepts.length+' ideas. '+(shortConcepts().length?'The other '+shortConcepts().length+' are short entries, still to be written.':'Each topic states which pages it was built from.')+'</div><input type="search" id="q" placeholder="Search topics, books, examples" aria-label="Search"><div id="res"></div>'},
 module:function(){var m=by(D.modules,id);if(!m)return null;var b=m.boundary;
 var h=crumb('#home','Modules')+'<div class="hero"><h3>'+esc(m.title)+'</h3><div class="mute">'+esc(m.coverage)+'</div><q>'+esc(m.hero)+'</q><div class="mute">'+esc(m.heroBy)+'</div></div><div class="banner">'+esc(m.note)+'</div>'+expandTools+m.rails.map(moduleRail).join('')+
 '<div class="sec"><h4>'+esc(b.title)+'</h4><p class="mute">'+esc(b.intro)+'</p>'+table(b.head,b.rows)+'</div>';

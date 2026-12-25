@@ -1,5 +1,5 @@
 {
- "version": "1.9",
+ "version": "2.0",
  "date": "2026-12-26",
  "modules": [
   "data/modules/ladder.json",
@@ -11,6 +11,7 @@
   "data/modules/enemy.json",
   "data/modules/bottomup.json",
   "data/modules/publicity.json",
+  "data/modules/line.json",
   "data/modules/naming.json"
  ],
  "books": [
@@ -39,6 +40,11 @@
  "thinkers": "data/thinkers.json",
  "clashes": "data/clashes.json",
  "changelog": [
+  [
+   "2.0",
+   "26 Dec 2026",
+   "The Straight Line sale written. All 42 ideas are now covered by full topics."
+  ],
   [
    "1.9",
    "26 Dec 2026",

@@ -1,0 +1,300 @@
+{
+ "id": "line",
+ "covers": [
+  "line"
+ ],
+ "unit": "S",
+ "title": "The Straight Line sale",
+ "subtitle": "Building certainty from opening to close",
+ "hero": "Every sale is the same!",
+ "heroBy": "Jordan Belfort, Way of the Wolf, p.31",
+ "coverage": "12 rails. Status: Draft",
+ "status": "Draft",
+ "note": "Built from Way of the Wolf (pages 27 to 46 and 128 to 181) and the Straight Line Persuasion guide (pages 2 to 40). The other pages of Way of the Wolf were not read for this topic. Read the ethics table and the caveats before using any of it.",
+ "rails": [
+  {
+   "t": "Every sale is a straight line",
+   "s": "Open to close",
+   "claim": [
+    "The seller keeps the talk on a line from the opening to the close, with every step meant to raise the buyer's certainty."
+   ],
+   "points": [
+    "Objections and side talk pull the buyer off the line.",
+    "Inside set boundaries the buyer may talk while you build rapport and learn.",
+    "Outside them you have lost control.",
+    "Ask for the order at the end of a planned route."
+   ],
+   "pin": "Way of the Wolf, pp.31-34; Straight Line Persuasion guide, pp.6, 8",
+   "hook": "A sales talk wanders and ends with no ask.",
+   "analogy": "A boat keeps a heading while the current pushes it.",
+   "fig": "line"
+  },
+  {
+   "t": "The three tens",
+   "s": "What must be certain",
+   "claim": [
+    "The buyer needs high certainty about three things: the product, the seller and the company."
+   ],
+   "points": [
+    "Love the product.",
+    "Trust and connect with you.",
+    "Trust the company behind it.",
+    "Weakness in any one stops the sale."
+   ],
+   "pin": "Way of the Wolf, pp.41; Straight Line Persuasion guide, pp.17, 23",
+   "hook": "The buyer likes you but still does not buy.",
+   "analogy": "A stool needs all three legs."
+  },
+  {
+   "t": "Take control early",
+   "s": "The first seconds",
+   "claim": [
+    "In the first few seconds, come across as sharp, enthusiastic and an expert."
+   ],
+   "points": [
+    "The guide gives four seconds to set all three.",
+    "People judge by voice on the phone and by bearing in person.",
+    "Rapport comes from being seen as able to help, not from chatting about yourself."
+   ],
+   "pin": "Way of the Wolf, pp.45-46; Straight Line Persuasion guide, pp.12-13",
+   "hook": "The first minute is small talk and apologies.",
+   "analogy": "A pilot speaks calmly before take-off and people settle."
+  },
+  {
+   "t": "Gather intelligence",
+   "s": "Ask and listen",
+   "claim": [
+    "Ask planned questions, general first and then specific, to learn needs, past experience, values, pain and means."
+   ],
+   "points": [
+    "Ask permission to ask.",
+    "Listen at least twice as much as you speak.",
+    "Stop if the product does not suit the buyer.",
+    "Do not show your best points yet."
+   ],
+   "pin": "Way of the Wolf, pp.35-36, 148-150; Straight Line Persuasion guide, pp.21, 30-32",
+   "hook": "You are presenting before you know what the person needs.",
+   "analogy": "A doctor examines before prescribing."
+  },
+  {
+   "t": "Tonality and body language",
+   "s": "How it is said",
+   "claim": [
+    "Tone and bearing carry much of the meaning, so they are practised as skills."
+   ],
+   "points": [
+    "Charisma is treated as learnable: tone, body language, and not saying foolish things.",
+    "A money question put aggressively breaks rapport.",
+    "At the close use certainty, sincerity and reasonableness."
+   ],
+   "pin": "Way of the Wolf, pp.128-130; Straight Line Persuasion guide, pp.15, 21-22, 35",
+   "hook": "The words are right and the buyer still pulls back.",
+   "analogy": "The same note played harshly or gently is heard differently."
+  },
+  {
+   "t": "Write and drill the script",
+   "s": "Prepare the words",
+   "claim": [
+    "A script holds your best lines in order, so you can watch the buyer instead of hunting for words."
+   ],
+   "points": [
+    "Do not put every benefit up front.",
+    "Speak of benefits more than features.",
+    "Stop often to check agreement.",
+    "Write as people talk and read it aloud.",
+    "Every sentence must be accurate, with no key fact left out."
+   ],
+   "pin": "Way of the Wolf, pp.130-139",
+   "hook": "Each salesperson says something different, some of it wrong.",
+   "analogy": "An actor learns the lines so the feeling can come through."
+  },
+  {
+   "t": "Ask, then deflect",
+   "s": "The first objection",
+   "claim": [
+    "The sale is said to begin after the first objection. The first reply does not argue; it acknowledges and asks whether the idea makes sense."
+   ],
+   "points": [
+    "The book lists about a dozen common objections, many of them variants.",
+    "They are treated as cover for doubt.",
+    "Hear the person, then check how sure they are of the product.",
+    "If the answer is flatly negative, end politely."
+   ],
+   "pin": "Way of the Wolf, pp.153-159, 161",
+   "hook": "The reply to think about it is an argument.",
+   "analogy": "In judo you turn the push instead of meeting it."
+  },
+  {
+   "t": "Loop back and build",
+   "s": "Raise certainty again",
+   "claim": [
+    "Instead of repeating the close, go back into the presentation and add to the case for product, then seller, then company."
+   ],
+   "points": [
+    "Make the logical case first, then the emotional one.",
+    "Start at the buyer's level of enthusiasm and lift it.",
+    "Introduce yourself and your record again to build trust.",
+    "Each loop should add something new."
+   ],
+   "pin": "Way of the Wolf, pp.146-147, 160-169",
+   "hook": "You ask three times with nothing new in between.",
+   "analogy": "A second coat of paint covers what the first missed."
+  },
+  {
+   "t": "The action threshold",
+   "s": "How sure is sure enough",
+   "claim": [
+    "People differ in how certain they must be before buying. Lowering the risk they see lowers that bar."
+   ],
+   "points": [
+    "A money-back guarantee.",
+    "A cooling-off period.",
+    "Assurance of support.",
+    "Weigh the best and worst outcomes with them honestly.",
+    "A smaller first order."
+   ],
+   "pin": "Way of the Wolf, pp.43, 172-177",
+   "hook": "The buyer agrees with everything and still waits.",
+   "analogy": "A shallow step is easier than a high one."
+  },
+  {
+   "t": "Pain and urgency",
+   "s": "Why now",
+   "claim": [
+    "Unsolved pain makes people act. The system asks about it early and returns to it late."
+   ],
+   "points": [
+    "Find what worries the buyer and what happens if nothing changes.",
+    "The book says to use it to help people decide, never to disempower.",
+    "Do not invent urgency.",
+    "This is the step most open to abuse."
+   ],
+   "pin": "Way of the Wolf, pp.44, 138, 150-151, 179-181",
+   "hook": "There is interest but no reason to move today.",
+   "analogy": "A warning light is useful; a false alarm is not."
+  },
+  {
+   "t": "Know when to stop",
+   "s": "Loops have a limit",
+   "claim": [
+    "When the buyer feels pressed, pull back, leave the door open and end well."
+   ],
+   "points": [
+    "If the same objection stands, thank them and let go.",
+    "Three or four asks are suggested as enough.",
+    "Do not chase people who avoid you.",
+    "Not everyone should buy."
+   ],
+   "pin": "Way of the Wolf, pp.151, 180-181; Straight Line Persuasion guide, pp.10, 19",
+   "hook": "The person laughs nervously or goes quiet.",
+   "analogy": "A good guest leaves before being asked."
+  },
+  {
+   "t": "Sell to the right people",
+   "s": "Sift first",
+   "claim": [
+    "Sort prospects quickly and present only to those who want, need and can afford the product."
+   ],
+   "points": [
+    "The guide splits a hundred prospects into ready, still shopping, curious and unwilling.",
+    "It counts about half as worth pursuing.",
+    "Send people elsewhere if your product does not fit."
+   ],
+   "pin": "Straight Line Persuasion guide, pp.7, 9-11",
+   "hook": "Effort is spread evenly over everyone who answers.",
+   "analogy": "A fisher chooses the water before casting."
+  }
+ ],
+ "boundary": {
+  "title": "Persuasion or pressure?",
+  "intro": "The books ask for honest use. This sorting of particular moves is mine, and is stricter than some passages in them.",
+  "head": [
+   "Move",
+   "Verdict",
+   "Why"
+  ],
+  "rows": [
+   [
+    "Asking about needs before presenting",
+    "Fair",
+    "Helps the buyer"
+   ],
+   [
+    "A guarantee or cooling-off period that is real",
+    "Fair",
+    "Lowers real risk"
+   ],
+   [
+    "Restating true benefits after an objection",
+    "Fair",
+    "Adds information"
+   ],
+   [
+    "Urgency based on a real deadline",
+    "Fair",
+    "It is true"
+   ],
+   [
+    "Urgency that is invented",
+    "Not acceptable",
+    "Deceives"
+   ],
+   [
+    "Claiming an earlier talk the person does not recall, when unsure it happened",
+    "Not acceptable",
+    "May be false"
+   ],
+   [
+    "Leaving out a material fact",
+    "Not acceptable",
+    "Misleads"
+   ],
+   [
+    "Enlarging someone's fear to get a signature",
+    "Not acceptable",
+    "Exploits them"
+   ],
+   [
+    "Looping after a clear no",
+    "Not acceptable",
+    "Ignores consent"
+   ],
+   [
+    "Stepping down to a smaller first order",
+    "Fair if it suits them",
+    "Still their choice"
+   ]
+  ]
+ },
+ "challenge": {
+  "intro": "Say your answer first, then open the line.",
+  "items": [
+   [
+    "A buyer loves the product and likes you but says no. Which of the three is left?",
+    "Certainty about the company, then check how high the bar for action is."
+   ],
+   [
+    "Why does the system not answer the first objection head on?",
+    "It treats it as cover for doubt, so it first checks certainty and then builds it."
+   ],
+   [
+    "Which step needs the most care, and why?",
+    "Pain and urgency, because it can easily turn into pressure or deception."
+   ]
+  ]
+ },
+ "sources": [
+  "Jordan Belfort, Way of the Wolf (2017)",
+  "Jordan Belfort, Straight Line Persuasion (7 Steps guide), undated",
+  "Page numbers are your files' pages.",
+  "Background on the author: Wikipedia and Biography.com entries on Jordan Belfort, checked 26 December 2026."
+ ],
+ "caveats": [
+  "Checked online, not from these pages: the author pleaded guilty in 1999 to securities fraud and money laundering connected with the firm where the method began. Page 138 of the book admits that early scripts left out facts.",
+  "Figures in the books, such as sales jumps and how often a method closes, are the author's own and are not evidence.",
+  "The claim that ninety percent of communication is tone and body language is, from my own knowledge, a misreading of narrow research and should not be relied on.",
+  "The books' view that objections are only cover for doubt can be wrong; some objections are real and deserve a direct answer.",
+  "Selling rules, especially for financial products and telephone sales, differ by country. Get proper advice before using scripts in a regulated field.",
+  "The analogies marked my gloss and the cases in the table are mine."
+ ]
+}
