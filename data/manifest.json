@@ -1,5 +1,5 @@
 {
- "version": "1.6",
+ "version": "1.7",
  "date": "2026-12-26",
  "modules": [
   "data/modules/ladder.json",
@@ -8,6 +8,7 @@
   "data/modules/categories.json",
   "data/modules/differentiation.json",
   "data/modules/visual.json",
+  "data/modules/enemy.json",
   "data/modules/naming.json"
  ],
  "books": [
@@ -36,6 +37,11 @@
  "thinkers": "data/thinkers.json",
  "clashes": "data/clashes.json",
  "changelog": [
+  [
+   "1.7",
+   "26 Dec 2026",
+   "The enemy and repositioning written in depth."
+  ],
   [
    "1.6",
    "26 Dec 2026",

@@ -1,0 +1,306 @@
+{
+ "id": "enemy",
+ "covers": [
+  "enemy",
+  "reposition"
+ ],
+ "unit": "E",
+ "title": "The enemy and repositioning",
+ "subtitle": "Stand against something, and move it aside",
+ "hero": "No category will be successful unless it has an enemy.",
+ "heroBy": "Al Ries and Laura Ries, The Origin of Brands, p.267",
+ "coverage": "12 rails. Status: Draft",
+ "status": "Draft",
+ "note": "Built from The Origin of Brands (pages 267 to 274), Positioning (pages 69 to 76) and Repositioning (pages 1 to 72, 113 to 180 and 202 to 213, apart from blank pages). The rest of these books was not reread for this topic. Laura Ries's The Strategic Enemy has not been read: the app holds only the publisher's description of it, and nothing here is taken from it.",
+ "rails": [
+  {
+   "t": "Every new idea needs an enemy",
+   "s": "Define against something",
+   "claim": [
+    "A new category or brand enters the mind by setting itself against something already there. The thing opposed tells people what the newcomer is."
+   ],
+   "points": [
+    "A new category attacks an old one.",
+    "The car's enemy was the horse; email's was post and fax.",
+    "Gin treated whiskey as old-fashioned.",
+    "Inventions with no enemy stay curiosities.",
+    "A problem alone is not enough, because people think in categories."
+   ],
+   "pin": "The Origin of Brands, pp.267-270",
+   "hook": "People find your idea interesting and then forget it.",
+   "analogy": "A shadow needs a wall to show its shape.",
+   "fig": "enemy"
+  },
+  {
+   "t": "Why reposition",
+   "s": "Move an old idea out",
+   "claim": [
+    "When no open slot is left in the mind, you make one by changing how the holder of a slot is seen."
+   ],
+   "points": [
+    "To get a new idea in, you often have to move an old one out.",
+    "The statement is about the rival, not about you.",
+    "A fact people can check beats a long argument.",
+    "Once the old idea falls, selling the new one gets easier."
+   ],
+   "pin": "Positioning, pp.69-70",
+   "hook": "Every good position is taken.",
+   "analogy": "To sit on a full bench, someone has to shift."
+  },
+  {
+   "t": "Hang a negative, set up a positive",
+   "s": "The two halves",
+   "claim": [
+    "The negative on the rival exists only to set up your own strength. Both halves are needed."
+   ],
+   "points": [
+    "Tylenol led with who should not take aspirin, then offered itself.",
+    "Stolichnaya showed rivals' Russian-sounding vodkas were made in America.",
+    "Scope's medicine breath hit Listerine.",
+    "BMW cast Mercedes as the sitting machine to set up the driving machine."
+   ],
+   "pin": "Positioning, pp.70-74; Repositioning, pp.39-41, 48",
+   "hook": "Your advertisement knocks the rival but gives no reason to choose you.",
+   "analogy": "Clear the chair, then sit in it."
+  },
+  {
+   "t": "Attack the weakness in the strength",
+   "s": "Where to strike",
+   "claim": [
+    "Look for a weakness that comes with the leader's strength, so it cannot be fixed without giving the strength up."
+   ],
+   "points": [
+    "Avis turned being smaller into a shorter counter line.",
+    "A giant's investment in cans could leave it slow to try other packaging.",
+    "A kids' restaurant leaves room for a grown-up one.",
+    "A mere slip by a rival will be corrected, so do not build on it.",
+    "Hertz answered Avis by listing how it had improved, and Avis never quite recovered."
+   ],
+   "pin": "Repositioning, pp.41-42, 126-128",
+   "hook": "The obvious line is that you try harder.",
+   "analogy": "A heavy ship cannot turn quickly because it is heavy."
+  },
+  {
+   "t": "It must be instant",
+   "s": "Resonance",
+   "claim": [
+    "A good repositioning idea is agreed with at once, without explanation."
+   ],
+   "points": [
+    "Everyone knew Listerine tasted bad; snobby coffee did not ring as true.",
+    "A claim about an additive in soup was too complicated, and both brands suffered.",
+    "If it needs explaining, it is not the idea.",
+    "Test whether it explodes in the mind."
+   ],
+   "pin": "Repositioning, pp.40, 44",
+   "hook": "Your case needs a chart to be understood.",
+   "analogy": "A good joke needs no footnote."
+  },
+  {
+   "t": "Not comparison, not price",
+   "s": "Two false routes",
+   "claim": [
+    "Saying you are better than a named rival is not repositioning, and calling a rival expensive rarely lasts."
+   ],
+   "points": [
+    "A buyer asks why the better brand is not the leader.",
+    "Rivals can cut prices to match you.",
+    "A baby-carrot newcomer was matched on price until it sold its process.",
+    "Price can be a weapon in a recession, as PC makers used it against Apple, but value has to follow."
+   ],
+   "pin": "Positioning, pp.74; Repositioning, pp.44-46, 133-135",
+   "hook": "The plan is a side-by-side table or a discount.",
+   "analogy": "A race to the bottom has a floor, not a finish."
+  },
+  {
+   "t": "Positioning a commodity or a country",
+   "s": "Five moves and a second place",
+   "claim": [
+    "Even plain goods can be repositioned by changing how they are labelled, named or grouped, or by putting a rival in second place."
+   ],
+   "points": [
+    "Identify with a label, as Chiquita did.",
+    "Personify, as the Green Giant did.",
+    "Create a new generic, rename, or reframe the category, as pork did.",
+    "Spain as the top olive oil producer recast Italy as a buyer of Spanish oil."
+   ],
+   "pin": "Repositioning, pp.50-53",
+   "hook": "Your product looks the same as everyone's.",
+   "analogy": "A river gets a name before anyone speaks of it."
+  },
+  {
+   "t": "Repositioning yourself",
+   "s": "Change and crisis",
+   "claim": [
+    "The word also covers adjusting how your own brand is seen when technology, a crisis or a weak name forces it."
+   ],
+   "points": [
+    "Start with the competitor in mind: what will they let you do.",
+    "Keep the brand if the move fits; use a new one when it does not.",
+    "Down-market usually wants a sub-brand; up-market may want a new brand.",
+    "A bad name may need changing.",
+    "In a crisis, avoid the rival's strength and use its weakness."
+   ],
+   "pin": "Repositioning, pp.10, 63-71, 126-128",
+   "hook": "The market has moved and your old description no longer fits.",
+   "analogy": "A tree bends; it does not move house."
+  },
+  {
+   "t": "Adjust, do not convert",
+   "s": "Work with what minds hold",
+   "claim": [
+    "Minds rarely change. Repositioning fits a new idea to what people already believe."
+   ],
+   "points": [
+    "Xerox could not sell itself as a computer maker.",
+    "New Coke and small Cadillacs failed.",
+    "Lotus moved from spreadsheet to groupware by starting from the spreadsheet.",
+    "That shift took about four years."
+   ],
+   "pin": "Repositioning, pp.151-156",
+   "hook": "The plan depends on people unlearning what they know.",
+   "analogy": "Turn a boat with the current, not straight against it."
+  },
+  {
+   "t": "Publicity first, and slowly",
+   "s": "Time and order",
+   "claim": [
+    "Readjusting perceptions is slow. Press and third parties give a claim credibility; advertising comes after."
+   ],
+   "points": [
+    "Build in a line over time, not all channels at once.",
+    "Start with the core group, then trade, business and general media.",
+    "Keep the same idea year after year.",
+    "Find the position you already hold before choosing a new one."
+   ],
+   "pin": "Repositioning, pp.160-166",
+   "hook": "A launch day is treated as the whole job.",
+   "analogy": "A dripping tap marks the stone."
+  },
+  {
+   "t": "It needs the person at the top",
+   "s": "Courage and the front line",
+   "claim": [
+    "Repositioning changes strategy, so the chief has to lead it and see the market first hand."
+   ],
+   "points": [
+    "Big companies delegate marketing and lose touch.",
+    "Go to the shop floor and ask as a customer would.",
+    "Bad news gets softened on the way up.",
+    "Change inside the company to back the idea outside."
+   ],
+   "pin": "Repositioning, pp.169-178",
+   "hook": "The idea is approved but nobody owns it.",
+   "analogy": "A convoy goes where the lead truck goes."
+  },
+  {
+   "t": "Keep it obvious",
+   "s": "The five tests",
+   "claim": [
+    "The best ideas are plain ones that match what people already see."
+   ],
+   "points": [
+    "Is the solution simple?",
+    "Does it fit human nature and existing perceptions?",
+    "Can it be written in short plain words?",
+    "Does it explode in the mind?",
+    "Is the time right?"
+   ],
+   "pin": "Repositioning, pp.202-204, 210",
+   "hook": "The idea wins applause in the meeting and puzzles outsiders.",
+   "analogy": "A door handle should not need instructions."
+  }
+ ],
+ "boundary": {
+  "title": "Is it repositioning?",
+  "intro": "Sorted by the books' tests. The list of cases is mine.",
+  "head": [
+   "Move",
+   "Verdict",
+   "Why"
+  ],
+  "rows": [
+   [
+    "A checkable fact that changes how the rival is seen",
+    "Yes",
+    "It moves the rival"
+   ],
+   [
+    "A weakness that comes with the leader's size",
+    "Yes, strongest",
+    "Hard to fix"
+   ],
+   [
+    "A rival's passing mistake",
+    "Weak",
+    "It will be corrected"
+   ],
+   [
+    "We are better than the named brands",
+    "No, comparison",
+    "The rival stays where it was"
+   ],
+   [
+    "The rival is too expensive",
+    "Usually weak",
+    "Price can be matched"
+   ],
+   [
+    "A negative with no positive of your own",
+    "Half a move",
+    "No reason to choose you"
+   ],
+   [
+    "A claim that needs explaining",
+    "No",
+    "Does not land"
+   ],
+   [
+    "Adjusting your own brand to a change",
+    "Yes, of yourself",
+    "Fits existing perception"
+   ],
+   [
+    "Trying to reverse a firm belief",
+    "Unlikely to work",
+    "Minds resist"
+   ],
+   [
+    "Opposing an old category with a new one",
+    "Yes, the enemy move",
+    "Defines the newcomer"
+   ]
+  ]
+ },
+ "challenge": {
+  "intro": "Say your answer first, then open the line.",
+  "items": [
+   [
+    "Your rival is the biggest. Where do you look for the attack?",
+    "At a weakness that grows out of its size, not at any passing fault."
+   ],
+   [
+    "An advertisement lists why you beat three named brands. Is it repositioning?",
+    "No. It uses them as a yardstick and leaves their place in the mind unchanged."
+   ],
+   [
+    "Your firm is known for one thing and wants to be known for its opposite. What is the risk?",
+    "Minds resist. Start from what they already believe and adjust from there, over years."
+   ]
+  ]
+ },
+ "sources": [
+  "Al Ries and Laura Ries, The Origin of Brands (2004)",
+  "Al Ries and Jack Trout, Positioning: The Battle for Your Mind (1981)",
+  "Jack Trout with Steve Rivkin, Repositioning (2009 as recorded in this app; the copy's copyright page says 2010)",
+  "Popular further reading, not used here: Laura Ries, The Strategic Enemy.",
+  "Page numbers are your files' pages."
+ ],
+ "caveats": [
+  "The statement that every brand needs an enemy is the authors' doctrine, not an established research finding.",
+  "Sales gains credited to a campaign had other causes too.",
+  "Several forecasts and company examples are dated to the time of writing and were not checked for what happened later.",
+  "Naming a competitor in advertising is regulated differently from country to country. The book's account of the law is old and about the United States and Britain; get local advice before doing it.",
+  "The analogies marked my gloss and the cases in the table are mine."
+ ]
+}
