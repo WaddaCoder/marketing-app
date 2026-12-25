@@ -21,6 +21,7 @@ var G='#C9A84C',O='#4CAF7A',W='#D9A441';
 function box(x,y,w,t,c){return'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="42" rx="8" fill="#142033" stroke="'+c+'"/><text x="'+(x+w/2)+'" y="'+(y+26)+'" text-anchor="middle">'+t+'</text>'}
 function svg(h,b,l){return'<svg viewBox="0 0 340 '+h+'" role="img" aria-label="'+l+'">'+b+'</svg>'}
 var FIG={
+tree:svg(150,box(110,10,120,'One category',W)+box(10,90,150,'Branch: new brand',G)+box(180,90,150,'Branch: new brand',O),'One category splitting into two branches, each open to a new brand'),
 focus:svg(200,box(10,10,320,'Many products, many messages',W)+box(70,64,200,'One audience',O)+box(115,118,110,'One word',G),'A funnel narrowing from many messages to one word'),
 square:svg(200,'<path d="M60 180L180 30L300 180Z" fill="none" stroke="#25374F" stroke-width="4"/>'+box(120,8,120,'Defend: hold',G)+box(10,66,148,'Flank: go round',W)+box(182,66,148,'Attack: go through',O)+box(105,150,150,'Guerrilla: under',W),'The leader on a mountain: the leader defends, others go through, round or under it'),
 ladder:svg(200,'<path d="M90 10V190M250 10V190" stroke="#25374F" stroke-width="4"/>'+box(80,14,180,'1  Leader',G)+box(80,66,180,'2  Against the leader',O)+box(80,118,180,'3  Find a hole',W),'A ladder with the leader on the top rung, the challenger second and the third looking for a hole'),

@@ -1,0 +1,311 @@
+{
+ "id": "categories",
+ "covers": [
+  "category",
+  "divergence",
+  "mortality",
+  "siblings"
+ ],
+ "unit": "C",
+ "title": "Categories and divergence",
+ "subtitle": "Where new brands come from",
+ "hero": "Marketing is not a battle of brands; it’s a battle of categories.",
+ "heroBy": "Al Ries and Laura Ries, The Origin of Brands, p.185",
+ "coverage": "12 rails. Status: Draft",
+ "status": "Draft",
+ "note": "Built from The Origin of Brands, read on pages 6 to 62 and 161 to 265. The other chapters, and other books that touch these ideas, were not reread for this topic.",
+ "rails": [
+  {
+   "t": "Categories split",
+   "s": "Divergence",
+   "claim": [
+    "New categories arise when an existing one divides, the way new branches grow from a tree. Each split leaves room for a new brand."
+   ],
+   "points": [
+    "The computer became mainframes, minicomputers, desktops, laptops and handhelds.",
+    "Changes in technology and culture set off the splits.",
+    "Cable television left the three broadcast networks behind, and outsiders built CNN, ESPN and HBO.",
+    "That splitting will happen is certain; which direction it takes is not."
+   ],
+   "pin": "The Origin of Brands, pp.12-13, 19-21",
+   "hook": "A market looks full and settled.",
+   "analogy": "A trunk does not grow a second trunk; it grows branches.",
+   "fig": "tree"
+  },
+  {
+   "t": "Improvement is not a split",
+   "s": "Gradual change and divergence",
+   "claim": [
+    "A product getting better each year is gradual change. It keeps a brand in the game but does not open a new category."
+   ],
+   "points": [
+    "Ford sedans changed a great deal and never turned into minivans.",
+    "Treating a split as mere change misses a new brand; treating change as a split launches a failure.",
+    "Trying to satisfy every wish lands a brand in the mushy middle between two branches.",
+    "Target moved away from Wal-Mart's pattern; Kmart copied it and ended in the middle."
+   ],
+   "pin": "The Origin of Brands, pp.37-46",
+   "hook": "The plan is the same thing, slightly better.",
+   "analogy": "A bigger strawberry never becomes a plum."
+  },
+  {
+   "t": "The convergence trap",
+   "s": "Missing links die",
+   "claim": [
+    "The authors reject the idea that industries are merging into combined products. Hybrids may sell for a while and then lose to the specialised branches."
+   ],
+   "points": [
+    "Executives from many large firms predicted convergence of computers, telephones and media.",
+    "Wang's word processor, half typewriter and half computer, led and then went bankrupt.",
+    "Sailing steamships and the propjet were halfway forms that lost ground.",
+    "Kodak's Advanced Photo System sat between film and digital and did not catch on."
+   ],
+   "pin": "The Origin of Brands, pp.49-60, 161-169",
+   "hook": "A pitch says: the best of both worlds.",
+   "analogy": "A road down the middle of two diverging paths ends in the field between them."
+  },
+  {
+   "t": "Start where the market is nil",
+   "s": "Create a category",
+   "claim": [
+    "Do not ask how big the market is. Ask what new category you can be first in, even if nobody buys it yet."
+   ],
+   "points": [
+    "For eight of the ten most valuable brands the book lists, the starting market was about zero.",
+    "Coca-Cola made cola; Marlboro made a masculine cigarette; Rolex made the expensive watch a category.",
+    "The mind comes first and the market follows it.",
+    "Research on what people will do cannot see a category that is not there yet."
+   ],
+   "pin": "The Origin of Brands, pp.14-16, 27-35",
+   "hook": "Someone asks for the market size before the idea.",
+   "analogy": "A path does not show on the map until someone walks it."
+  },
+  {
+   "t": "The category gives the value",
+   "s": "Brands ride branches",
+   "claim": [
+    "A brand is worth what its category is worth and how firmly the brand holds it."
+   ],
+   "points": [
+    "Starbucks stands for the high-end coffee shop, Rolex for the expensive Swiss watch, Red Bull for the energy drink.",
+    "Coca-Cola's attempts at others' categories, such as Mr. Pibb and Fruitopia, did little.",
+    "Categories live in the mind: people think in them but speak in brand names.",
+    "The authors call marketing a battle of categories."
+   ],
+   "pin": "The Origin of Brands, pp.22, 181-185, 258-260",
+   "hook": "A new brand is planned for a category someone else holds.",
+   "analogy": "A nest is only as safe as the branch under it."
+  },
+  {
+   "t": "Win the mind first",
+   "s": "First in the new branch",
+   "claim": [
+    "The first brand into the mind starts as leader and is seen as the original. Being first in the shops is not enough."
+   ],
+   "points": [
+    "Duryea, Du Mont and Hurley built first and were not remembered.",
+    "A first brand can lose its sales lead and keep its standing, as Hertz did.",
+    "Films, records and books are pushed to open big for the same reason.",
+    "It is the belief in being first that counts, more than the fact."
+   ],
+   "pin": "The Origin of Brands, pp.171-180",
+   "hook": "A head start exists but few people know of it.",
+   "analogy": "A gosling follows the first moving thing it sees."
+  },
+  {
+   "t": "Name the category",
+   "s": "Simple words",
+   "claim": [
+    "A new category needs a plain name that people understand at once. If it cannot be named, it is unlikely to succeed."
+   ],
+   "points": [
+    "Red Bull called itself an energy drink, echoing the energy bar.",
+    "Zima never said what it was.",
+    "VideoTizer became a play analyzer: say what it does, not how it works.",
+    "Put distance between the new category and the old; a handheld that looked like a small laptop seemed a baby computer."
+   ],
+   "pin": "The Origin of Brands, pp.237-243",
+   "hook": "You need a paragraph to say what it is.",
+   "analogy": "An unlabelled jar stays on the shelf."
+  },
+  {
+   "t": "Two names, two jobs",
+   "s": "Category name and brand name",
+   "claim": [
+    "Every product needs a generic name for the category and a proper name for the brand. One word cannot do both well."
+   ],
+   "points": [
+    "Nature's Choice sounds like a description, not a brand.",
+    "A brand name should be short and distinctive, and should not repeat the category word.",
+    "People think of the category first and the brand last.",
+    "In a new category, look different: Red Bull used a small can."
+   ],
+   "pin": "The Origin of Brands, pp.239-243, 261-262",
+   "hook": "The proposed brand name is the category with a capital letter.",
+   "analogy": "A surname and a given name: you need both to find the person.",
+   "table": {
+    "title": "The pairs",
+    "head": [
+     "Brand",
+     "Category name"
+    ],
+    "rows": [
+     [
+      "Red Bull",
+      "energy drink"
+     ],
+     [
+      "Rolex",
+      "expensive Swiss watch"
+     ],
+     [
+      "Landro",
+      "play analyzer"
+     ],
+     [
+      "Starbucks",
+      "high-end coffee shop"
+     ]
+    ]
+   }
+  },
+  {
+   "t": "A new branch, a new name",
+   "s": "Why old names fail",
+   "claim": [
+    "When a category splits, launch a new brand for the new branch. A name in the mind can be deepened or widened but not moved."
+   ],
+   "points": [
+    "Wang put its word processor name on personal computers.",
+    "Motorola's name meant many things, so Nokia, meaning only the cellphone, passed it.",
+    "New brands made for a category tend to beat old ones stretched to fit it.",
+    "Light beer is an exception: no new brand really contested it, so the leader's stretched name won."
+   ],
+   "pin": "The Origin of Brands, pp.24, 33-34, 162-163, 253-256",
+   "hook": "An existing name is proposed to save the launch cost.",
+   "analogy": "You can dig a hole deeper, but you cannot carry it somewhere else."
+  },
+  {
+   "t": "Sibling brands",
+   "s": "A second name",
+   "claim": [
+    "A second brand lets each name stand on its own branch and makes a later separation easy."
+   ],
+   "points": [
+    "Lexus could be spun off from Toyota and DeWalt from Black & Decker without trouble.",
+    "Coca-Cola had a leading diet cola in Tab and added Diet Coke anyway, which the authors cannot explain.",
+    "Kodak, in their view, should have launched digital cameras under a new name.",
+    "Assume the new category will be large and name for that: succeed safe, not fail safe."
+   ],
+   "pin": "The Origin of Brands, pp.234-235, 252-257",
+   "hook": "A new product is expected to grow large.",
+   "analogy": "Two children need two names, even in one house."
+  },
+  {
+   "t": "Prune",
+   "s": "Stand for less",
+   "claim": [
+    "Growth in every direction weakens a company and its name. Cutting back restores what it stands for."
+   ],
+   "points": [
+    "Sears spread into many services and lost a clear idea.",
+    "Nokia dropped paper, tyres and more to concentrate on phones.",
+    "Sony, on many products, earned far less on sales than Dell, on few.",
+    "Buying a direct competitor can help; buying into another industry blurs the brand.",
+    "Customers who want something else may have to be let go."
+   ],
+   "pin": "The Origin of Brands, pp.215-232, 246-247",
+   "hook": "The growth plan adds another unrelated line.",
+   "analogy": "A gardener cuts healthy shoots so the plant stays strong."
+  },
+  {
+   "t": "When a branch dies",
+   "s": "Brands are mortal",
+   "claim": [
+    "No brand in the book's view outlives its category. When the branch is dying, save the company, not the old name."
+   ],
+   "points": [
+    "Polaroid stretched its name past instant photography and went bankrupt.",
+    "A strong name is hard to move; a weak one moves easily but is worth little.",
+    "A dip is different from a death: McDonald's should wait out the tide and stay with the hamburger.",
+    "Kodak could have kept its name on film while it lasted and built a new one for digital."
+   ],
+   "pin": "The Origin of Brands, pp.248-253",
+   "hook": "The core product is in long decline.",
+   "analogy": "When the tree falls, plant a new one; do not move the old leaves."
+  }
+ ],
+ "boundary": {
+  "title": "Change, split or blend?",
+  "intro": "Sorted by the book's tests. The list of cases is mine.",
+  "head": [
+   "What you see",
+   "The book reads it as",
+   "Move"
+  ],
+  "rows": [
+   [
+    "This year's better model",
+    "Gradual change",
+    "Same brand, keep up"
+   ],
+   [
+    "A new type branching off",
+    "Divergence",
+    "New brand, new category name"
+   ],
+   [
+    "Two things joined in one",
+    "A missing link",
+    "Treat as short-lived"
+   ],
+   [
+    "Your old name on a new branch",
+    "Line extension",
+    "Use a new name"
+   ],
+   [
+    "A category nobody buys yet",
+    "Possible opening",
+    "Name it and go first"
+   ],
+   [
+    "A temporary dip",
+    "A tide",
+    "Wait, hold the focus"
+   ],
+   [
+    "A category that is dying",
+    "Extinction",
+    "Save the company, not the name"
+   ]
+  ]
+ },
+ "challenge": {
+  "intro": "Say your answer first, then open the line.",
+  "items": [
+   [
+    "The market for your idea is zero today. Is that a reason to stop?",
+    "Not on this book's reasoning. Many large brands began where the market was about zero."
+   ],
+   [
+    "Your laptops get lighter every year. Is that divergence?",
+    "No. That is gradual change. Divergence is a new branch, such as the laptop splitting from the desktop."
+   ],
+   [
+    "A leading brand meets a new branch. Stretch the name or start another?",
+    "Start another, so each name stands for one thing."
+   ]
+  ]
+ },
+ "sources": [
+  "Al Ries and Laura Ries, The Origin of Brands (2004)",
+  "The publication year is from my own knowledge and was not checked online. Page numbers are your file's pages."
+ ],
+ "caveats": [
+  "The biology is an analogy chosen by the authors, not evidence about markets.",
+  "The claim that convergence never happens is strongly contested; the smartphone combined several devices and succeeded, and this book predates that.",
+  "Figures, rankings and company fates are as the book gave them around 2004.",
+  "The analogies marked my gloss and the cases in the table are mine."
+ ]
+}
