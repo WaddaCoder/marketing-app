@@ -1,5 +1,5 @@
 // Network first, so content updates show at once; the saved copy is used offline.
-const CACHE='marketing-app-v12';
+const CACHE='marketing-app-v13';
 self.addEventListener('install',e=>e.waitUntil((async()=>{
   const c=await caches.open(CACHE);
   const m=await (await fetch('data/manifest.json',{cache:'no-cache'})).json();

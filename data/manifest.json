@@ -1,5 +1,5 @@
 {
- "version": "1.8",
+ "version": "1.9",
  "date": "2026-12-26",
  "modules": [
   "data/modules/ladder.json",
@@ -10,6 +10,7 @@
   "data/modules/visual.json",
   "data/modules/enemy.json",
   "data/modules/bottomup.json",
+  "data/modules/publicity.json",
   "data/modules/naming.json"
  ],
  "books": [
@@ -38,6 +39,11 @@
  "thinkers": "data/thinkers.json",
  "clashes": "data/clashes.json",
  "changelog": [
+  [
+   "1.9",
+   "26 Dec 2026",
+   "Publicity and perceived quality written in depth."
+  ],
   [
    "1.8",
    "26 Dec 2026",

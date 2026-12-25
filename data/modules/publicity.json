@@ -1,0 +1,312 @@
+{
+ "id": "publicity",
+ "covers": [
+  "publicity",
+  "quality"
+ ],
+ "unit": "P",
+ "title": "Publicity and perceived quality",
+ "subtitle": "How a brand is born and why it is believed",
+ "hero": "Today brands are born, not made.",
+ "heroBy": "Al Ries and Laura Ries, The 22 Immutable Laws of Branding, p.33",
+ "coverage": "12 rails. Status: Draft",
+ "status": "Draft",
+ "note": "Built from The 22 Immutable Laws of Branding (pages 31 to 69) and The Origin of Brands (pages 281 to 292). The other pages of these books were not reread for this topic.",
+ "rails": [
+  {
+   "t": "A brand is born in the press",
+   "s": "Publicity first",
+   "claim": [
+    "A new brand is launched by publicity more than by paid advertising. Advertising's job comes later."
+   ],
+   "points": [
+    "Body Shop grew with almost no advertising.",
+    "Starbucks and Wal-Mart spent little on it.",
+    "Many technology firms were made known through the business press.",
+    "A new brand with a borrowed name and nothing new gets no coverage."
+   ],
+   "pin": "The 22 Immutable Laws of Branding, pp.31-37; The Origin of Brands, pp.284",
+   "hook": "The launch budget is all media buying.",
+   "analogy": "A rumour travels further than a poster.",
+   "fig": "publicity"
+  },
+  {
+   "t": "Be first and you are news",
+   "s": "New category",
+   "claim": [
+    "The press covers what is new and first, not what claims to be better. Announce a new category, not just a new product."
+   ],
+   "points": [
+    "Band-Aid, CNN and Xerox are listed as firsts.",
+    "A writer who praises a better brand looks like its salesman.",
+    "Lotus Notes was promoted as the first successful groupware product."
+   ],
+   "pin": "The 22 Immutable Laws of Branding, pp.33-36; The Origin of Brands, pp.284-285",
+   "hook": "The news release says improved.",
+   "analogy": "A first footprint in snow gets looked at."
+  },
+  {
+   "t": "Others are believed",
+   "s": "Credibility",
+   "claim": [
+    "What third parties say carries more weight than what you say about yourself, and advertising has little credibility for something unknown."
+   ],
+   "points": [
+    "Friends, neighbours and above all media are the third parties.",
+    "New ideas face doubt and a wish to buy what others buy.",
+    "Early adopters who like being different come first.",
+    "A claim moves from odd to normal slowly."
+   ],
+   "pin": "The Origin of Brands, pp.281-283",
+   "hook": "People hear about you only from you.",
+   "analogy": "A reference letter beats a self-portrait."
+  },
+  {
+   "t": "The leak and the slow build",
+   "s": "Steps one and two",
+   "claim": [
+    "A publicity launch starts early with inside news and lets coverage gather."
+   ],
+   "points": [
+    "Give a scoop before the product is ready.",
+    "The more radical the idea, the longer the lead.",
+    "Do not wait until every detail is fixed.",
+    "The advertising habit is the reverse: secrecy, then a big day."
+   ],
+   "pin": "The Origin of Brands, pp.286-288",
+   "hook": "The plan is one launch date with everything switched on.",
+   "analogy": "Kindling first, logs later."
+  },
+  {
+   "t": "Allies and the ladder",
+   "s": "Steps three and four",
+   "claim": [
+    "Recruit people who gain from your success, then climb from small media to large."
+   ],
+   "points": [
+    "Your enemy's enemy is a natural ally.",
+    "Start with a newsletter, then trade press, then business press, then television.",
+    "Each rung adds credibility to the next."
+   ],
+   "pin": "The Origin of Brands, pp.288-289",
+   "hook": "The first email goes to the biggest newspaper.",
+   "analogy": "You climb a ladder from the bottom rung."
+  },
+  {
+   "t": "Change the product and the message",
+   "s": "Steps five to seven",
+   "claim": [
+    "Feedback from early coverage should shape the product and the one attribute you lead with, and the launch waits until ready."
+   ],
+   "points": [
+    "Apple's Newton launched with a big bang and was mocked; Palm simplified the idea.",
+    "Ask for advice; hype invites critics.",
+    "Volvo moved from durability to safety after the media fixed on safety.",
+    "Launch when the coverage has run its course."
+   ],
+   "pin": "The Origin of Brands, pp.289-292",
+   "hook": "Everything is frozen before anyone outside has seen it.",
+   "analogy": "Taste the dish before serving the hall."
+  },
+  {
+   "t": "Then advertise",
+   "s": "Defence",
+   "claim": [
+    "Once the news is used up, a brand needs advertising to hold its place. Think of it as defence, and say that you lead."
+   ],
+   "points": [
+    "Xerox was news first, then had to advertise.",
+    "A heavy budget makes attacking you costly.",
+    "Claiming to be better is what everyone says; claiming leadership is believed.",
+    "Few leaders say they lead."
+   ],
+   "pin": "The 22 Immutable Laws of Branding, pp.39-43",
+   "hook": "A leader has gone quiet because it is well known.",
+   "analogy": "A wall is kept in repair after the town is built.",
+   "table": {
+    "title": "Two jobs",
+    "head": [
+     "",
+     "Publicity",
+     "Advertising"
+    ],
+    "rows": [
+     [
+      "When",
+      "Birth",
+      "Upkeep"
+     ],
+     [
+      "Strength",
+      "Credibility",
+      "Reach and defence"
+     ],
+     [
+      "Pace",
+      "Slow build",
+      "All at once"
+     ],
+     [
+      "Control",
+      "Little",
+      "Much"
+     ]
+    ]
+   }
+  },
+  {
+   "t": "Slow can be healthy",
+   "s": "Patience",
+   "claim": [
+    "New categories take off slowly. Pushing an unready market with heavy advertising can waste money."
+   ],
+   "points": [
+    "A moist toilet wipe launched with a large campaign sold about a third of the target.",
+    "The authors say satellite radio should have built slowly.",
+    "Wait for the turning point, then spend."
+   ],
+   "pin": "The Origin of Brands, pp.281, 285-286",
+   "hook": "Sales after year one are judged like an old brand's.",
+   "analogy": "A hardwood grows slowly and stands longer."
+  },
+  {
+   "t": "Credentials",
+   "s": "The claim that backs other claims",
+   "claim": [
+    "A brand needs a reason to be believed. Leadership is the most direct one; if you do not lead a category, make one you can lead."
+   ],
+   "points": [
+    "The real thing gave Coca-Cola authenticity.",
+    "Act became the largest-selling contact software.",
+    "Datastream led a tiny market and said so.",
+    "Reporters call the leader first.",
+    "Polaroid had none in ordinary film."
+   ],
+   "pin": "The 22 Immutable Laws of Branding, pp.55-61",
+   "hook": "Your brochure lists benefits nobody has reason to believe.",
+   "analogy": "A passport is shown before the story is told."
+  },
+  {
+   "t": "Quality alone does not build it",
+   "s": "The hard claim",
+   "claim": [
+    "On the authors' account, test results and sales barely track each other. What counts is the quality people perceive."
+   ],
+   "points": [
+    "Many prefer Pepsi in taste tests but Coca-Cola sells more.",
+    "Top-rated cars in one ranking sold poorly.",
+    "Build in as much quality as you can afford, but do not rely on it."
+   ],
+   "pin": "The 22 Immutable Laws of Branding, pp.63-65, 68-69",
+   "hook": "The strategy is simply to make it better.",
+   "analogy": "A fine voice still needs a stage."
+  },
+  {
+   "t": "How perception of quality is built",
+   "s": "Focus, name, price",
+   "claim": [
+    "A narrow focus, a distinct name and a higher price all signal quality."
+   ],
+   "points": [
+    "A specialist is thought to know more, as a heart doctor is.",
+    "Broad names such as General Electric lose to specialists.",
+    "A high price can be part of what the buyer wants.",
+    "Set a higher price, then put in something that earns it: a heavier watch, a fatter pen."
+   ],
+   "pin": "The 22 Immutable Laws of Branding, pp.65-69",
+   "hook": "A good product is priced like all the others.",
+   "analogy": "The specialist's door has a shorter sign."
+  },
+  {
+   "t": "Words carry it",
+   "s": "One word",
+   "claim": [
+    "Publicity and quality both work better when the brand stands for one word that nobody else owns."
+   ],
+   "points": [
+    "Volvo, safety; BMW, driving.",
+    "The first brand can become the name of the category, as with Kleenex.",
+    "Widening the meaning weakens the hold.",
+    "Grow the market for your word, not the meanings of your name."
+   ],
+   "pin": "The 22 Immutable Laws of Branding, pp.45-53",
+   "hook": "Stories about you each say something different.",
+   "analogy": "One bell is heard; a crowd of bells is noise."
+  }
+ ],
+ "boundary": {
+  "title": "Publicity or advertising first?",
+  "intro": "Sorted by the books' tests. The list of cases is mine.",
+  "head": [
+   "Case",
+   "Lead with",
+   "Why"
+  ],
+  "rows": [
+   [
+    "New category, first brand",
+    "Publicity",
+    "It is news"
+   ],
+   [
+    "New brand, nothing new to say",
+    "Neither works well",
+    "Find something to be first in"
+   ],
+   [
+    "Young brand still getting coverage",
+    "Publicity",
+    "Credibility is still building"
+   ],
+   [
+    "Established leader",
+    "Advertising",
+    "Defence"
+   ],
+   [
+    "Leader bringing out a new category",
+    "Publicity",
+    "The new thing needs belief"
+   ],
+   [
+    "Follower claiming better quality",
+    "Change the claim",
+    "Everyone says it"
+   ],
+   [
+    "Narrow specialist",
+    "Publicity, on the speciality",
+    "Easy to report and to believe"
+   ]
+  ]
+ },
+ "challenge": {
+  "intro": "Say your answer first, then open the line.",
+  "items": [
+   [
+    "You have a new brand in an old category with no difference to report. What would these books say first?",
+    "No amount of launch spend fixes it. Find a narrower category where you can be first."
+   ],
+   [
+    "Your tests beat the leader. Why might that not move sales?",
+    "Buyers go by the quality they perceive, shaped by focus, name, price and leadership."
+   ],
+   [
+    "When should the big advertising begin?",
+    "After publicity has built credibility and the category is catching on."
+   ]
+  ]
+ },
+ "sources": [
+  "Al Ries and Laura Ries, The 22 Immutable Laws of Branding",
+  "Al Ries and Laura Ries, The Origin of Brands (2004)",
+  "Page numbers are your files' pages."
+ ],
+ "caveats": [
+  "That publicity builds brands and advertising only maintains them is the authors' position and is disputed. From my own knowledge, much marketing-science research gives paid advertising a real role in launching and growing brands; I have not checked sources for this page.",
+  "The claim of little link between tested quality and sales is stated without data here. From my own knowledge, published research on this is mixed, with many studies finding a positive link.",
+  "The listed firsts are the authors'; some are contested and were not checked.",
+  "Company figures are as of the late 1990s and early 2000s.",
+  "The analogies marked my gloss and the cases in the table are mine."
+ ]
+}
