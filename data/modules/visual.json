@@ -1,0 +1,337 @@
+{
+ "id": "visual",
+ "covers": [
+  "hammer",
+  "identity",
+  "battlecry"
+ ],
+ "unit": "V",
+ "title": "Visual hammer and battlecry",
+ "subtitle": "The picture and the line that make it stick",
+ "hero": "The nail is more important, but the hammer is more powerful.",
+ "heroBy": "Laura Ries, Visual Hammer, p.159",
+ "coverage": "12 rails. Status: Draft",
+ "status": "Draft",
+ "note": "Built from Visual Hammer (pages 9 to 70, 73 to 74 and 136 to 159), Battlecry (pages 23 to 49, 62 to 109 and 121 to 132) and The 22 Immutable Laws of Branding (pages 130 to 145). Blank and picture-only pages aside, the remaining pages of these books were not reread for this topic.",
+ "rails": [
+  {
+   "t": "The hammer",
+   "s": "A picture that drives the word in",
+   "claim": [
+    "A visual hammer is an image that drives a verbal positioning idea into the mind. It does more than identify the brand."
+   ],
+   "points": [
+    "Pictures are remembered far better than words, on the authors' account.",
+    "The contour bottle says original and authentic for Coca-Cola.",
+    "A pink ribbon made a long-named charity recognisable.",
+    "A strong image crosses borders without translation."
+   ],
+   "pin": "Visual Hammer, pp.11-12, 15-18",
+   "hook": "A plan has pages of words and no picture that carries the idea.",
+   "analogy": "A nail stands up on its own, but it goes nowhere until something strikes it.",
+   "fig": "hammer"
+  },
+  {
+   "t": "The nail comes first",
+   "s": "Own a word, then picture it",
+   "claim": [
+    "The aim is still to own a word in the mind. The visual is the tool, so the verbal idea has to be chosen first, and it has to be picturable."
+   ],
+   "points": [
+    "BMW's winding-road commercials drove in the word driving.",
+    "Marlboro's nail was the first masculine cigarette; the cowboy was the hammer.",
+    "Broad words such as joy, quality or innovation cannot be pictured.",
+    "A funny or beautiful image with no idea behind it does little, as with Budweiser's frogs.",
+    "If no visual comes, sharpen or change the words."
+   ],
+   "pin": "Visual Hammer, pp.25-30, 33-34, 153-159",
+   "hook": "The art is chosen before anyone can say the position.",
+   "analogy": "Pick the spot on the wall before you swing."
+  },
+  {
+   "t": "Simple shape, name it",
+   "s": "Trademarks and shapes",
+   "claim": [
+    "Most trademarks only stand in for the name. A simple, distinctive form that carries an idea can become a hammer."
+   ],
+   "points": [
+    "Common shapes such as squares, circles and stars are worn out.",
+    "Naming a hammer helps fix it, as with the Golden Arches.",
+    "The branding laws advise a horizontal logotype, about two and a quarter wide to one high.",
+    "They put legibility first and call symbols overrated: the word carries the meaning."
+   ],
+   "pin": "Visual Hammer, pp.19-21, 33-40; The 22 Immutable Laws of Branding, pp.135-139",
+   "hook": "A redesign is judged by whether people like it.",
+   "analogy": "A signature is useful because it is yours, not because it is pretty."
+  },
+  {
+   "t": "Colour",
+   "s": "Be the opposite",
+   "claim": [
+    "Pick one colour, and if a leader already has one, pick its opposite. Then keep it."
+   ],
+   "points": [
+    "Tiffany blue, Kodak yellow, UPS brown are given as examples.",
+    "A single colour beats many; a rainbow of line variants loses the signal.",
+    "Hertz took yellow, Avis red, National green.",
+    "A leader can take the colour that best stands for the category.",
+    "A colour is useless without an idea for it to carry."
+   ],
+   "pin": "Visual Hammer, pp.43-57; The 22 Immutable Laws of Branding, pp.141-145",
+   "hook": "Your pack looks like the market leader's.",
+   "analogy": "On a shelf of red, the blue one is seen.",
+   "table": {
+    "title": "Colour meanings the branding laws list",
+    "head": [
+     "Colour",
+     "Linked with"
+    ],
+    "rows": [
+     [
+      "White",
+      "Purity"
+     ],
+     [
+      "Black",
+      "Luxury"
+     ],
+     [
+      "Blue",
+      "Leadership"
+     ],
+     [
+      "Purple",
+      "Royalty"
+     ],
+     [
+      "Green",
+      "Health and environment"
+     ]
+    ]
+   }
+  },
+  {
+   "t": "Build it into the product",
+   "s": "Embedded hammers",
+   "claim": [
+    "The best hammer is part of the product or its pack, so it works every time the thing is seen."
+   ],
+   "points": [
+    "Red soles, white earbuds, a watch band, the hole in Life Savers.",
+    "A car that looks like a hybrid, the Prius, outsold look-alike hybrids.",
+    "If the product cannot differ, make the pack differ, as L'eggs did.",
+    "A product can look too odd for people to want to be seen with it."
+   ],
+   "pin": "Visual Hammer, pp.57, 61-70, 73-74, 156-157",
+   "hook": "There is little money for advertising.",
+   "analogy": "A lighthouse needs no poster."
+  },
+  {
+   "t": "Keep it",
+   "s": "Consistency and heritage",
+   "claim": [
+    "Words can be adjusted; a visual that has taken hold should not be changed. Old can be an asset."
+   ],
+   "points": [
+    "Volvo's decline is put down to leaving its safety imagery.",
+    "Coca-Cola keeps its old script; Pepsi redrew its mark many times.",
+    "A stagecoach tells of long history for Wells Fargo.",
+    "Characters such as Aunt Jemima or the Green Giant humanise a brand, as the book presents them."
+   ],
+   "pin": "Visual Hammer, pp.26-28, 51-53, 143-150",
+   "hook": "A new manager wants a fresh look.",
+   "analogy": "A landmark that moves every year guides nobody."
+  },
+  {
+   "t": "A battlecry, not a tagline",
+   "s": "Slogans people repeat",
+   "claim": [
+    "A slogan sums up the strategy. A tagline is just the last line of an advertisement. Aim for words a customer would say to a friend."
+   ],
+   "points": [
+    "Word of mouth does more than advertising to win first trial.",
+    "Ask whether an owner could use your line to answer why they bought.",
+    "Motel 6's friendly sign-off is memorable but does not give its reason, lowest price.",
+    "Good slogans need not be short.",
+    "Reverse a political or brand claim on your rival to see if it says anything."
+   ],
+   "pin": "Battlecry, pp.41-49",
+   "hook": "The line sounds nice but no customer would say it.",
+   "analogy": "A campfire song travels; an announcement stays at the podium."
+  },
+  {
+   "t": "Specific words",
+   "s": "Make them see it",
+   "claim": [
+    "Concrete words call up pictures and stick; abstract words slide past."
+   ],
+   "points": [
+    "Driving shows hands on a wheel; performance shows nothing.",
+    "Words such as quality, excellence and innovation are called useless in a slogan.",
+    "Kicking the can down the road beats postponing debt reduction.",
+    "Broadening a line usually turns a specific word into an abstract one."
+   ],
+   "pin": "Battlecry, pp.23, 27-38",
+   "hook": "Your line could be swapped with a rival's and nobody would notice.",
+   "analogy": "Say mountain and a mind draws one; say excellence and it draws nothing."
+  },
+  {
+   "t": "Rhyme and alliteration",
+   "s": "Sounds that lock words",
+   "claim": [
+    "Sound patterns hold words together in memory, best of all when they also hold the brand name."
+   ],
+   "points": [
+    "Timex: it takes a licking and keeps on ticking.",
+    "A rhyme can outlast changes to it, as with Bounty.",
+    "Leading brands often alliterate with their category, as Silk soy milk.",
+    "Alliteration can blur model names that need to stay apart, as with Chevrolet."
+   ],
+   "pin": "Battlecry, pp.62-80",
+   "hook": "The line is true but forgotten by evening.",
+   "analogy": "Words that rhyme hold hands."
+  },
+  {
+   "t": "Repetition",
+   "s": "Say it twice",
+   "claim": [
+    "Repeating a word or a structure is the easiest device and it adds weight."
+   ],
+   "points": [
+    "The few. The proud. The Marines.",
+    "Buy one. Give one.",
+    "Absolutely, positively made a long slogan memorable.",
+    "Little Caesars is faulted for dropping Pizza! Pizza! as it added other ideas.",
+    "Keep repeating the same message: believability grows with time."
+   ],
+   "pin": "Battlecry, pp.83-93",
+   "hook": "The slogan changes with every campaign.",
+   "analogy": "A drum is remembered for the beat, not for one strike."
+  },
+  {
+   "t": "Reversal and double meaning",
+   "s": "Make them think",
+   "claim": [
+    "Turning an expected idea round, or packing two meanings into one phrase, makes people pause and finish the thought."
+   ],
+   "points": [
+    "Think small went against a market that favoured big cars.",
+    "A diamond is forever carries two meanings.",
+    "When it rains, it pours dramatised free-flowing salt.",
+    "Labour isn't working hit a party and unemployment at once.",
+    "A second meaning can backfire: Moving forward invites a question about reverse."
+   ],
+   "pin": "Battlecry, pp.95-109",
+   "hook": "A plain statement of the benefit draws a yawn.",
+   "analogy": "A riddle stays with you because you had to solve it."
+  },
+  {
+   "t": "Join name, nail and picture",
+   "s": "Put them together",
+   "claim": [
+    "The words must connect to the brand name and be matched by a visual. Memorable lines that nobody links to the brand are wasted."
+   ],
+   "points": [
+    "Brands need proper names, not generic ones such as ShoeSite.",
+    "A leader should say it leads; a number two should stress one difference.",
+    "A reversal can lock the line to the name.",
+    "The visual hammer and the verbal nail have to work together.",
+    "A visual needs an element of surprise to work."
+   ],
+   "pin": "Battlecry, pp.70-71, 121-132",
+   "hook": "People remember your advertisement but not whose it was.",
+   "analogy": "A key on a ring with a tag: lose the tag and it opens nothing you can find."
+  }
+ ],
+ "boundary": {
+  "title": "Hammer or decoration?",
+  "intro": "Sorted by the books' tests. The list of cases is mine.",
+  "head": [
+   "What you have",
+   "Verdict",
+   "Why"
+  ],
+  "rows": [
+   [
+    "A distinctive product or pack",
+    "Hammer",
+    "Seen every time it is used"
+   ],
+   [
+    "A colour opposite the leader's",
+    "Hammer, with a nail",
+    "Sets the brand apart"
+   ],
+   [
+    "A symbol tied to the idea",
+    "Hammer",
+    "It says the word"
+   ],
+   [
+    "An unrelated mascot",
+    "Works with heavy support",
+    "Nothing links it by itself"
+   ],
+   [
+    "A mark that only spells the name",
+    "Not yet",
+    "It identifies, no more"
+   ],
+   [
+    "An abstract logo",
+    "No",
+    "Needs explaining"
+   ],
+   [
+    "A picture with no verbal idea",
+    "No",
+    "No nail to strike"
+   ],
+   [
+    "A line customers can repeat",
+    "Battlecry",
+    "Travels by word of mouth"
+   ],
+   [
+    "A line built on an abstract word",
+    "Weak",
+    "No picture forms"
+   ],
+   [
+    "A sign-off any brand could use",
+    "Tagline only",
+    "Positions nothing"
+   ]
+  ]
+ },
+ "challenge": {
+  "intro": "Say your answer first, then open the line.",
+  "items": [
+   [
+    "Your idea is excellence. What is wrong before any design starts?",
+    "The word cannot be pictured. The nail has to be specific first."
+   ],
+   [
+    "The leader's colour is red and red suits your product best. What do these books advise?",
+    "Take a different, opposing colour. Standing apart matters more than the natural colour."
+   ],
+   [
+    "People love your new slogan but cannot say which brand it is. What is missing?",
+    "The link to the name. A line must lock to the brand, by sound, meaning or the visual."
+   ]
+  ]
+ },
+ "sources": [
+  "Laura Ries, Visual Hammer (2012)",
+  "Laura Ries, Battlecry (2015)",
+  "Al Ries and Laura Ries, The 22 Immutable Laws of Branding",
+  "Publication years are as recorded in this app and were not checked online. Page numbers are your files' pages."
+ ],
+ "caveats": [
+  "The books explain memory with a verbal left brain and a visual right brain. From my own knowledge, that split is much oversimplified in current neuroscience.",
+  "The same picture-memory study is reported as 70 percent in Visual Hammer (p.10) and more than 80 percent in Battlecry (p.32).",
+  "Visual Hammer treats some symbols as powerful while the branding laws call symbols overrated. That tension is left open here.",
+  "Sales and share results credited to a visual or a slogan had other causes too. Some characters mentioned, such as Aunt Jemima, have since been retired; that is my knowledge, not the books'.",
+  "The analogies marked my gloss and the cases in the table are mine."
+ ]
+}
