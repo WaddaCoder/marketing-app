@@ -1,0 +1,331 @@
+{
+ "id": "focus",
+ "covers": [
+  "word",
+  "focus",
+  "extension",
+  "opposite",
+  "candor",
+  "trend"
+ ],
+ "unit": "F",
+ "title": "Focus and the word",
+ "subtitle": "What to stand for, and what to give up",
+ "hero": "Marketing is not a battle of products, it’s a battle of perceptions.",
+ "heroBy": "Al Ries and Jack Trout, The 22 Immutable Laws of Marketing, p.27",
+ "coverage": "12 rails. Status: Draft",
+ "status": "Draft",
+ "note": "Built from The 22 Immutable Laws of Marketing, read on pages 14 to 133. Other books touch these ideas and were not reread for this topic.",
+ "rails": [
+  {
+   "t": "Own a word",
+   "s": "The law of focus",
+   "claim": [
+    "The strongest thing a brand can have is one word in the prospect's mind. You get it by narrowing to that word and giving up the rest."
+   ],
+   "points": [
+    "Federal Express put overnight into minds by dropping other services.",
+    "A leader usually owns the word for the whole category, so its word is hardly noticed.",
+    "A follower needs a narrower word that nobody else holds: Prego took thicker against Ragu.",
+    "One well-held benefit brings others with it, a halo effect."
+   ],
+   "pin": "22 Laws of Marketing, pp.35-38",
+   "hook": "The message lists four strengths and no single one.",
+   "analogy": "A magnifying glass burns paper only when the light is gathered to one point.",
+   "fig": "focus",
+   "table": {
+    "title": "Words the book gives",
+    "head": [
+     "Brand",
+     "Word"
+    ],
+    "rows": [
+     [
+      "Crest",
+      "cavities"
+     ],
+     [
+      "Mercedes",
+      "engineering"
+     ],
+     [
+      "BMW",
+      "driving"
+     ],
+     [
+      "Volvo",
+      "safety"
+     ],
+     [
+      "Domino's",
+      "home delivery"
+     ],
+     [
+      "Pepsi-Cola",
+      "youth"
+     ],
+     [
+      "Nordstrom",
+      "service"
+     ]
+    ]
+   }
+  },
+  {
+   "t": "Choosing the word",
+   "s": "What makes a word usable",
+   "claim": [
+    "Pick a simple, ordinary word that points to a benefit, a service, an audience or sales, and check that it is free."
+   ],
+   "points": [
+    "A word with no opposite side does not focus: nobody claims to be the unquality firm.",
+    "Invented or grand words are weaker than dictionary words.",
+    "Once you have it, protect it; BMW blurred driving when it chased large sedans, then came back to it.",
+    "Welcome others into the category: it makes the word matter more."
+   ],
+   "pin": "22 Laws of Marketing, pp.36-42",
+   "hook": "The proposed word is quality, excellence or solutions.",
+   "analogy": "A flag that every army flies marks no army."
+  },
+  {
+   "t": "Someone already owns it",
+   "s": "The law of exclusivity",
+   "claim": [
+    "Two companies cannot own the same word. Chasing a rival's word usually strengthens the rival."
+   ],
+   "points": [
+    "Volvo held safety although others advertised it.",
+    "Duracell held long-lasting; the Energizer bunny did not move it.",
+    "Research reports the attributes buyers want, not who already owns them.",
+    "Burger King chased fast, which McDonald's already held.",
+    "Federal Express left overnight to chase worldwide, which DHL held."
+   ],
+   "pin": "22 Laws of Marketing, pp.43-46",
+   "hook": "A survey says buyers want the very thing the leader is known for.",
+   "analogy": "A chair that is taken: pushing only draws eyes to the person sitting in it."
+  },
+  {
+   "t": "Give up products",
+   "s": "The first sacrifice",
+   "claim": [
+    "To stand for something, cut the range. A full line is a burden for anyone who is not already the leader."
+   ],
+   "points": [
+    "Emery shipped everything; Federal Express shipped small packages overnight and grew much larger.",
+    "Interstate, a bankrupt department store, kept only toys and became Toys R Us.",
+    "Specialists such as The Gap and Foot Locker are given as the winners in retail.",
+    "Generalists with one name across many shelves trail specialists: Kraft against Smucker's in jam."
+   ],
+   "pin": "22 Laws of Marketing, pp.85-89",
+   "hook": "The growth plan is to add more things to sell.",
+   "analogy": "Pruning a fruit tree so the branches left can bear."
+  },
+  {
+   "t": "Give up buyers and change",
+   "s": "The second and third sacrifices",
+   "claim": [
+    "Aim at a narrower group and then keep the strategy. The target of the advertising is not the limit of who buys."
+   ],
+   "points": [
+    "Pepsi aimed at teenagers and closed most of the gap with Coke, while people of all ages drank it.",
+    "Marlboro spoke to cowboys and became the largest seller among men and women.",
+    "People Express lost its way by adding routes, planes and first class.",
+    "White Castle kept the same position for sixty years."
+   ],
+   "pin": "22 Laws of Marketing, pp.89-92",
+   "hook": "Someone says a wider net will catch more.",
+   "analogy": "A lighthouse is seen by every ship, though it stands on one rock."
+  },
+  {
+   "t": "The line extension trap",
+   "s": "One name, many things",
+   "claim": [
+    "Putting a successful name on more products is the most broken law in the book. The name means less with each one."
+   ],
+   "points": [
+    "A-1 means the steak sauce, so A-1 poultry sauce failed.",
+    "7-Up fell from 5.7 percent to 2.5 percent of soft drinks after adding versions.",
+    "Leaders are usually the names that were not extended: Gerber in baby food.",
+    "A new category asks for a new name: Honda launched Acura, and Volkswagen's one name for big and small cars cost it dearly."
+   ],
+   "pin": "22 Laws of Marketing, pp.68-70, 77-84",
+   "hook": "A new product is to carry the old name to save launch money.",
+   "analogy": "A rubber band stretched over more and more things until it holds none."
+  },
+  {
+   "t": "Why extension tempts",
+   "s": "Good now, costly later",
+   "claim": [
+    "Extension often raises sales at first and lowers them later. The delay hides the cause."
+   ],
+   "points": [
+    "Miller High Life nearly tripled after Lite arrived, then fell for thirteen years.",
+    "Sales, rebates and coupons show the same pattern: a short lift that teaches buyers to wait.",
+    "Success breeds pride, and pride puts the famous name on everything.",
+    "Managers judged by the quarter are the least likely to notice."
+   ],
+   "pin": "22 Laws of Marketing, pp.71-76, 113-118",
+   "hook": "Next quarter's numbers are the argument for the extension.",
+   "analogy": "Sugar: quick energy, then a slump."
+  },
+  {
+   "t": "Be the opposite",
+   "s": "A No. 2 takes its shape from No. 1",
+   "claim": [
+    "Do not try to be better; be different. Find the essence of the leader's strength and offer the other side of it."
+   ],
+   "points": [
+    "Pepsi turned old, established Coke into its own youth position.",
+    "Scope hung medicine breath on Listerine; Micrin copied Listerine and faded.",
+    "Beck's used Lowenbrau's place in America to claim Germany's favourite.",
+    "Stolichnaya called American vodkas not Russian.",
+    "The negative must ring true, and a number two that stops attacking slips back, as Burger King did."
+   ],
+   "pin": "22 Laws of Marketing, pp.59-64",
+   "hook": "The plan is to do what the leader does, a little better.",
+   "analogy": "A wrestler uses the other man's weight."
+  },
+  {
+   "t": "Find your own attribute",
+   "s": "For each one an opposite",
+   "claim": [
+    "If the leader holds the most important attribute, take a different one and make its value vivid."
+   ],
+   "points": [
+    "Crest had cavities, so others took taste, whitening or breath.",
+    "The minicomputer took small against IBM's big.",
+    "Gillette did not laugh at disposables; it launched Good News and led them.",
+    "The book suggests Burger King leave small children to McDonald's and speak to everyone who does not want to be a child."
+   ],
+   "pin": "22 Laws of Marketing, pp.93-96",
+   "hook": "A rival's new feature looks too minor to matter.",
+   "analogy": "At a crowded table, take the dish no one has claimed."
+  },
+  {
+   "t": "Candor",
+   "s": "Admit a negative, earn a positive",
+   "claim": [
+    "An admitted weakness is believed at once and opens the mind for the benefit that follows."
+   ],
+   "points": [
+    "Avis is only No. 2, so it tries harder.",
+    "Listerine: the taste you hate twice a day, which implies it kills germs.",
+    "Smucker's joked about its own name; Volkswagen said its car would stay ugly longer.",
+    "The weakness must be one people already see, and the turn to the benefit must be quick. It is not an apology."
+   ],
+   "pin": "22 Laws of Marketing, pp.97-100",
+   "hook": "The team wants to hide something every buyer already knows.",
+   "analogy": "A salesman who names the scratch before you find it."
+  },
+  {
+   "t": "One bold move",
+   "s": "The law of singularity",
+   "claim": [
+    "In a given situation one move usually matters, more than many small efforts. It is normally where the rival least expects it."
+   ],
+   "points": [
+    "The two strong moves against General Motors were flanks: small cars from Japan and costly ones from Germany.",
+    "The book's advice to Coke: drop New Coke and use the Real Thing against Pepsi.",
+    "Finding the move needs people who are close to the market, not only at headquarters."
+   ],
+   "pin": "22 Laws of Marketing, pp.101-106",
+   "hook": "The plan is a long list of small improvements.",
+   "analogy": "One key opens the door; a ring of near keys does not."
+  },
+  {
+   "t": "Trends, not fads",
+   "s": "Plan a direction, not a forecast",
+   "claim": [
+    "Nobody can predict, so ride long movements, stay flexible and hold back crazes."
+   ],
+   "points": [
+    "A fad is a loud wave; a trend is a quiet tide.",
+    "Healthy Choice used the long move to healthier food with a simple name.",
+    "Research measures the past: it said nobody would pay for plain-paper copies.",
+    "Coleco put Cabbage Patch on everything and went under; Barbie was not spread around and lasted.",
+    "Set a short-term angle and a long-term direction, not a ten-year plan."
+   ],
+   "pin": "22 Laws of Marketing, pp.107-112, 129-132",
+   "hook": "Sales are spiking and everyone wants to expand fast.",
+   "analogy": "Sail with the tide; do not build a harbour for one wave."
+  }
+ ],
+ "boundary": {
+  "title": "Should this carry your name?",
+  "intro": "Sorted by the book's tests. The list of cases is mine.",
+  "head": [
+   "The proposal",
+   "Verdict",
+   "Instead"
+  ],
+  "rows": [
+   [
+    "More flavours or sizes under the name",
+    "No, in the long run",
+    "Keep the range narrow"
+   ],
+   [
+    "The name on a different category",
+    "No",
+    "A new name, as with Acura"
+   ],
+   [
+    "A new category you are first in",
+    "Yes to launching",
+    "Give it its own name"
+   ],
+   [
+    "An alternative to the leader",
+    "Yes to launching",
+    "Own the opposite attribute"
+   ],
+   [
+    "Adding a wider audience",
+    "No",
+    "Aim narrow; others still buy"
+   ],
+   [
+    "Claiming the leader's word",
+    "No",
+    "Find a free word"
+   ],
+   [
+    "A hot craze",
+    "Restrain it",
+    "Stretch it toward a trend"
+   ],
+   [
+    "A product that has already failed",
+    "Drop it",
+    "Cut the loss early"
+   ]
+  ]
+ },
+ "challenge": {
+  "intro": "Say your answer first, then open the line.",
+  "items": [
+   [
+    "Sales rose after a line extension. Does that prove it works?",
+    "No. The book's claim is that the harm shows years later, as with Miller High Life."
+   ],
+   [
+    "Why does admitting a weakness help?",
+    "It is believed without proof and makes the listener open to the benefit that follows."
+   ],
+   [
+    "Your research says buyers most want what the leader is known for. What now?",
+    "Do not chase it. Take another attribute, ideally the opposite one."
+   ]
+  ]
+ },
+ "sources": [
+  "Al Ries and Jack Trout, The 22 Immutable Laws of Marketing (1993)",
+  "The publication year is from my own knowledge and was not checked online. Page numbers are your file's pages."
+ ],
+ "caveats": [
+  "The authors call these laws; they are arguments from chosen examples, not tested laws. Many firms have extended brands with success, which this book discounts.",
+  "Market shares and company fates are as the book gave them in the early 1990s.",
+  "The analogies marked my gloss and the cases in the verdict table are mine.",
+  "The hero quote is the chapter heading of the law of perception."
+ ]
+}
