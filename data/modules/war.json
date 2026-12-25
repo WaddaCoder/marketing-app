@@ -1,0 +1,380 @@
+{
+ "id": "war",
+ "covers": [
+  "force",
+  "defense",
+  "offense",
+  "flank",
+  "guerrilla"
+ ],
+ "unit": "W",
+ "title": "Marketing warfare",
+ "subtitle": "Four ways to fight, and how to pick yours",
+ "hero": "The mind is the battleground.",
+ "heroBy": "Al Ries and Jack Trout, Marketing Warfare, p.53",
+ "coverage": "12 rails. Status: Draft",
+ "status": "Draft",
+ "note": "Built from chapters 2 to 10 of Marketing Warfare, read in full. The later chapters on the cola, beer, burger and computer wars were not reread for this topic.",
+ "rails": [
+  {
+   "t": "The principle of force",
+   "s": "Bigger usually wins",
+   "claim": [
+    "In a head-to-head fight the larger side usually wins, and its advantage grows as the fight goes on. A smaller company must therefore be the stronger one at the point where it chooses to fight."
+   ],
+   "points": [
+    "The book's firefight: nine soldiers meet six, and after three volleys the six are gone.",
+    "Two comforts to distrust: that our people are better, and that our product is better. Superior force overcomes most quality differences.",
+    "A claim of being better is weakened by the question: then why are you not the leader?",
+    "Truth, for marketing, is the perception already in the prospect's mind."
+   ],
+   "pin": "Marketing Warfare, pp.32-38",
+   "hook": "The plan to win rests on having a better team or a better product.",
+   "analogy": "Arm wrestling: technique helps, but not against twice the arm."
+  },
+  {
+   "t": "Defence is the stronger form",
+   "s": "Why leads last",
+   "claim": [
+    "An attacker needs a large superiority to dislodge a defender. Winning the lead matters because the winner may then fight the easier kind of war."
+   ],
+   "points": [
+    "The book's rule of thumb: attack needs at least three to one at the point of attack.",
+    "Of 25 leading brands of 1923, 20 were still first sixty years later.",
+    "An attack takes time to reach millions of minds, which gives an alert defender time to answer.",
+    "Leaders who were surprised had usually been warned and had dismissed the warning."
+   ],
+   "pin": "Marketing Warfare, pp.40-45",
+   "hook": "A budget smaller than the leader's is being set for a frontal attack.",
+   "analogy": "Storming a castle is harder than holding it."
+  },
+  {
+   "t": "The battleground",
+   "s": "A mountain in the mind",
+   "claim": [
+    "The fight does not happen in shops or cities. It happens in the prospect's mind, where strong positions act like mountains, held or unheld."
+   ],
+   "points": [
+    "Kleenex, Heinz and IBM are given as owners of their mountains; a brand used as the word for the product is strongly held.",
+    "Research should map who holds what, not ask buyers what they want to buy.",
+    "Segmentation cuts big mountains into smaller ones. A leader that tries to defend every part loses.",
+    "Keep promises vague on dates and size: an unmet prediction damages morale."
+   ],
+   "pin": "Marketing Warfare, pp.48-56",
+   "hook": "The plan studies your own products, sales force and intentions, and nobody has mapped the competitor's position.",
+   "analogy": "A general who studies his own camp and never the hill."
+  },
+  {
+   "t": "Choose your war",
+   "s": "The strategic square",
+   "claim": [
+    "There are four ways to fight. The first and most important decision is which one fits your position."
+   ],
+   "points": [
+    "Defensive: come down the mountain to stop attacks. Offensive: go through it. Flanking: go around it. Guerrilla: go under it.",
+    "The book's example is the American car industry: General Motors defends, Ford attacks, Chrysler flanks, American Motors fights as a guerrilla.",
+    "Each firm has its own meaning of winning: more share, profit, or survival."
+   ],
+   "pin": "Marketing Warfare, pp.58-63",
+   "hook": "Two companies of very different size have copied the same marketing plan.",
+   "analogy": "A school, a college and a professional team in one league cannot play the same game.",
+   "fig": "square",
+   "table": {
+    "title": "The four wars",
+    "head": [
+     "War",
+     "Who",
+     "Move"
+    ],
+    "rows": [
+     [
+      "Defensive",
+      "The leader",
+      "Attack yourself; block strong moves"
+     ],
+     [
+      "Offensive",
+      "No. 2 or No. 3",
+      "Hit a weakness inside the leader's strength"
+     ],
+     [
+      "Flanking",
+      "A firm with resources to pursue",
+      "Occupy open ground by surprise"
+     ],
+     [
+      "Guerrilla",
+      "Most companies",
+      "Hold a segment small enough to defend"
+     ]
+    ]
+   }
+  },
+  {
+   "t": "Defence: attack yourself",
+   "s": "Only the leader defends",
+   "claim": [
+    "Only the true leader, as customers see it, should play defence. The best defence is to make your own products obsolete before someone else does."
+   ],
+   "points": [
+    "Calling yourself the leader east of somewhere does not make you one.",
+    "IBM kept replacing its own mainframes; a moving target is harder to hit.",
+    "Gillette followed Super Blue Blade with Trac II, then Atra, and launched a disposable that earned it less, to block Bic.",
+    "Self-attack may cost short-term profit; it protects market share."
+   ],
+   "pin": "Marketing Warfare, pp.64-67",
+   "hook": "A new product is held back because it would hurt sales of the current one.",
+   "analogy": "A tree that is pruned by its own gardener."
+  },
+  {
+   "t": "Defence: block and keep a reserve",
+   "s": "The second chance leaders get",
+   "claim": [
+    "A leader that misses its own opening can often recover by copying a strong competitive move, if it does so quickly."
+   ],
+   "points": [
+    "Tylenol: Johnson & Johnson matched Datril's price before the advertising broke; Datril never passed 1 percent.",
+    "It is safer to cover too much than too little.",
+    "Spend what is needed to hold the line and keep the rest in reserve, as with Budweiser's bursts of advertising.",
+    "At marketing peace, a dominant leader can grow the whole category: soup, not only Campbell's soup."
+   ],
+   "pin": "Marketing Warfare, pp.67-75",
+   "hook": "The team wants to wait and see whether a rival's price cut matters.",
+   "analogy": "A small fire is put out with a bucket."
+  },
+  {
+   "t": "Offence: study the leader",
+   "s": "Find the weakness in the strength",
+   "claim": [
+    "A second or third firm strong enough to attack should think about the leader's position before its own, and look for a weakness that comes from the leader's strength."
+   ],
+   "points": [
+    "The goal is to reduce the leader's share, not only to add to your own.",
+    "A weakness the leader can simply fix, such as Tylenol's high price, is not enough.",
+    "Avis: Hertz's size meant busier counters, which it could not easily undo.",
+    "Kodak film was everywhere, so it aged on shelves; the book proposes a refrigerated film against it.",
+    "Attacks mostly fail: in a survey of 600 companies only one in five gained two points of share or more."
+   ],
+   "pin": "Marketing Warfare, pp.76-86",
+   "hook": "A list of the leader's faults is being treated as a strategy.",
+   "analogy": "A giant's weight gives him power and also makes him slow to turn."
+  },
+  {
+   "t": "Offence: a narrow front",
+   "s": "One product, not a range",
+   "claim": [
+    "Attack on as narrow a front as possible, preferably with a single product. Concentration gives local superiority."
+   ],
+   "points": [
+    "A full line is a luxury for the leader.",
+    "Federal Express lost money with three services, then focused on overnight delivery and came to dominate it.",
+    "MSA's Peachtree launched 25 programs at once and gave up within two years.",
+    "The book's imagined attack on the Wall Street Journal: a daily business paper taking only its business half."
+   ],
+   "pin": "Marketing Warfare, pp.81-90",
+   "hook": "The challenger plans to match the leader's whole catalogue.",
+   "analogy": "A nail goes in by its point."
+  },
+  {
+   "t": "Flanking: the three principles",
+   "s": "Open ground, surprise, pursuit",
+   "claim": [
+    "A flanking attack goes where there is no established rival, arrives unexpectedly, and is pressed hard after it succeeds."
+   ],
+   "points": [
+    "The move must be into an uncontested area, and buyers must see something new: a new category.",
+    "Often there is no market to measure yet: light beer had none before Lite.",
+    "Testing and too much research can warn the leader, as Datril's test markets did.",
+    "Pour resources into winners and cut losers.",
+    "Without the means to follow through, a successful flank can be taken over by bigger firms, as happened to the Altair computer."
+   ],
+   "pin": "Marketing Warfare, pp.92-98",
+   "hook": "The launch is slow and small so that nothing can go wrong.",
+   "analogy": "Slipping in by a side door and then walking fast."
+  },
+  {
+   "t": "Ways to flank",
+   "s": "Price, size, channel, form",
+   "claim": [
+    "The open ground can be found along several lines."
+   ],
+   "points": [
+    "Low price works when costs are cut where buyers will not care.",
+    "High price adds credibility and pays for the pursuit; the book sees more room there than at the low end.",
+    "Volkswagen flanked with a small car, then grew its range and lost its hold on imports.",
+    "Flanking is a gamble; read what leaders say publicly to judge how long they will take to answer."
+   ],
+   "pin": "Marketing Warfare, pp.98-108",
+   "hook": "You are looking for a new place to stand rather than a better version of what exists.",
+   "analogy": "A stream does not fight the rock; it goes round.",
+   "table": {
+    "title": "Flanking moves in the book",
+    "head": [
+     "Line",
+     "Example"
+    ],
+    "rows": [
+     [
+      "Low price",
+      "Days Inn, Budget, Savin copiers"
+     ],
+     [
+      "High price",
+      "Orville Redenbacher, Haagen-Dazs, Mercedes"
+     ],
+     [
+      "Small size",
+      "Sony miniatures, Volkswagen Beetle"
+     ],
+     [
+      "Large size",
+      "Prince oversize racquet"
+     ],
+     [
+      "Distribution",
+      "Timex in drugstores, Avon door to door, L'eggs"
+     ],
+     [
+      "Product form",
+      "Close-Up gel, Aqua-fresh, Softsoap"
+     ],
+     [
+      "Fewer calories",
+      "Lean Cuisine"
+     ]
+    ]
+   }
+  },
+  {
+   "t": "Guerrilla: the three principles",
+   "s": "A small war you can win",
+   "claim": [
+    "Find a segment small enough to defend, stay lean however successful you become, and be ready to leave."
+   ],
+   "points": [
+    "A guerrilla does not change the arithmetic; it shrinks the battlefield until it has the larger force there.",
+    "A flanker tries to take the leader's share; a guerrilla such as Rolls-Royce holds its own ground.",
+    "One name cannot carry both a dear and a cheap idea: Packard's cheaper Clipper sold and the expensive cars did not.",
+    "Put as many people as possible in front of customers, with few staff layers.",
+    "Abandon a losing position quickly, and jump quickly into a gap a big firm leaves."
+   ],
+   "pin": "Marketing Warfare, pp.110-117",
+   "hook": "Early success is tempting the firm to act and spend like the leader.",
+   "analogy": "A small boat goes where the big ship cannot, and turns sooner."
+  },
+  {
+   "t": "Kinds of guerrilla",
+   "s": "Where small firms hold ground",
+   "claim": [
+    "Most companies should be guerrillas. The book's rough figure for every hundred: one defends, two attack, three flank and 94 are guerrillas."
+   ],
+   "points": [
+    "High price is strongest on ordinary goods, and you must be first there.",
+    "A new name suits the high end better than a borrowed one.",
+    "Small local players can join as allies: Century 21 recruited existing estate agents.",
+    "First ask who the real competition is; two hotels on one island may gain by promoting it together."
+   ],
+   "pin": "Marketing Warfare, pp.117-125",
+   "hook": "A small firm is planning national coverage from the start.",
+   "analogy": "A lamp lights a room well and a valley poorly.",
+   "table": {
+    "title": "Guerrilla types",
+    "head": [
+     "Type",
+     "Example in the book"
+    ],
+    "rows": [
+     [
+      "Geographic",
+      "City business weeklies, local banks"
+     ],
+     [
+      "Demographic",
+      "Inc. magazine for small business owners"
+     ],
+     [
+      "Industry",
+      "A computer system for car-parts wholesalers"
+     ],
+     [
+      "Product",
+      "Jeep, Tandem computers"
+     ],
+     [
+      "High end",
+      "Cuisinart, Steinway"
+     ]
+    ]
+   }
+  }
+ ],
+ "boundary": {
+  "title": "Which war is yours?",
+  "intro": "The book's four wars, sorted by where you stand. The wording of the test column is mine.",
+  "head": [
+   "Your position",
+   "War",
+   "Test before you commit"
+  ],
+  "rows": [
+   [
+    "The leader as customers see it",
+    "Defensive",
+    "Are we willing to make our own product obsolete?"
+   ],
+   [
+    "No. 2 or 3, strong enough to keep attacking",
+    "Offensive",
+    "Is the weakness part of the leader's strength, and is the front narrow?"
+   ],
+   [
+    "Smaller, with open ground and means to pursue",
+    "Flanking",
+    "Is the ground truly unoccupied?"
+   ],
+   [
+    "Small against the field",
+    "Guerrilla",
+    "Can we be the leader of this segment and hold it?"
+   ],
+   [
+    "Situation hopeless on this ground",
+    "Leave it",
+    "Where else can we hold ground?"
+   ],
+   [
+    "Claim to lead only by our own definition",
+    "Not defence",
+    "Who does the customer think leads?"
+   ]
+  ]
+ },
+ "challenge": {
+  "intro": "Say your answer first, then open the line.",
+  "items": [
+   [
+    "Your product tests better than the leader's and you have a third of its budget. Do you attack head-on?",
+    "No. Superior force and the defender's advantage outweigh the quality difference. Flank or go guerrilla."
+   ],
+   [
+    "How do flanking and guerrilla warfare differ?",
+    "A flanking attack aims to unravel the leader's share from close by. A guerrilla holds a small ground of its own."
+   ],
+   [
+    "Why would a leader sell something that earns less than what it replaces?",
+    "To block an attacker, as Gillette did with disposables."
+   ]
+  ]
+ },
+ "sources": [
+  "Al Ries and Jack Trout, Marketing Warfare (1986)",
+  "Carl von Clausewitz, On War (1832), quoted through the book",
+  "The publication years are from my own knowledge and were not checked online. Page numbers are your file's pages."
+ ],
+ "caveats": [
+  "The firefight arithmetic is a teaching model, and the three-to-one and 94-in-100 figures are the authors' rules of thumb, not tested by me.",
+  "Brand examples and market shares are from the mid-1980s; many have changed since.",
+  "The analogies marked my gloss and the test column in the position table are mine.",
+  "The military-marketing parallel is the authors' framing and others dispute it."
+ ]
+}
