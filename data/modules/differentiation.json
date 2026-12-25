@@ -1,0 +1,337 @@
+{
+ "id": "differentiation",
+ "covers": [
+  "usp",
+  "pull",
+  "heritage",
+  "preference",
+  "made",
+  "latest",
+  "price",
+  "places",
+  "service"
+ ],
+ "unit": "D",
+ "title": "Differentiation",
+ "subtitle": "Ways to be chosen for a reason",
+ "hero": "We didn’t say product differentiation was impossible. We just said it was difficult.",
+ "heroBy": "Jack Trout with Steve Rivkin, Differentiate or Die, p.44",
+ "coverage": "12 rails. Status: Draft",
+ "status": "Draft",
+ "note": "Built from Differentiate or Die (pages 32 to 57, 68 to 79, 138 to 187 and 212 to 219, apart from chapter openers and blank pages) and Reality in Advertising (pages 22 to 38, 62 to 65, 76 to 78 and 128 to 129). The rest of both books was not reread for this topic.",
+ "rails": [
+  {
+   "t": "Give a reason to choose",
+   "s": "Why difference matters",
+   "claim": [
+    "Where buyers face many options, a brand needs a difference they can see. Without one the choice tends to fall to price."
+   ],
+   "points": [
+    "Competition has grown far tougher since the unique selling proposition was coined.",
+    "Trout takes up Levitt's view that anything can be differentiated, even so-called commodities.",
+    "Commodity sellers have done it by labelling, adding a character, naming a new kind, renaming, or reframing the category.",
+    "A feature edge is hard to keep, because rivals copy quickly."
+   ],
+   "pin": "Differentiate or Die, pp.32-35, 38, 41-47",
+   "hook": "People say the products are all the same.",
+   "analogy": "In a crowd of grey coats, you can only call to the one you can pick out."
+  },
+  {
+   "t": "The Unique Selling Proposition",
+   "s": "Three tests",
+   "claim": [
+    "Reeves defined the USP in three parts, and all three must be met. A slogan or a clever phrase is not one."
+   ],
+   "points": [
+    "Make a proposition: buy this and get this specific benefit.",
+    "It must be one the competition cannot or does not offer.",
+    "It must be strong enough to pull new customers over.",
+    "Thousands of claims are unique and sell nothing, because nobody cares about them."
+   ],
+   "pin": "Reality in Advertising, pp.62-65; Differentiate or Die, pp.32-33",
+   "hook": "A headline is liked but promises nothing.",
+   "analogy": "A key has to be cut, to fit no other lock, and to turn.",
+   "fig": "usp",
+   "table": {
+    "title": "The three tests",
+    "head": [
+     "Test",
+     "It fails when"
+    ],
+    "rows": [
+     [
+      "A proposition",
+      "It is only praise or scenery"
+     ],
+     [
+      "Unique",
+      "A rival already says it"
+     ],
+     [
+      "Pulls buyers",
+      "Nobody cares about it"
+     ]
+    ]
+   }
+  },
+  {
+   "t": "Measure the pull",
+   "s": "Penetration and usage pull",
+   "claim": [
+    "Count who remembers your message, and then whether more of them use the product than those who do not."
+   ],
+   "points": [
+    "Penetration is the share of people who remember the current advertising.",
+    "Usage pull is the gap in usage between those who remember it and those who do not.",
+    "If 5% of those unaware buy and 25% of those aware buy, the copy is pulling 20 in 100.",
+    "The gap can be zero, or negative when an advertisement drives buyers away.",
+    "A message can be widely remembered and still sell nothing."
+   ],
+   "pin": "Reality in Advertising, pp.22-24, 26, 34-38",
+   "hook": "A campaign is praised for being talked about.",
+   "analogy": "A shout that turns heads is not yet one that brings people to the door."
+  },
+  {
+   "t": "No trivial differences",
+   "s": "The deceptive differential",
+   "claim": [
+    "A claim built on a difference the buyer cannot notice breeds disbelief and can speed a product's decline."
+   ],
+   "points": [
+    "Advertising helps a good product and hastens the end of a bad one.",
+    "A promise the product does not keep makes its absence more noticed.",
+    "A real difference, such as a distinct formula or process, can carry a valid USP."
+   ],
+   "pin": "Reality in Advertising, pp.76-78",
+   "hook": "The only edge on offer is a decimal point.",
+   "analogy": "A loud bell on an empty shop brings people in only to see it is empty."
+  },
+  {
+   "t": "Quality and service",
+   "s": "Expected, so rarely different",
+   "claim": [
+    "Good quality and friendly service are what buyers now expect. They keep you in the game and seldom set you apart."
+   ],
+   "points": [
+    "Satisfied customers still switch, so satisfaction is not commitment.",
+    "Porter's line, as cited: doing the same things better is not the same as taking a different position.",
+    "Loyalty schemes were copied almost at once.",
+    "Service can differentiate when it is concrete and paid for, as with Zane's lifetime free servicing of its bicycles.",
+    "It costs money: Midwest Express struggled when costs rose."
+   ],
+   "pin": "Differentiate or Die, pp.48-57",
+   "hook": "The pitch is: we care more.",
+   "analogy": "Clean sheets are why a guest stays away if missing, not why she picks your hotel."
+  },
+  {
+   "t": "Price",
+   "s": "Rarely a lasting difference",
+   "claim": [
+    "Any rival can cut a price. Low price holds as a difference only with a cost structure others cannot match."
+   ],
+   "points": [
+    "Southwest built low costs: one aircraft type, no meals, cheaper airports.",
+    "Dell began on price with direct selling, then had to add service.",
+    "Short promotions mostly reach existing buyers and leave no lasting gain.",
+    "Under price attack a leader can offer something special, or shift the talk to total cost.",
+    "A high price can be a benefit where the buyer sees quality or prestige."
+   ],
+   "pin": "Differentiate or Die, pp.68-79",
+   "hook": "A discount is proposed as the strategy.",
+   "analogy": "A race to the bottom is won by whoever can go lower and still breathe."
+  },
+  {
+   "t": "Heritage",
+   "s": "History reassures",
+   "claim": [
+    "A long history makes buyers feel safe and can stand in for leadership. It has to be made relevant to today."
+   ],
+   "points": [
+    "Steinway, Cross and Glenlivet trade on their age.",
+    "Wells Fargo could join its stagecoach past to its networks.",
+    "A family business can set itself against large impersonal rivals.",
+    "An old brand character can be brought back.",
+    "A heritage tied to a name that has gone cannot easily be reclaimed."
+   ],
+   "pin": "Differentiate or Die, pp.138-143, 146-148",
+   "hook": "The firm has a true story it never tells.",
+   "analogy": "An old tree draws people to its shade, provided it is still in leaf."
+  },
+  {
+   "t": "Where you come from",
+   "s": "Place as credential",
+   "claim": [
+    "Some countries are trusted for some goods. Your origin can help, hurt, or be turned against a rival."
+   ],
+   "points": [
+    "Examples given: Germany for engineering, Switzerland for watches, France for perfume.",
+    "Stolichnaya set its Russian origin against American vodkas with Russian-sounding images.",
+    "An Argentine high-tech firm moved its head office to the United States.",
+    "L'Oréal lets each brand keep its own country's character."
+   ],
+   "pin": "Differentiate or Die, pp.143-146",
+   "hook": "The category has a home country in buyers' minds.",
+   "analogy": "An accent can open a door or close it, depending on what is being sold."
+  },
+  {
+   "t": "Preference",
+   "s": "Show who chooses you",
+   "claim": [
+    "Unsure buyers follow others. Say who prefers you, and make sure the claim can stand a check."
+   ],
+   "points": [
+    "The idea rests on social proof.",
+    "The chooser can be experts, athletes, hospitals, vets or a respected survey.",
+    "If everyone cannot be won, win one demanding group, as Brooks did with serious runners.",
+    "Burger King's favourite-burger claim looked thin: its own poll, about a third of callers.",
+    "An endorser has to fit the product."
+   ],
+   "pin": "Differentiate or Die, pp.158-167",
+   "hook": "You have a respected rating sitting unused.",
+   "analogy": "A queue outside one stall tells the next person where to eat."
+  },
+  {
+   "t": "How it is made",
+   "s": "Look inside the product",
+   "claim": [
+    "The way a product is made often holds a difference that marketing has overlooked. Name it and show it."
+   ],
+   "points": [
+    "A named ingredient or part can persuade without being explained, as with Trinitron.",
+    "Papa John's built its line on its sauce and ingredients.",
+    "Making by hand, or the old way, can justify a higher price.",
+    "A hidden benefit needs a picture: Reeves's invisible shield for an unseen ingredient.",
+    "Dropping the better method to save money can throw the difference away, as Pampero was warned."
+   ],
+   "pin": "Differentiate or Die, pp.168-177; Reality in Advertising, pp.128-129",
+   "hook": "The factory knows something the advertising does not say.",
+   "analogy": "The best story is often in the kitchen, not on the menu."
+  },
+  {
+   "t": "Be the next generation",
+   "s": "Replace yourself first",
+   "claim": [
+    "Buyers expect newer versions. Positioning as what comes next can leave a rival behind, and a leader should do it to itself."
+   ],
+   "points": [
+    "Intel and Gillette replaced their own products before others could.",
+    "The break with the past must be clear, as when a ski boot was launched as a new knee-protecting generation.",
+    "It fails if it solves no real problem, disturbs a loved tradition, or is not better.",
+    "A disruptive technology may need a separate organisation and brand."
+   ],
+   "pin": "Differentiate or Die, pp.178-187",
+   "hook": "Your best seller is ageing and a new method exists.",
+   "analogy": "Change horses while the old one is still running well."
+  },
+  {
+   "t": "Different in different places",
+   "s": "One idea may not travel",
+   "claim": [
+    "A difference that works in one country may be taken, unwanted or meaningless in another."
+   ],
+   "points": [
+    "A local brand may already own your idea, as Paulig did in Finnish coffee.",
+    "A brand's attributes can change at a border: Corona is humble in Mexico and upscale in the United States.",
+    "Leadership and heritage may not carry over.",
+    "A brand that sells soap here and shampoo there struggles to look like a specialist."
+   ],
+   "pin": "Differentiate or Die, pp.212-219",
+   "hook": "One campaign is planned for every market.",
+   "analogy": "The same joke told in two rooms does not get the same laugh."
+  }
+ ],
+ "boundary": {
+  "title": "Is it a difference?",
+  "intro": "Sorted by the two books' tests. The list of cases is mine.",
+  "head": [
+   "The claim",
+   "Verdict",
+   "Why"
+  ],
+  "rows": [
+   [
+    "Better quality",
+    "Rarely",
+    "Expected of everyone"
+   ],
+   [
+    "Friendlier service",
+    "Only if concrete and affordable",
+    "Easily said, costly to do"
+   ],
+   [
+    "Lower price, same costs",
+    "No",
+    "Rivals can match it"
+   ],
+   [
+    "Lower price, lower cost structure",
+    "Possible",
+    "Hard to match"
+   ],
+   [
+    "Higher price",
+    "Possible",
+    "Needs visible quality or prestige"
+   ],
+   [
+    "A real method or ingredient",
+    "Yes",
+    "Name it and show it"
+   ],
+   [
+    "A difference no buyer can notice",
+    "No",
+    "Breeds disbelief"
+   ],
+   [
+    "Long history or origin",
+    "Yes, if relevant",
+    "Reassures"
+   ],
+   [
+    "Preferred by a credible group",
+    "Yes, if it stands a check",
+    "Social proof"
+   ],
+   [
+    "The next generation",
+    "Yes, if truly better",
+    "Makes the old look dated"
+   ],
+   [
+    "The same idea in a new country",
+    "Test it first",
+    "Meaning can shift"
+   ]
+  ]
+ },
+ "challenge": {
+  "intro": "Say your answer first, then open the line.",
+  "items": [
+   [
+    "A toothpaste is the only one that lies flat on the brush. Is that a USP?",
+    "No. It is a proposition and it is unique, but it does not move buyers."
+   ],
+   [
+    "Those who remember your advertisement buy less than those who never saw it. What is the usage pull?",
+    "It is negative. The advertisement is driving buyers away."
+   ],
+   [
+    "Your low price rests on a better packaging machine the big firms could answer by cutting prices. Is price your difference?",
+    "Doubtful. In the book's case the big firms matched the price, and the newcomer was advised to sell its system to one of them."
+   ]
+  ]
+ },
+ "sources": [
+  "Rosser Reeves, Reality in Advertising (1961)",
+  "Jack Trout with Steve Rivkin, Differentiate or Die, 2nd edition (2008)",
+  "Publication years are as recorded in this app and were not checked online. Page numbers are your files' pages."
+ ],
+ "caveats": [
+  "Reeves compares people who remember advertising with those who do not. Users may simply notice their own brand's advertising more, so the gap is not proof that the copy caused it. This objection is mine.",
+  "Company cases and market figures are as the books gave them and many have changed.",
+  "The psychology of heritage and preference is quoted opinion and persuasion theory, not proof for any one market.",
+  "The analogies marked my gloss and the cases in the table are mine."
+ ]
+}
