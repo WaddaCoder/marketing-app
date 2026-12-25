@@ -3,7 +3,7 @@
  "title": "Positioning: The Battle for Your Mind",
  "author": "Al Ries and Jack Trout",
  "year": 1981,
- "core": "Positioning is what you do to the [[concept:mind]], not to the product.",
+ "core": "Positioning is what you do to the [[concept:mind|mind]], not to the product.",
  "modelName": "The route in",
  "model": [
   "Accept that the mind is crowded and filters most messages",
@@ -54,7 +54,7 @@
    "t": "7. Positioning of a Follower",
    "from": 61,
    "to": 68,
-   "s": "Find a [[concept:hole]] the leader has left: size, price and so on."
+   "s": "Find a [[concept:hole|hole]] the leader has left: size, price and so on."
   },
   {
    "t": "8. Repositioning the Competition",
@@ -66,7 +66,7 @@
    "t": "9. The Power of the Name",
    "from": 78,
    "to": 91,
-   "s": "The [[concept:name]] is the hook on the ladder, so it should say something."
+   "s": "The [[concept:name|name]] is the hook on the ladder, so it should say something."
   },
   {
    "t": "10. The No-Name Trap",

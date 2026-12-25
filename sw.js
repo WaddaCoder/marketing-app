@@ -1,10 +1,11 @@
 // Network first, so content updates show at once; the saved copy is used offline.
-const CACHE='marketing-app-v3';
+const CACHE='marketing-app-v4';
 self.addEventListener('install',e=>e.waitUntil((async()=>{
   const c=await caches.open(CACHE);
   const m=await (await fetch('data/manifest.json',{cache:'no-cache'})).json();
   const books=await Promise.all(m.books.map(async p=>(await fetch(p)).json()));
-  await c.addAll(['./','index.html','styles.css','app.js','app.webmanifest','data/manifest.json',m.concepts,m.examples,...m.books,...books.map(b=>b.cover)]);
+  const fonts=['inter-latin','inter-latin-ext','cormorant-garamond-latin','cormorant-garamond-latin-ext'].map(f=>'fonts/'+f+'-wght-normal.woff2').concat('fonts/cormorant-garamond-latin-wght-italic.woff2');
+  await c.addAll(['./','index.html','styles.css','app.js','app.webmanifest','data/manifest.json',m.concepts,m.examples,m.thinkers,m.clashes,...m.modules,...m.books,...books.map(b=>b.cover),...fonts]);
   self.skipWaiting();
 })()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{

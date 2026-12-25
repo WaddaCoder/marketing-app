@@ -3,7 +3,7 @@
   "id": "mind",
   "name": "The battle is in the mind",
   "definition": "Perception in the buyer's head is where competition is won.",
-  "note": "Everything else here follows from this, starting with the [[concept:ladder]].",
+  "note": "Everything else here follows from this, starting with the [[concept:ladder|ladder]].",
   "books": [
    {
     "id": "02",
@@ -66,7 +66,7 @@
   "id": "against",
   "name": "Positioning against the leader",
   "definition": "Define yourself by your relation to the brand above you.",
-  "note": "A close cousin of the [[concept:enemy]].",
+  "note": "A close cousin of the [[concept:enemy|strategic enemy]].",
   "books": [
    {
     "id": "02",
@@ -206,7 +206,7 @@
   "id": "extension",
   "name": "The line extension trap",
   "definition": "Putting a strong name on more products blurs what it stands for.",
-  "note": "The opposite of [[concept:word]].",
+  "note": "The opposite of [[concept:word|owning a word]].",
   "books": [
    {
     "id": "02",
@@ -269,7 +269,7 @@
   "id": "usp",
   "name": "Unique Selling Proposition",
   "definition": "One proposition the competitor does not offer, strong enough to sell.",
-  "note": "The ancestor of [[concept:word]].",
+  "note": "The ancestor of [[concept:word|owning a word]].",
   "books": [
    {
     "id": "01",
@@ -290,7 +290,7 @@
   "id": "hammer",
   "name": "Visual hammer",
   "definition": "An image that drives the verbal idea into memory.",
-  "note": "It needs a verbal nail, usually a [[concept:slogan]].",
+  "note": "It needs a verbal nail, usually a slogan.",
   "books": [
    {
     "id": "15",

@@ -3,19 +3,20 @@
 <head>
 <meta charset="utf-8">
 <title>Marketing App</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0D1520">
 <link rel="manifest" href="app.webmanifest">
-<meta name="theme-color" content="#14213D">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Marketing">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header id="head"></header>
-<main id="view">Loading…</main>
-<nav id="nav"></nav>
+<header><div class="wrap"><div class="size"><button id="dn" aria-label="Smaller text">A−</button><button id="up" aria-label="Larger text">A+</button></div><a class="brand" href="#home">Marketing App</a><div class="sub" id="ver"></div></div></header>
+<main class="wrap" id="main">Loading…</main>
+<nav><div class="wrap"><a data-tab="home" href="#home">Modules</a><a data-tab="thinkers" href="#thinkers">Thinkers</a><a data-tab="clashes" href="#clashes">Clashes</a></div></nav>
 <script src="app.js"></script>
-<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');</script>
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js')</script>
 </body>
 </html>

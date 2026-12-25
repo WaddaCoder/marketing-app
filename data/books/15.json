@@ -3,7 +3,7 @@
  "title": "Visual Hammer",
  "author": "Laura Ries",
  "year": 2012,
- "core": "A [[concept:hammer]] drives the verbal idea into the mind.",
+ "core": "A [[concept:hammer|visual hammer]] drives the verbal idea into the mind.",
  "modelName": "Hammer and nail",
  "model": [
   "Choose the word you want to own (the nail)",
@@ -17,7 +17,7 @@
    "t": "Introduction: words and the visual",
    "from": 9,
    "to": 14,
-   "s": "A verbal idea enters the mind with the help of a [[concept:hammer]]."
+   "s": "A verbal idea enters the mind with the help of a [[concept:hammer|visual hammer]]."
   },
   {
    "t": "The hammer and the verbal nail",

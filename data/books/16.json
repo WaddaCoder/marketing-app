@@ -3,7 +3,7 @@
  "title": "Battlecry",
  "author": "Laura Ries",
  "year": 2015,
- "core": "A [[concept:slogan]] that is remembered is a positioning tool.",
+ "core": "A slogan that is remembered is a positioning tool.",
  "modelName": "Five memory devices",
  "model": [
   "Rhyme",
@@ -31,7 +31,7 @@
    "t": "Selling slogans and talking slogans",
    "from": 41,
    "to": 54,
-   "s": "A slogan should give the buyer a reason to repeat, a [[concept:battlecry]]."
+   "s": "A slogan should give the buyer a reason to repeat, a [[concept:battlecry|battlecry]]."
   },
   {
    "t": "Rhyme",
@@ -67,7 +67,7 @@
    "t": "Putting a battlecry to work",
    "from": 115,
    "to": 134,
-   "s": "Position first, then link the line with a [[concept:hammer]]."
+   "s": "Position first, then link the line with a [[concept:hammer|visual hammer]]."
   }
  ]
 }

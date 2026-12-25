@@ -3,7 +3,7 @@
  "title": "The Origin of Brands",
  "author": "Al Ries and Laura Ries",
  "year": 2004,
- "core": "New brands come from [[concept:divergence]]: categories split, as species do.",
+ "core": "New brands come from [[concept:divergence|divergence]]: categories split, as species do.",
  "modelName": "Divergence",
  "model": [
   "A category appears",
@@ -18,7 +18,7 @@
    "t": "Opening and The Great Tree",
    "from": 6,
    "to": 18,
-   "s": "Darwin's tree as a model: brands come from [[concept:divergence]] as well as evolution."
+   "s": "Darwin's tree as a model: brands come from [[concept:divergence|divergence]] as well as evolution."
   },
   {
    "t": "Predicting the future; divide and conquer",
@@ -78,7 +78,7 @@
    "t": "Time, patience and publicity",
    "from": 275,
    "to": 294,
-   "s": "Launch slowly, with [[concept:publicity]] before advertising."
+   "s": "Launch slowly, with [[concept:publicity|publicity]] before advertising."
   },
   {
    "t": "Wrapping things up",

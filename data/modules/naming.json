@@ -1,0 +1,388 @@
+{
+ "id": "naming",
+ "unit": "N",
+ "title": "The Name",
+ "subtitle": "What the books say about naming",
+ "hero": "The name is the strategy.",
+ "heroBy": "Al Ries and Jack Trout, Bottom-Up Marketing, p.187",
+ "coverage": "12 rails. Status: Draft",
+ "rails": [
+  {
+   "t": "Why the name matters",
+   "s": "The hook on the ladder",
+   "claim": [
+    "The prospect files a brand under its name. Ries and Trout call naming the most important marketing decision, and the later books keep saying it.",
+    "Product differences fade. The name is what stays."
+   ],
+   "points": [
+    "A name shapes what people expect to see, hear and even smell.",
+    "Hog Island drew visitors once it became Paradise Island.",
+    "Two women rated equally were judged differently once named Jennifer and Gertrude.",
+    "Buyers take names literally.",
+    "A good name alone will not make a brand famous. A bad one can stop it."
+   ],
+   "pin": "Positioning, p.79; The New Positioning, chs.14-15; Branding, pp.79-81; War in the Boardroom, p.248; 22 Laws of Marketing, p.114",
+   "hook": "Someone says the name can be settled after the strategy.",
+   "analogy": "The name is the label on a filing drawer. Mislabel it and everything you put inside gets lost."
+  },
+  {
+   "t": "What makes a good name",
+   "s": "Twelve tests",
+   "claim": [
+    "A good name begins the positioning by itself. It is judged by whether it fits, not by whether it is pretty."
+   ],
+   "points": [
+    "It is said far more often than it is read, so sound comes first.",
+    "Count spoken syllables, not letters.",
+    "Check that you can own it and that it travels."
+   ],
+   "pin": "Sources are beside each test in the table",
+   "hook": "You have a shortlist and need to cut it.",
+   "analogy": "Audition a name the way you would a radio voice: heard once, in a noisy room.",
+   "table": {
+    "title": "The tests",
+    "head": [
+     "Test",
+     "Meaning",
+     "Source and example"
+    ],
+    "rows": [
+     [
+      "Starts the positioning",
+      "Signals the benefit",
+      "Positioning p.80: DieHard"
+     ],
+     [
+      "Sounds right",
+      "Pleasant to say and hear",
+      "In Search of the Obvious p.103: Caress over UNUM"
+     ],
+     [
+      "Short when spoken",
+      "Fewer syllables",
+      "War p.254: Chevy"
+     ],
+     [
+      "Simple and distinctive",
+      "Easy to pass on",
+      "Origin pp.238-240: Red Bull"
+     ],
+     [
+      "Specific",
+      "Makes a picture",
+      "Battlecry p.38: Boston Chicken"
+     ],
+     [
+      "Visualizable",
+      "Can carry a visual hammer",
+      "Visual Hammer pp.129, 139: Red Lobster, Twitter"
+     ],
+     [
+      "Sticks by sound",
+      "Rhyme or alliteration",
+      "Battlecry pp.66, 70-71: Roto-Rooter, Range Rover"
+     ],
+     [
+      "Fits",
+      "Appropriate beats pretty",
+      "Positioning p.87: Eastern Airlines"
+     ],
+     [
+      "Unlike the leader's",
+      "Or the leader gets your credit",
+      "Positioning pp.88-89: Goodrich"
+     ],
+     [
+      "Will not date",
+      "Old words let rivals in",
+      "Positioning p.81: Esquire"
+     ],
+     [
+      "Travels",
+      "Meaning and sound abroad",
+      "The New Positioning ch.15"
+     ],
+     [
+      "Available",
+      "Most candidates are taken",
+      "The New Positioning ch.15"
+     ]
+    ]
+   }
+  },
+  {
+   "t": "The generic puzzle",
+   "s": "One word, two opposite meanings",
+   "claim": [
+    "A generic name is bad when it only describes the category. Becoming the generic word is the prize when buyers use your brand to mean the category."
+   ],
+   "points": [
+    "Names like General Video Rental never separate you from rivals.",
+    "Xerox, FedEx and Kleenex became the word for the thing.",
+    "A first brand should choose a name that can work that way, whatever the lawyers say.",
+    "Ways through: go almost generic, borrow an ordinary word out of context, or cut and bend a word."
+   ],
+   "pin": "Branding, pp.102-108; War, p.96; 22 Laws of Marketing, p.16; Differentiate or Die, p.109; Positioning, p.80",
+   "hook": "The team wants a name that simply says what the product is.",
+   "analogy": "A generic name wears the uniform. A generic brand is the person the uniform is named after.",
+   "fig": "spectrum"
+  },
+  {
+   "t": "Coined names",
+   "s": "When a new word works",
+   "claim": [
+    "Kodak, Xerox and Coca-Cola worked because they were first. A meaningless name is affordable only with a truly new product that people are sure to want."
+   ],
+   "points": [
+    "Otherwise it starts with no meaning and needs money to get one.",
+    "Coined words built from recognizable parts can work: Humana, Compaq, Acura."
+   ],
+   "pin": "Positioning, pp.82-83; The New Positioning, ch.15; In Search of the Obvious, p.103",
+   "hook": "Someone proposes an invented word.",
+   "analogy": "A blank word is an empty jar. Only a leader gets it filled for free."
+  },
+  {
+   "t": "A new thing needs two names",
+   "s": "Category and brand",
+   "claim": [
+    "A new category needs one name for the category and another for the brand."
+   ],
+   "points": [
+    "The category name is plain, short and says the essence: energy drink, not an exotic term.",
+    "The brand name does not repeat the category word: Red Bull, not Red Energy.",
+    "A borrowed comparison helps: horseless carriage.",
+    "Replace a negative category label, such as wireless cable."
+   ],
+   "pin": "Origin of Brands, pp.238-242; The New Positioning, ch.17",
+   "hook": "You are launching something buyers have no word for yet.",
+   "analogy": "The category is the shelf; the brand is the one jar people ask for.",
+   "fig": "two"
+  },
+  {
+   "t": "One name, one thing",
+   "s": "The rubber band",
+   "claim": [
+    "The more a name is stretched across products, the weaker it grows. A new category calls for a new name."
+   ],
+   "points": [
+    "IBM PCs, Xerox computers and Kodak digital are the warning cases.",
+    "The house name can serve for small-volume, low-budget, commodity or sales-rep items.",
+    "Sister brands should sound different from each other.",
+    "The brand name should dominate the company name; buyers use one name, not two."
+   ],
+   "pin": "Positioning, pp.131-133; Branding, pp.112-132; War, pp.179-181, 286; Origin, pp.162-163",
+   "hook": "Someone says: let us use our famous name on it.",
+   "analogy": "A seesaw: when the new product rises on the shared name, the old one tends to sink.",
+   "fig": "seesaw"
+  },
+  {
+   "t": "Initials",
+   "s": "The no-name trap",
+   "claim": [
+    "Initials work after a name is famous, not before. They rarely escape the meaning of the words behind them."
+   ],
+   "points": [
+    "People shorten a name only when it saves syllables.",
+    "KFC still means Fried.",
+    "In the survey Positioning reports, initial-named firms averaged 49% awareness against 68% for named firms."
+   ],
+   "pin": "Positioning, pp.93-96; War, p.250",
+   "hook": "Leadership wants to shorten the company name to letters.",
+   "analogy": "Initials are a nickname used by friends. Strangers have not been introduced."
+  },
+  {
+   "t": "Nicknames",
+   "s": "Given by the market",
+   "claim": [
+    "Buyers coin the short form themselves. Welcome it, but do not force it and do not make it the official name."
+   ],
+   "points": [
+    "Coke, Bud, Chevy, Mac and Jag are shorter to say than the full names.",
+    "Once the nickname becomes the legal name, the warmth of having one is lost."
+   ],
+   "pin": "War, pp.252-254; In Search of the Obvious, p.98",
+   "hook": "Customers have started shortening your name.",
+   "analogy": "A pet name is earned at home. Printing it on the birth certificate spoils it."
+  },
+  {
+   "t": "Fixing a bad name",
+   "s": "Do not ignore it",
+   "claim": [
+    "A bad name brings only negative equity. The one wrong move is to carry on as if it were fine."
+   ],
+   "points": [
+    "Change it: Chinese gooseberry became kiwifruit.",
+    "Merge, so the change has a reason: the advice given for Eastern.",
+    "Bring back a good old name, as House & Garden did.",
+    "Let a sub-brand lead: Dustbuster, Trooper.",
+    "Make fun of it, as Smucker's did."
+   ],
+   "pin": "Positioning, p.90; War, p.247; The New Positioning, ch.16; 22 Laws of Marketing, p.99",
+   "hook": "Sales teams apologise for the name or explain it.",
+   "analogy": "A bad name is a stone in the shoe. Better socks do not remove it."
+  },
+  {
+   "t": "Names that frame a fight",
+   "s": "Words decide the argument",
+   "claim": [
+    "The name you give a thing sets the terms of the contest."
+   ],
+   "points": [
+    "Margarine should have called itself soy butter.",
+    "Do not let a rival take a word you need.",
+    "If an opposing label has stuck, such as fair trade, turn its words around instead of inventing a new one."
+   ],
+   "pin": "Positioning, pp.83-85",
+   "hook": "A critic or rival is naming your product for you.",
+   "analogy": "Whoever names the hill decides who is climbing it."
+  },
+  {
+   "t": "Your own name",
+   "s": "Naming the person",
+   "claim": [
+    "The same rules apply to a career. One name, one idea."
+   ],
+   "points": [
+    "Avoid initials and Junior.",
+    "Change a name that holds you back.",
+    "A well-known family name is an asset; use it."
+   ],
+   "pin": "Positioning, pp.192-194; Horse Sense, pp.50-51, 201",
+   "hook": "You are building a personal practice.",
+   "analogy": "Your name is the shop sign you carry everywhere."
+  },
+  {
+   "t": "Getting a good name approved",
+   "s": "Research favours the familiar",
+   "claim": [
+    "Unusual names test badly beside familiar ones, which pushes firms back to line extension. The name is the strategy, so do not trade it away."
+   ],
+   "points": [
+    "Red Bull tested very poorly and launched anyway.",
+    "Management dislikes changing a name; marketing often welcomes it."
+   ],
+   "pin": "War, pp.151-158; Bottom-Up Marketing, pp.186-188",
+   "hook": "A focus group prefers the safe option.",
+   "analogy": "Ask people about a stranger and they will pick the face they already know."
+  }
+ ],
+ "boundary": {
+  "title": "Fit map: every kind of name",
+  "intro": "Each type judged against the books' own test: does it give one brand a distinct, sayable hook in the mind? The verdicts are my reading.",
+  "head": [
+   "Type of name",
+   "Verdict",
+   "Condition or reason"
+  ],
+  "rows": [
+   [
+    "Plain descriptive (generic)",
+    "Poor",
+    "Names the category, not you"
+   ],
+   [
+    "Suggestive, almost generic",
+    "Good in Positioning; risky later",
+    "DieHard. Stop short of pure description"
+   ],
+   [
+    "Ordinary word out of context",
+    "Good",
+    "Blockbuster, Staples"
+   ],
+   [
+    "Bent or clipped word",
+    "Good",
+    "Intel, Lexus, Swiffer"
+   ],
+   [
+    "Coined from recognizable parts",
+    "Workable",
+    "Humana, Acura"
+   ],
+   [
+    "Meaningless coined word",
+    "Only if first",
+    "Kodak, Xerox"
+   ],
+   [
+    "Founder or family name",
+    "Workable",
+    "Distinct and unlike a rival's. Goodrich shows the risk"
+   ],
+   [
+    "Geographic name",
+    "Caution",
+    "Can sound local; law on misdescription"
+   ],
+   [
+    "Initials",
+    "Only after fame",
+    "IBM, GE"
+   ],
+   [
+    "Acronym you can say",
+    "Better than initials",
+    "Fiat, CARE"
+   ],
+   [
+    "Numbers or engineering codes",
+    "Poor",
+    "XD12"
+   ],
+   [
+    "House name plus extension",
+    "Poor for a new category",
+    "Small or commodity items excepted"
+   ],
+   [
+    "Sub-brand",
+    "Contested",
+    "A rescue in one book, double naming in another"
+   ],
+   [
+    "Nickname",
+    "Asset",
+    "Let the market give it"
+   ]
+  ]
+ },
+ "challenge": {
+  "intro": "Three checks. Think first, then open the line.",
+  "items": [
+   [
+    "A new drink is to be called 'Fresh Juice Company'. What fails?",
+    "It names the category. Nothing separates it from the next juice company."
+   ],
+   [
+    "Your brand is first in a new category. What two names do you need?",
+    "A plain category name and a distinct brand name that does not repeat it."
+   ],
+   [
+    "The board wants to rename a little-known firm to three letters. Your objection?",
+    "Initials work after fame. Before it, they make fame harder."
+   ]
+  ]
+ },
+ "sources": [
+  "Al Ries and Jack Trout, Positioning: The Battle for Your Mind (1981)",
+  "Jack Trout with Steve Rivkin, The New Positioning (1995)",
+  "Al Ries and Laura Ries, The 22 Immutable Laws of Branding (1998)",
+  "Al Ries and Laura Ries, The Origin of Brands (2004)",
+  "Al Ries and Laura Ries, War in the Boardroom (2009)",
+  "Al Ries and Jack Trout, The 22 Immutable Laws of Marketing (1993); Bottom-Up Marketing (1989); Horse Sense (1991)",
+  "Jack Trout and Steve Rivkin, Differentiate or Die, 2nd ed. (2008)",
+  "Jack Trout, In Search of the Obvious (2008)",
+  "Laura Ries, Visual Hammer (2012); Battlecry (2015)",
+  "Publication years are from my own knowledge and were not checked online. Page numbers are your files' pages."
+ ],
+ "caveats": [
+  "Built from the passages that mention names, with the sentence either side. It is not a cover-to-cover reread.",
+  "Company examples and figures are of their time and not checked against outside sources.",
+  "The analogies, the fit-map verdicts, the challenge and the disagreements are my own synthesis.",
+  "No modern or local examples are included. Any I add come to you for approval first."
+ ],
+ "conceptId": "name",
+ "status": "Draft",
+ "note": "Built from the passages in the books that mention names, not a cover-to-cover reread."
+}

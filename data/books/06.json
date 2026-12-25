@@ -3,7 +3,7 @@
  "title": "The 22 Immutable Laws of Marketing",
  "author": "Al Ries and Jack Trout",
  "year": 1993,
- "core": "Marketing has laws; be first in a [[concept:category]] and own one word.",
+ "core": "Marketing has laws; be first in a [[concept:category|category]] and own one word.",
  "modelName": "Laws linked so far",
  "model": [
   "Leadership: be first rather than better",
@@ -24,7 +24,7 @@
    "t": "2. The Category",
    "from": 19,
    "to": 22,
-   "s": "If you cannot be first, set up a new [[concept:category]] you can be first in, then promote the category, not the brand."
+   "s": "If you cannot be first, set up a new [[concept:category|category]] you can be first in, then promote the category, not the brand."
   },
   {
    "t": "3. The Mind",

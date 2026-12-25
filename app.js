@@ -1,60 +1,122 @@
-let D={},decisions={};
-try{decisions=JSON.parse(localStorage.getItem('decisions')||'{}')}catch(e){}
-const $=id=>document.getElementById(id);
-const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-// [[concept:id]] and [[book:id]] in any data text become links
-const rich=s=>esc(s).replace(/\[\[(concept|book):([\w-]+)\]\]/g,(m,t,id)=>{const o=(t==='book'?D.books:D.concepts).find(x=>x.id===id);return o?`<a class="link" href="#${t}-${id}">${esc(o.title||o.name)}</a>`:''});
-const status=e=>decisions[e.id]||e.status;
-const shown=()=>D.examples.filter(e=>status(e)==='approved');
-const source=e=>e.source.type==='book'?`<a class="link" href="#book-${e.source.book}">${esc(D.books.find(b=>b.id===e.source.book).title)}</a>, ${(D.books.find(b=>b.id===e.source.book).unit)||'p.'} ${e.source.page}`:e.source.type==='email'?'Your email to Al Ries':'Proposed by Claude, approved by you'+(e.source.url?` · <a class="link" href="${esc(e.source.url)}" target="_blank" rel="noopener">${esc(e.source.label)}</a>`:'');
-const exRow=e=>`<div class="row"><b>${esc(e.title)}</b><div>${rich(e.text)}</div><small>${source(e)} · <a class="link" href="#concept-${e.concept}">${esc(D.concepts.find(c=>c.id===e.concept).name)}</a></small></div>`;
-const list=(rows,empty)=>rows.length?`<div class="list">${rows.join('')}</div>`:`<p class="note">${empty}</p>`;
-const cRow=c=>`<a class="row" href="#concept-${c.id}"><b>${esc(c.name)}</b><small>${esc(c.definition)}</small></a>`;
-const chips=(ids,t,arr)=>`<div class="chips">${ids.map(i=>{const o=arr.find(x=>x.id===i);return o?`<a href="#${t}-${i}">${esc(o.title||o.name)}</a>`:''}).join('')}</div>`;
+(function(){
+'use strict';
+var D={},LADDER=[.9,1,1.1,1.25,1.4,1.6];
+var main=document.getElementById('main');
+function get(k,d){try{var v=localStorage.getItem(k);return v===null?d:JSON.parse(v)}catch(e){return d}}
+function set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+var step=get('mk_fs',innerWidth>=700?3:1),fork=get('mk_fork','explore'),decisions=get('decisions',{});
+var view='home',id='';
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function by(a,i){return a.filter(function(x){return x.id===i})[0]}
+// [[concept:id]] and [[book:id|words to show]] in any data text become links
+function rich(s){return esc(s||'').replace(/\[\[(concept|book):([\w-]+)(?:\|([^\]]+))?\]\]/g,function(m,t,i,label){var o=by(t==='book'?D.books:D.concepts,i);return o?'<a class="link" href="'+(t==='book'?'#book-'+i:conceptHref(i))+'">'+(label||esc(o.title||o.name))+'</a>':(label||'')})}
+function moduleFor(c){return D.modules.filter(function(m){return m.conceptId===c})[0]}
+function conceptHref(c){var m=moduleFor(c);return m?'#module-'+m.id:'#concept-'+c}
+function size(n){step=Math.max(0,Math.min(LADDER.length-1,n));document.documentElement.style.setProperty('--fs',LADDER[step]);set('mk_fs',step)}
+function li(a){return'<ul>'+a.map(function(x){return'<li>'+esc(x)+'</li>'}).join('')+'</ul>'}
+function table(h,r){return'<table><tr>'+h.map(function(x){return'<th>'+esc(x)+'</th>'}).join('')+'</tr>'+r.map(function(c){return'<tr>'+c.map(function(x){return'<td>'+esc(x)+'</td>'}).join('')+'</tr>'}).join('')+'</table>'}
 
-function page(title,sub,body,extra){
-  $('head').innerHTML=`<div class="in">${extra?.back?'<button id="back">‹ Back</button>':''}<div class="${extra?.cover?'bookhead':''}">${extra?.cover?`<img src="${extra.cover}" alt="">`:''}<div><h1>${esc(title)}</h1><div class="sub">${esc(sub)}</div></div></div></div>`;
-  $('view').innerHTML=body;
-  if($('back'))$('back').onclick=()=>history.length>1?history.back():location.hash='books';
-}
-const screens={
-  books(){page('Library',`${D.books.length} books, each with its own page`,`<div class="grid">${D.books.map(b=>`<a href="#book-${b.id}"><img src="${b.cover}" alt="${esc(b.title)}"></a>`).join('')}</div>`)},
-  book(id){const b=D.books.find(x=>x.id===id);if(!b)return screens.books();
-    const ex=shown().filter(e=>e.source.book===id);
-    page(b.title,`${b.author}${b.year?' · '+b.year:''}`,`<p class="lead">${rich(b.core)}</p>
-      <h2>${esc(b.modelName)}</h2><ol class="steps">${b.model.map(m=>`<li>${rich(m)}</li>`).join('')}</ol>
-      <h2>Concepts in this book</h2>${list(D.concepts.filter(c=>c.books.some(x=>x.id===id)).map(cRow),'None linked yet.')}
-      <h2>Examples cited</h2>${list(ex.map(exRow),'None added yet.')}
-      ${b.chapters?`<h2>Chapters</h2><div class="list">${b.chapters.map(c=>`<details class="row"><summary><b>${esc(c.t)}</b><small>${b.unit?`${b.unit} ${c.from}${c.to>c.from?'–'+c.to:''}`:`pp. ${c.from}–${c.to}`}</small></summary><div>${rich(c.s)}</div></details>`).join('')}</div>`:''}
-      <h2>Page-by-page notes</h2><p><a class="link" href="${b.ledger}" target="_blank" rel="noopener">Open the ledger in Notion</a></p>`,{back:1,cover:b.cover})},
-  concepts(){page('Concepts',`${D.concepts.length} ideas, linked across books`,list(D.concepts.map(cRow),''))},
-  concept(id){const c=D.concepts.find(x=>x.id===id);if(!c)return screens.concepts();
-    page(c.name,'Concept',`<p class="lead">${rich(c.definition)}</p><p>${rich(c.note)}</p>
-      <h2>Taught in</h2>${list(c.books.map(x=>{const b=D.books.find(y=>y.id===x.id);return `<a class="row" href="#book-${b.id}"><b>${esc(b.title)}</b>${x.page?`<small>${b.unit||'p.'} ${x.page}</small>`:''}</a>`}),'')}
-      <h2>Examples</h2>${list(shown().filter(e=>e.concept===id).map(exRow),'None added yet.')}
-      <h2>Linked ideas</h2>${chips(c.related,'concept',D.concepts)}`,{back:1})},
-  search(){page('Search','Books, concepts and examples',`<input id="q" type="search" placeholder="Try Volvo, leader, slogan" aria-label="Search"><div id="res"></div>`);
-    const run=()=>{const q=$('q').value.trim().toLowerCase();if(q.length<2){$('res').innerHTML='';return}
-      const has=o=>JSON.stringify(o).toLowerCase().includes(q);
-      const rows=[...D.concepts.filter(has).map(cRow),...D.books.filter(has).map(b=>`<a class="row" href="#book-${b.id}"><b>${esc(b.title)}</b><small>Book</small></a>`),...shown().filter(has).map(exRow)];
-      $('res').innerHTML=list(rows,'Nothing found.')};
-    $('q').oninput=run},
-  approvals(){const p=D.examples.filter(e=>e.added==='claude');
-    page('Approvals','Examples Claude proposes stay hidden until you approve',`<div class="list">${p.map(e=>`<div class="row"><b>${esc(e.title)}</b><div>${rich(e.text)}</div><small>${esc(D.concepts.find(c=>c.id===e.concept).name)}${e.source.url?` · <a class="link" href="${esc(e.source.url)}" target="_blank" rel="noopener">${esc(e.source.label)}</a>`:''}</small>
-      <button class="btn ${status(e)==='approved'?'on':''}" data-id="${e.id}" data-v="approved">Approve</button><button class="btn ${status(e)==='rejected'?'on':''}" data-id="${e.id}" data-v="rejected">Reject</button></div>`).join('')}</div>
-      <p class="note">Your choice is saved on this device only.</p>`);
-    document.querySelectorAll('.btn').forEach(b=>b.onclick=()=>{decisions[b.dataset.id]=b.dataset.v;try{localStorage.setItem('decisions',JSON.stringify(decisions))}catch(e){}screens.approvals()})}
+/* figures */
+var G='#C9A84C',O='#4CAF7A',W='#D9A441';
+function box(x,y,w,t,c){return'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="42" rx="8" fill="#142033" stroke="'+c+'"/><text x="'+(x+w/2)+'" y="'+(y+26)+'" text-anchor="middle">'+t+'</text>'}
+function svg(h,b,l){return'<svg viewBox="0 0 340 '+h+'" role="img" aria-label="'+l+'">'+b+'</svg>'}
+var FIG={
+spectrum:svg(150,box(8,12,100,'Generic name',W)+box(120,12,100,'Almost generic',G)+box(232,12,100,'Coined',G)+'<path d="M10 76H330" stroke="#25374F" stroke-width="2"/><text x="10" y="96">describes the category</text><text x="330" y="96" text-anchor="end">means nothing yet</text>'+box(70,104,200,'Goal: your brand = the word',O),'Spectrum from generic to coined, with the goal of the brand becoming the word'),
+two:svg(130,box(70,10,200,'Category: energy drink',G)+'<path d="M170 52V76" stroke="#C9A84C" stroke-width="2"/>'+box(70,76,200,'Brand: Red Bull',O),'Category name above brand name'),
+seesaw:svg(130,'<path d="M40 40L300 90" stroke="#C9A84C" stroke-width="5"/><path d="M170 65l-22 45h44z" fill="#25374F"/><text x="40" y="28">New product up</text><text x="300" y="116" text-anchor="end">Old product down</text>','Seesaw: new product rises, old sinks')};
+
+/* accordion rails: open state is kept per page */
+function openKey(){return'mk_open_'+view+'_'+id}
+function railWrap(i,num,title,sub,body){var o=get(openKey(),[]).indexOf(i)>-1;
+return'<div class="rail" id="w'+i+'"><button class="rh" data-rail="'+i+'" aria-expanded="'+o+'" aria-controls="r'+i+'"><span class="n">'+num+'</span><span class="t">'+esc(title)+'<small>'+esc(sub)+'</small></span><span class="chev">›</span></button><div class="rb" id="r'+i+'"'+(o?'':' hidden')+'>'+body+'</div></div>'}
+var expandTools='<div class="tools"><button class="pill" data-all="1">Expand all</button><button class="pill" data-all="0">Collapse all</button></div>';
+function moduleRail(r,i){return railWrap(i,i+1,r.t,r.s,'<span class="label">Core claim</span>'+r.claim.map(function(p){return'<p>'+esc(p)+'</p>'}).join('')+'<span class="label">Key points</span>'+li(r.points)+'<p class="mute">'+esc(r.pin)+'</p>'+(r.fig?FIG[r.fig]:'')+(r.table?'<span class="label">'+esc(r.table.title)+'</span>'+table(r.table.head,r.table.rows):'')+'<div class="call ana"><b>Analogy</b><span class="tag">my gloss</span><br>'+esc(r.analogy)+'</div><div class="call hook"><b style="color:var(--gold)">Use it when</b><br>'+esc(r.hook)+'</div><div class="call lens"><b>Market lens</b><br>'+esc(r.lens||'Awaiting source')+'</div>')}
+
+/* examples */
+function status(e){return decisions[e.id]||e.status}
+function shown(){return D.examples.filter(function(e){return status(e)==='approved'})}
+function link(u,l){return'<a class="link" href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(l)+'</a>'}
+function source(e){var s=e.source;if(s.type==='book'){var b=by(D.books,s.book);return'<a class="link" href="#book-'+s.book+'">'+esc(b.title)+'</a>, '+esc(b.unit||'p.')+' '+esc(s.page)}
+if(s.type==='email')return'Your email to Al Ries';return'Proposed by Claude, approved by you'+(s.url?' · '+link(s.url,s.label):'')}
+function exRow(e){var c=by(D.concepts,e.concept);return'<div class="row"><b>'+esc(e.title)+'</b><div>'+rich(e.text)+'</div><small>'+source(e)+' · <a class="link" href="'+conceptHref(c.id)+'">'+esc(c.name)+'</a></small></div>'}
+function rows(a,empty){return a.length?a.join(''):'<p class="mute">'+empty+'</p>'}
+function card(href,num,title,sub,chip){return'<a class="card" href="'+href+'">'+(num?'<span class="num">'+num+'</span>':'')+'<span><b>'+esc(title)+'</b><small>'+esc(sub)+'</small>'+(chip||'')+'</span></a>'}
+var shortChip='<span class="chip short">Short entry</span>';
+function shortConcepts(){return D.concepts.filter(function(c){return!moduleFor(c.id)})}
+function bookRef(x){var b=by(D.books,x.id);return'<a class="row" href="#book-'+b.id+'"><b>'+esc(b.title)+'</b>'+(x.page?'<small>'+esc(b.unit||'p.')+' '+x.page+'</small>':'')+'</a>'}
+function crumb(href,l){return'<p><a class="pill" href="'+href+'">‹ '+l+'</a></p>'}
+
+var screens={
+home:function(){var n=D.modules.length;
+return'<div class="banner">'+n+' topic is written in depth. The other '+shortConcepts().length+' are short entries, to be rewritten one at a time.</div><input type="search" id="q" placeholder="Search topics, books, examples" aria-label="Search"><div id="res"></div>'},
+module:function(){var m=by(D.modules,id);if(!m)return null;var b=m.boundary,c=by(D.concepts,m.conceptId);
+var h=crumb('#home','Modules')+'<div class="hero"><h3>'+esc(m.title)+'</h3><div class="mute">'+esc(m.coverage)+'</div><q>'+esc(m.hero)+'</q><div class="mute">'+esc(m.heroBy)+'</div></div><div class="banner">'+esc(m.note)+'</div>'+expandTools+m.rails.map(moduleRail).join('')+
+'<div class="sec"><h4>'+esc(b.title)+'</h4><p class="mute">'+esc(b.intro)+'</p>'+table(b.head,b.rows)+'</div>';
+if(c){h+='<h2>Examples from the books</h2>'+rows(shown().filter(function(e){return e.concept===c.id}).map(exRow),'None added yet.')+'<h2>Linked ideas</h2><p>'+c.related.map(function(r){var x=by(D.concepts,r);return x?'<a class="pill" href="'+conceptHref(r)+'">'+esc(x.name)+'</a>':''}).join(' ')+'</p>'}
+h+='<div class="fork"><b>Where next?</b><div class="tools"><button class="pill'+(fork==='spar'?' on':'')+'" data-fork="spar">Spar on this</button><button class="pill'+(fork!=='spar'?' on':'')+'" data-fork="explore">Keep exploring</button></div>';
+if(fork==='spar')h+='<p class="mute">'+esc(m.challenge.intro)+'</p>'+m.challenge.items.map(function(q){return'<div class="q">'+esc(q[0])+'<div><button class="pill" data-line="1">Show the line</button><div class="ans" hidden>'+esc(q[1])+'</div></div></div>'}).join('');
+return h+'</div><details><summary>Sources and further reading</summary>'+li(m.sources)+'</details><details><summary>Honest caveats</summary>'+li(m.caveats)+'</details>'},
+concept:function(){var c=by(D.concepts,id);if(!c)return null;
+return crumb('#home','Modules')+'<div class="hero"><h3>'+esc(c.name)+'</h3>'+shortChip+'<p>'+rich(c.definition)+'</p>'+(c.note?'<p>'+rich(c.note)+'</p>':'')+'</div><h2>Taught in</h2>'+c.books.map(bookRef).join('')+
+'<h2>Examples</h2>'+rows(shown().filter(function(e){return e.concept===id}).map(exRow),'None added yet.')+
+'<h2>Linked ideas</h2><p>'+c.related.map(function(r){var x=by(D.concepts,r);return x?'<a class="pill" href="'+conceptHref(r)+'">'+esc(x.name)+'</a>':''}).join(' ')+'</p>'},
+thinkers:function(){return'<h2>Thinkers</h2><div class="grid">'+D.thinkers.map(function(t){return'<button class="card" data-more="1" aria-expanded="false"><span><b style="font-family:var(--serif);color:var(--gold)">'+esc(t[0])+'</b><small>'+esc(t[1])+'</small><small hidden>'+esc(t[2])+'</small></span></button>'}).join('')+'</div><h2>Books</h2><p class="mute">'+D.books.length+' books, each with its own page.</p><div class="books">'+D.books.map(function(b){return'<a href="#book-'+b.id+'"><img src="'+b.cover+'" alt="">'+esc(b.title)+'</a>'}).join('')+'</div>'},
+book:function(){var b=by(D.books,id);if(!b)return null;var ex=shown().filter(function(e){return e.source.book===id});
+var h=crumb('#thinkers','Thinkers')+'<div class="hero bookhead"><img src="'+b.cover+'" alt=""><div><h3>'+esc(b.title)+'</h3><div class="mute">'+esc(b.author)+(b.year?' · '+b.year:'')+'</div><p>'+rich(b.core)+'</p></div></div><div class="sec"><h4>'+esc(b.modelName)+'</h4><ol>'+b.model.map(function(x){return'<li>'+rich(x)+'</li>'}).join('')+'</ol></div>';
+if(b.chapters)h+='<h2>Chapters</h2>'+expandTools+b.chapters.map(function(c,i){var u=b.unit?b.unit+' ':'pp. ';return railWrap(i,i+1,c.t.replace(/^\d+\.\s*/,''),u+c.from+(c.to>c.from?'–'+c.to:''),'<p>'+rich(c.s)+'</p>')}).join('');
+return h+'<h2>Concepts in this book</h2>'+rows(D.concepts.filter(function(c){return c.books.some(function(x){return x.id===id})}).map(function(c){return'<a class="row" href="'+conceptHref(c.id)+'"><b>'+esc(c.name)+'</b><small>'+esc(c.definition)+'</small></a>'}),'None linked yet.')+
+'<h2>Examples cited</h2>'+rows(ex.map(exRow),'None added yet.')+'<h2>Page-by-page notes</h2><p>'+link(b.ledger,'Open the ledger in Notion')+'</p>'},
+clashes:function(){return'<h2>Clashes</h2>'+D.clashes.map(function(c){return'<details><summary>'+esc(c[0])+'</summary><div class="two"><p>'+esc(c[1])+'</p><p>'+esc(c[2])+'</p></div></details>'}).join('')},
+approvals:function(){var p=D.examples.filter(function(e){return e.added==='claude'});
+return crumb('#home','Modules')+'<h2>Approvals</h2><p class="mute">Examples Claude proposes stay hidden until you approve them. Your choice is saved on this device only.</p>'+p.map(function(e){var s=status(e);return'<div class="row"><b>'+esc(e.title)+'</b><div>'+rich(e.text)+'</div><small>'+esc(by(D.concepts,e.concept).name)+(e.source.url?' · '+link(e.source.url,e.source.label):'')+'</small><p><button class="pill'+(s==='approved'?' on':'')+'" data-id="'+e.id+'" data-v="approved">Approve</button><button class="pill'+(s==='rejected'?' on':'')+'" data-id="'+e.id+'" data-v="rejected">Reject</button></p></div>'}).join('')}
 };
-function route(){const h=location.hash.slice(1)||'books',i=h.indexOf('-'),name=i<0?h:h.slice(0,i),id=i<0?'':h.slice(i+1);
-  (screens[name]||screens.books)(id);
-  const tab={book:'books',concept:'concepts'}[name]||name;
-  $('nav').innerHTML=`<div class="in">${D.manifest.tabs.map(t=>`<a href="#${t.id}" class="${t.id===tab?'on':''}">${t.label}</a>`).join('')}</div>`;
-  window.scrollTo(0,0)}
-(async()=>{try{
-  const get=async p=>{const r=await fetch(p);if(!r.ok)throw Error(p);return r.json()};
-  D.manifest=await get('data/manifest.json');
-  D.books=await Promise.all(D.manifest.books.map(get));
-  D.concepts=await get(D.manifest.concepts);
-  D.examples=await get(D.manifest.examples);
-  addEventListener('hashchange',route);route();
-}catch(e){$('view').textContent='Could not load the content files. Reload to try again.'}})();
+
+/* search */
+function text(o){return JSON.stringify(o).toLowerCase()}
+function results(q){var h='';q=q.trim().toLowerCase();var el=document.getElementById('res');if(!el)return;
+if(q.length<2){var pending=D.examples.filter(function(e){return e.added==='claude'&&status(e)==='proposed'}).length;
+h='<div class="grid">'+D.modules.map(function(m,i){return card('#module-'+m.id,i+1,m.title,m.subtitle,'<span class="chip draft">'+esc(m.status)+'</span>')}).join('')+shortConcepts().map(function(c,i){return card('#concept-'+c.id,D.modules.length+i+1,c.name,c.definition,shortChip)}).join('')+'</div>'+
+'<p><a class="pill" href="#approvals">Approvals ('+pending+' waiting)</a></p><details><summary>Version and changes</summary>'+li(D.manifest.changelog.map(function(x){return'v'+x[0]+', '+x[1]+': '+x[2]}))+'</details>'}
+else{var hit=[];
+D.modules.forEach(function(m){m.rails.forEach(function(r,i){if(text(r).indexOf(q)>-1)hit.push('<button class="card" data-hit="'+m.id+'" data-i="'+i+'"><span class="num">'+(i+1)+'</span><span><b>'+esc(r.t)+'</b><small>'+esc(m.title)+'</small></span></button>')});if(text([m.title,m.boundary]).indexOf(q)>-1)hit.push(card('#module-'+m.id,'',m.title,'Topic'))});
+shortConcepts().forEach(function(c){if(text(c).indexOf(q)>-1)hit.push(card('#concept-'+c.id,'',c.name,c.definition))});
+D.books.forEach(function(b){if(text(b).indexOf(q)>-1)hit.push(card('#book-'+b.id,'',b.title,'Book · '+b.author))});
+D.thinkers.forEach(function(t){if(text(t).indexOf(q)>-1)hit.push(card('#thinkers','',t[0],'Thinker'))});
+D.clashes.forEach(function(c){if(text(c).indexOf(q)>-1)hit.push(card('#clashes','',c[0],'Clash'))});
+var ex=shown().filter(function(e){return text(e).indexOf(q)>-1});
+var total=hit.length+ex.length;
+h=total?'<p class="mute">'+total+' found'+(ex.length>60?', first 60 examples shown':'')+'</p><div class="grid">'+hit.join('')+'</div>'+ex.slice(0,60).map(exRow).join(''):'<p class="mute">No match.</p>'}
+el.innerHTML=h}
+
+var query='';
+function render(){var h=screens[view]();if(h===null){view='home';id='';h=screens.home()}
+main.innerHTML=h;
+if(view==='home'){document.getElementById('q').value=query;results(query)}
+var tab={module:'home',concept:'home',approvals:'home',book:'thinkers'}[view]||view;
+[].forEach.call(document.querySelectorAll('nav a'),function(a){a.dataset.tab===tab?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')})}
+function keep(){var y=scrollY;render();scrollTo(0,y)}
+function route(){var h=location.hash.slice(1)||'home',i=h.indexOf('-');view=i<0?h:h.slice(0,i);id=i<0?'':h.slice(i+1);
+if(view==='books')view='thinkers';if(view==='concept'&&moduleFor(id)){id=moduleFor(id).id;view='module'}
+if(!screens[view]){view='home';id=''}
+render();scrollTo(0,0)}
+
+document.addEventListener('click',function(e){var b=e.target.closest('button');if(!b||!D.manifest)return;var d=b.dataset;
+if(b.id==='up')size(step+1);else if(b.id==='dn')size(step-1);
+else if(d.hit!==undefined){var k='mk_open_module_'+d.hit,o=get(k,[]);if(o.indexOf(+d.i)<0)o.push(+d.i);set(k,o);addEventListener('hashchange',function f(){removeEventListener('hashchange',f);var w=document.getElementById('w'+d.i);if(w)w.scrollIntoView({block:'center'})});location.hash='module-'+d.hit}
+else if(d.rail!==undefined){var i=+d.rail,op=get(openKey(),[]),at=op.indexOf(i);at<0?op.push(i):op.splice(at,1);set(openKey(),op);b.setAttribute('aria-expanded',at<0);document.getElementById('r'+i).hidden=at>-1}
+else if(d.all!==undefined){set(openKey(),+d.all?[].map.call(document.querySelectorAll('[data-rail]'),function(x){return+x.dataset.rail}):[]);keep()}
+else if(d.fork){fork=d.fork;set('mk_fork',fork);keep()}
+else if(d.line){b.nextElementSibling.hidden=false;b.hidden=true}
+else if(d.more){var s=b.querySelectorAll('small')[1];s.hidden=!s.hidden;b.setAttribute('aria-expanded',!s.hidden)}
+else if(d.v){decisions[d.id]=d.v;set('decisions',decisions);keep()}});
+document.addEventListener('input',function(e){if(e.target.id==='q'){query=e.target.value;results(query)}});
+addEventListener('scroll',function(){var s=scrollY>(document.body.classList.contains('small')?10:80);document.body.classList.toggle('small',s)},{passive:true});
+size(step);
+
+(function(){function j(p){return fetch(p).then(function(r){if(!r.ok)throw Error(p);return r.json()})}
+j('data/manifest.json').then(function(m){D.manifest=m;
+return Promise.all([Promise.all(m.books.map(j)),j(m.concepts),j(m.examples),Promise.all(m.modules.map(j)),j(m.thinkers),j(m.clashes)])}).then(function(a){
+D.books=a[0];D.concepts=a[1];D.examples=a[2];D.modules=a[3];D.thinkers=a[4];D.clashes=a[5];
+document.getElementById('ver').textContent='Version '+D.manifest.version+' · '+D.manifest.date;
+addEventListener('hashchange',route);route()}).catch(function(){main.textContent='Could not load the content files. Reload to try again.'})})();
+})();
