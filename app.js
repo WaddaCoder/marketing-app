@@ -21,6 +21,7 @@ var G='#C9A84C',O='#4CAF7A',W='#D9A441';
 function box(x,y,w,t,c){return'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="42" rx="8" fill="#142033" stroke="'+c+'"/><text x="'+(x+w/2)+'" y="'+(y+26)+'" text-anchor="middle">'+t+'</text>'}
 function svg(h,b,l){return'<svg viewBox="0 0 340 '+h+'" role="img" aria-label="'+l+'">'+b+'</svg>'}
 var FIG={
+bottomup:svg(150,box(60,90,220,'Tactic that works at the front',G)+box(60,10,220,'Strategy built from it',O),'Strategy built upward from a working tactic'),
 enemy:svg(150,box(60,10,220,'Old idea in the mind',G)+box(60,90,220,'Your idea, set against it',O),'A new idea defined against the old one it opposes'),
 hammer:svg(150,box(60,10,220,'Hammer: a picture',G)+box(60,90,220,'Nail: one word in the mind',O),'A visual hammer above, driving a verbal nail into the mind'),
 usp:svg(220,box(70,10,200,'A proposition',W)+box(70,80,200,'That rivals do not offer',G)+box(70,150,200,'That pulls buyers over',O),'Three tests in order: a proposition, unique, and strong enough to pull buyers'),

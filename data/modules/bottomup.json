@@ -1,0 +1,354 @@
+{
+ "id": "bottomup",
+ "covers": [
+  "bottomup",
+  "shift",
+  "horse"
+ ],
+ "unit": "B",
+ "title": "Bottom-up marketing",
+ "subtitle": "Tactics first, shifting ground, and the horse to ride",
+ "hero": "If you're not winning the battle, shift the battlefield.",
+ "heroBy": "Al Ries and Jack Trout, Bottom-Up Marketing, p.149",
+ "coverage": "12 rails. Status: Draft",
+ "status": "Draft",
+ "note": "Built from Bottom-Up Marketing (pages 28 to 61, 95 to 128 and 146 to 181) and Horse Sense (pages 24 to 39, 102 to 116, 132 to 147 and 208 to 223). The other pages of these two books were not reread for this topic.",
+ "rails": [
+  {
+   "t": "Tactics dictate strategy",
+   "s": "Start with what works",
+   "claim": [
+    "Find one tactic that works at the front, then build the strategy around it. The usual order, strategy first, is turned over."
+   ],
+   "points": [
+    "A tactic is one idea or angle; a strategy organises many things around it.",
+    "Work from specific to general, short term to long.",
+    "Choose one tactic, not several.",
+    "Domino's started with home delivery only."
+   ],
+   "pin": "Bottom-Up Marketing, pp.28-33",
+   "hook": "The plan states a mission and then hunts for things to do.",
+   "analogy": "Lay the path where people already walk.",
+   "fig": "bottomup",
+   "table": {
+    "title": "Tactic and strategy",
+    "head": [
+     "Tactic",
+     "Strategy"
+    ],
+    "rows": [
+     [
+      "One idea or angle",
+      "Many elements, one focus"
+     ],
+     [
+      "Stands outside the product or firm",
+      "Sits inside it"
+     ],
+     [
+      "About communication",
+      "About product, service or company"
+     ],
+     [
+      "A competitive advantage",
+      "Keeps that advantage"
+     ]
+    ]
+   }
+  },
+  {
+   "t": "Go down to the front",
+   "s": "See it yourself",
+   "claim": [
+    "The front is the prospect's mind. Go and observe for information, not to confirm what you already think."
+   ],
+   "points": [
+    "Listen to how people talk; do not judge at once.",
+    "Angles often look small and are seen only up close.",
+    "Big firms and busy chiefs lose touch.",
+    "Customers ask for mortgages, not financial services."
+   ],
+   "pin": "Bottom-Up Marketing, pp.34-53",
+   "hook": "The last customer conversation was second hand.",
+   "analogy": "A map is not the ground."
+  },
+  {
+   "t": "Watch trends without the hype",
+   "s": "Change is slow",
+   "claim": [
+    "Basic habits change very slowly. Plans built on predicting the future, or on headlines, go wrong."
+   ],
+   "points": [
+    "The office of the future kept not arriving.",
+    "Short-term swings correct themselves.",
+    "Assuming nothing changes is also a prediction."
+   ],
+   "pin": "Bottom-Up Marketing, pp.55-61",
+   "hook": "A forecast is the foundation of the plan.",
+   "analogy": "The waves move; the tide takes longer."
+  },
+  {
+   "t": "Find a tactic that hurts rivals",
+   "s": "Competitor-oriented",
+   "claim": [
+    "A good tactic is aimed at competitors and is slow or costly for them to copy. Pleasing the customer alone invites imitation."
+   ],
+   "points": [
+    "Delta's triple mileage was copied at once.",
+    "Broiling, not frying could not be copied cheaply.",
+    "Extra flavours and coupons are easy to match.",
+    "A new product enters a market already held by others."
+   ],
+   "pin": "Bottom-Up Marketing, pp.97-105",
+   "hook": "The idea is a deal that any rival can match by Monday.",
+   "analogy": "A fence matters only if the neighbour cannot climb it."
+  },
+  {
+   "t": "A concept beats a better product",
+   "s": "Simple and different",
+   "claim": [
+    "What wins is a simple idea that is different, not a claim of being better all round."
+   ],
+   "points": [
+    "BMW took driving and left engineering to Mercedes.",
+    "A dazzling array of systems confuses; one simple device would have said more.",
+    "A clearly superior product is rare."
+   ],
+   "pin": "Bottom-Up Marketing, pp.103-109",
+   "hook": "The pitch is a long list of products.",
+   "analogy": "One key opens a door; a full ring slows you down."
+  },
+  {
+   "t": "Admit the catch",
+   "s": "A negative that convinces",
+   "claim": [
+    "Every strong angle has a drawback. Say it, because it makes the promise believable."
+   ],
+   "points": [
+    "Volkswagen said its car would stay ugly.",
+    "A low price needs a reason, such as where it is made.",
+    "A high price can itself say quality.",
+    "A denial plants the opposite thought; do not argue people out of a belief."
+   ],
+   "pin": "Bottom-Up Marketing, pp.110-113, 147-148",
+   "hook": "The claim sounds too good to be true.",
+   "analogy": "An honest scale shows both pans."
+  },
+  {
+   "t": "Turn the tactic into a strategy",
+   "s": "Add time and change",
+   "claim": [
+    "Keep the tactic going and change the company to fit it. Do not expect the market to change for you."
+   ],
+   "points": [
+    "Little Caesars made two-for-one permanent.",
+    "Domino's cut sizes and toppings to meet its delivery promise.",
+    "Rivals could copy the offer but not the low-cost set-up.",
+    "Resist adding other ideas later."
+   ],
+   "pin": "Bottom-Up Marketing, pp.119-125",
+   "hook": "The winning offer is treated as a one-month promotion.",
+   "analogy": "A spark becomes a fire only if fed."
+  },
+  {
+   "t": "Shift the battlefield",
+   "s": "When you are not winning",
+   "claim": [
+    "If the fight cannot be won where it is, move it. Trying harder on the same ground rarely works."
+   ],
+   "points": [
+    "Shift the audience: Marlboro from women to men.",
+    "Shift the product: a new name, as Disney did with Touchstone.",
+    "Shift the focus: a furniture store narrowed to chairs and sofas.",
+    "Shift the channel: L'eggs went to grocery stores."
+   ],
+   "pin": "Bottom-Up Marketing, pp.149-163",
+   "hook": "Each year the plan asks for one more effort on the same hill.",
+   "analogy": "A river that meets a rock goes round.",
+   "table": {
+    "title": "Four shifts",
+    "head": [
+     "Shift",
+     "What moves",
+     "Example"
+    ],
+    "rows": [
+     [
+      "Audience",
+      "Who you speak to",
+      "Marlboro"
+     ],
+     [
+      "Product",
+      "What you sell",
+      "Touchstone"
+     ],
+     [
+      "Focus",
+      "How wide you are",
+      "Toys R Us"
+     ],
+     [
+      "Distribution",
+      "Where you sell",
+      "L'eggs"
+     ]
+    ]
+   }
+  },
+  {
+   "t": "Find a horse to ride",
+   "s": "Success comes from outside",
+   "claim": [
+    "In a career or a venture, look beyond your own effort and talent for something that can carry you."
+   ],
+   "points": [
+    "Hard work alone is the longest shot, on the authors' odds.",
+    "IQ and degrees help you start more than finish.",
+    "The winning jockey usually has the best horse.",
+    "Join a company early, or with a mandate to change it."
+   ],
+   "pin": "Horse Sense, pp.24-35",
+   "hook": "The answer to every setback is longer hours.",
+   "analogy": "A sailor does not row when there is wind."
+  },
+  {
+   "t": "Product horse and idea horse",
+   "s": "Recognise, do not invent",
+   "claim": [
+    "Spotting a good product or idea is easier than inventing one. Judge the horse, not your own part in it."
+   ],
+   "points": [
+    "A game, a food processor, a shoe line were found, then built.",
+    "Look for a problem that irritates you.",
+    "Good ideas are simple, upset someone and are timely.",
+    "Ride it full time and keep ownership inside a company."
+   ],
+   "pin": "Horse Sense, pp.102-111, 132-143",
+   "hook": "An idea is rejected because it came from elsewhere.",
+   "analogy": "A prospector finds gold; nobody asks him to make it."
+  },
+  {
+   "t": "Other people, and changing horses",
+   "s": "Get off a failing one",
+   "claim": [
+    "The right person can be the horse. When yours falters, move rather than wait."
+   ],
+   "points": [
+    "Swanson joined a scientist, Boyer, to form Genentech.",
+    "A new industry is an opening because nobody has experience.",
+    "Passed over for promotion, do not wait around.",
+    "Fear of change keeps people on a tiring horse."
+   ],
+   "pin": "Horse Sense, pp.145-147, 208-218",
+   "hook": "You are waiting for a boss to stumble.",
+   "analogy": "A traveller changes trains; he does not push a stalled one."
+  },
+  {
+   "t": "Success can turn a mind",
+   "s": "The traps",
+   "claim": [
+    "Winners can come to believe the success was all their own, then spread into everything."
+   ],
+   "points": [
+    "The authors warn of ego joined to non-stop expansion.",
+    "Second companies without a new idea often disappoint.",
+    "Test the logic: reverse your claim and see if it fits your rival.",
+    "If the sales force is not with you, it will not work."
+   ],
+   "pin": "Horse Sense, pp.219-223; Bottom-Up Marketing, pp.174-176",
+   "hook": "A good year leads to five new ventures.",
+   "analogy": "A kite that cuts its string does not fly higher."
+  }
+ ],
+ "boundary": {
+  "title": "Tactic, strategy or neither?",
+  "intro": "Sorted by the books' tests. The list of cases is mine.",
+  "head": [
+   "Case",
+   "Verdict",
+   "Why"
+  ],
+  "rows": [
+   [
+    "One angle rivals would find costly to copy",
+    "A tactic worth building",
+    "It hurts the competitor"
+   ],
+   [
+    "A discount for one week",
+    "A tactic only",
+    "No time added"
+   ],
+   [
+    "A permanent offer the company is rebuilt around",
+    "Strategy",
+    "Tactic plus time and change"
+   ],
+   [
+    "A mission statement",
+    "Neither",
+    "No angle"
+   ],
+   [
+    "A wish to be the leader",
+    "Neither",
+    "A goal, not a move"
+   ],
+   [
+    "A new flavour",
+    "Weak tactic",
+    "Easily copied"
+   ],
+   [
+    "More effort on a losing front",
+    "No shift",
+    "Same ground"
+   ],
+   [
+    "Same product, new audience",
+    "Shift",
+    "Audience"
+   ],
+   [
+    "New name for a new kind of product",
+    "Shift",
+    "Product"
+   ],
+   [
+    "Dropping part of the range",
+    "Shift",
+    "Focus"
+   ]
+  ]
+ },
+ "challenge": {
+  "intro": "Say your answer first, then open the line.",
+  "items": [
+   [
+    "Your team has a five-year strategy and wants tactics to fit it. What do these books ask first?",
+    "Go to the front and find a tactic that works, then let it shape the strategy."
+   ],
+   [
+    "A rival copied your offer within a week. What kind of tactic was it?",
+    "One that was easy to copy. Look for one that would cost the rival its own set-up."
+   ],
+   [
+    "You are third in a crowded segment and losing. Name the four places you could move.",
+    "Audience, product, focus and distribution."
+   ]
+  ]
+ },
+ "sources": [
+  "Al Ries and Jack Trout, Bottom-Up Marketing (1989)",
+  "Al Ries and Jack Trout, Horse Sense (1991)",
+  "Publication years are as recorded in this app and were not checked online. Page numbers are your files' pages."
+ ],
+ "caveats": [
+  "These are the authors' rules of practice, not tested research.",
+  "Company results are as reported around 1989 to 1991; several of the firms named have since changed greatly or gone.",
+  "Cigarette examples are historical. Tobacco promotion is now banned or tightly limited in many countries.",
+  "Horse Sense tells success stories of people who took a horse; those who took one and failed are mostly not counted, so read the odds as a figure of speech.",
+  "The analogies marked my gloss and the cases in the table are mine."
+ ]
+}
