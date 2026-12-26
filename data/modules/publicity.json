@@ -9,8 +9,8 @@
  "subtitle": "How a brand is born and why it is believed",
  "hero": "Today brands are born, not made.",
  "heroBy": "Al Ries and Laura Ries, The 22 Immutable Laws of Branding, p.33",
- "coverage": "12 rails. Status: Draft",
- "status": "Draft",
+ "coverage": "12 rails. Status: Ready",
+ "status": "Ready",
  "note": "Built from The 22 Immutable Laws of Branding (pages 31 to 69) and The Origin of Brands (pages 281 to 292). The other pages of these books were not reread for this topic.",
  "rails": [
   {

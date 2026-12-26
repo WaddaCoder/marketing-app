@@ -86,8 +86,8 @@ return crumb('#home','Modules')+'<h2>Approvals</h2><p class="mute">Examples Clau
 function text(o){return JSON.stringify(o).toLowerCase()}
 function results(q){var h='';q=q.trim().toLowerCase();var el=document.getElementById('res');if(!el)return;
 if(q.length<2){var pending=D.examples.filter(function(e){return e.added==='claude'&&status(e)==='proposed'}).length;
-h='<div class="grid">'+D.modules.map(function(m,i){return card('#module-'+m.id,i+1,m.title,m.subtitle,'<span class="chip draft">'+esc(m.status)+'</span>')}).join('')+shortConcepts().map(function(c,i){return card('#concept-'+c.id,D.modules.length+i+1,c.name,c.definition,shortChip)}).join('')+'</div>'+
-'<p><a class="pill" href="#approvals">Approvals ('+pending+' waiting)</a></p><details><summary>Version and changes</summary>'+li(D.manifest.changelog.map(function(x){return'v'+x[0]+', '+x[1]+': '+x[2]}))+'</details>'}
+h='<div class="grid">'+D.modules.map(function(m,i){return card('#module-'+m.id,i+1,m.title,m.subtitle,'<span class="chip '+esc(m.status.toLowerCase())+'">'+esc(m.status)+'</span>')}).join('')+shortConcepts().map(function(c,i){return card('#concept-'+c.id,D.modules.length+i+1,c.name,c.definition,shortChip)}).join('')+'</div>'+
+'<p><a class="pill" href="#approvals">Approvals'+(pending?' ('+pending+' waiting)':'')+'</a></p><details><summary>Version and changes</summary>'+li(D.manifest.changelog.map(function(x){return'v'+x[0]+', '+x[1]+': '+x[2]}))+'</details>'}
 else{var hit=[];
 D.modules.forEach(function(m){m.rails.forEach(function(r,i){if(text(r).indexOf(q)>-1)hit.push('<button class="card" data-hit="'+m.id+'" data-i="'+i+'"><span class="num">'+(i+1)+'</span><span><b>'+esc(r.t)+'</b><small>'+esc(m.title)+'</small></span></button>')});if(text([m.title,m.boundary]).indexOf(q)>-1)hit.push(card('#module-'+m.id,'',m.title,'Topic'))});
 shortConcepts().forEach(function(c){if(text(c).indexOf(q)>-1)hit.push(card('#concept-'+c.id,'',c.name,c.definition))});

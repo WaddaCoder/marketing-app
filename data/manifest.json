@@ -1,5 +1,5 @@
 {
- "version": "2.0",
+ "version": "2.1",
  "date": "2026-12-26",
  "modules": [
   "data/modules/ladder.json",
@@ -40,6 +40,11 @@
  "thinkers": "data/thinkers.json",
  "clashes": "data/clashes.json",
  "changelog": [
+  [
+   "2.1",
+   "26 Dec 2026",
+   "Topics marked Ready. The seven proposed examples you approved now show."
+  ],
   [
    "2.0",
    "26 Dec 2026",

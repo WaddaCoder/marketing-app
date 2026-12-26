@@ -20,7 +20,7 @@ input{width:100%;background:var(--panel);border:1px solid var(--line);border-rad
 .banner{border:1px solid var(--warn);background:rgba(217,164,65,.10);color:var(--warn);border-radius:10px;padding:10px 14px;font-size:calc(13px*var(--fs));margin-top:12px}
 .grid{display:grid;gap:10px}.card{display:flex;gap:12px;text-align:left;width:100%;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:13px 14px}.card:hover{border-color:var(--gold)}.card.dim{opacity:.72;cursor:default}
 .num{font:700 calc(26px*var(--fs)) var(--serif);color:var(--gold);min-width:42px;white-space:nowrap}.card b{font-weight:600}.card small{display:block;color:var(--mute);font-size:calc(13px*var(--fs))}
-.chip{display:inline-block;border:1px solid;border-radius:99px;padding:1px 9px;font-size:calc(11px*var(--fs));font-weight:600;margin-top:6px}.draft{color:var(--warn)}.soon{color:var(--off)}
+.chip{display:inline-block;border:1px solid;border-radius:99px;padding:1px 9px;font-size:calc(11px*var(--fs));font-weight:600;margin-top:6px}.draft{color:var(--warn)}.ready{color:var(--ok,#4caf7d)}.soon{color:var(--off)}
 .hero{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:8px}
 .hero q{display:block;font:italic 500 calc(19px*var(--fs))/1.35 var(--serif);margin:10px 0 2px}
 .tools{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}

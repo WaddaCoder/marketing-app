@@ -5,7 +5,7 @@
  "subtitle": "What the books say about naming",
  "hero": "The name is the strategy.",
  "heroBy": "Al Ries and Jack Trout, Bottom-Up Marketing, p.187",
- "coverage": "12 rails. Status: Draft",
+ "coverage": "12 rails. Status: Ready",
  "rails": [
   {
    "t": "Why the name matters",
@@ -382,7 +382,7 @@
   "The analogies, the fit-map verdicts, the challenge and the disagreements are my own synthesis.",
   "No modern or local examples are included. Any I add come to you for approval first."
  ],
- "status": "Draft",
+ "status": "Ready",
  "note": "Built from the passages in the books that mention names, not a cover-to-cover reread.",
  "covers": [
   "name"

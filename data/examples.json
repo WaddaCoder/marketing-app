@@ -76,7 +76,7 @@
    "label": "NBC News"
   },
   "added": "claude",
-  "status": "proposed"
+  "status": "approved"
  },
  {
   "id": "e19",
@@ -89,7 +89,7 @@
    "label": "Fast Company, 2021"
   },
   "added": "claude",
-  "status": "proposed"
+  "status": "approved"
  },
  {
   "id": "e20",
@@ -102,7 +102,7 @@
    "label": "RTINGS"
   },
   "added": "claude",
-  "status": "proposed"
+  "status": "approved"
  },
  {
   "id": "m1",
@@ -247,7 +247,7 @@
    "label": "PepsiCo, 2025"
   },
   "added": "claude",
-  "status": "proposed"
+  "status": "approved"
  },
  {
   "id": "p2",
@@ -260,7 +260,7 @@
    "label": "Electrek, 2026"
   },
   "added": "claude",
-  "status": "proposed"
+  "status": "approved"
  },
  {
   "id": "p3",
@@ -273,7 +273,7 @@
    "label": "CBS News, 2025"
   },
   "added": "claude",
-  "status": "proposed"
+  "status": "approved"
  },
  {
   "id": "p4",
@@ -286,7 +286,7 @@
    "label": "Fast Company, 2025"
   },
   "added": "claude",
-  "status": "proposed"
+  "status": "approved"
  },
  {
   "id": "b01-1",
@@ -3944,7 +3944,7 @@
  {
   "id": "b13-282",
   "concept": "siblings",
-  "title": "Nescaf\u00e9 Taster's Choice",
+  "title": "Nescafé Taster's Choice",
   "text": "Double branding saddles a successful name.",
   "source": {
    "type": "book",

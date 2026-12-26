@@ -13,8 +13,8 @@
  "subtitle": "What to stand for, and what to give up",
  "hero": "Marketing is not a battle of products, it’s a battle of perceptions.",
  "heroBy": "Al Ries and Jack Trout, The 22 Immutable Laws of Marketing, p.27",
- "coverage": "12 rails. Status: Draft",
- "status": "Draft",
+ "coverage": "12 rails. Status: Ready",
+ "status": "Ready",
  "note": "Built from The 22 Immutable Laws of Marketing, read on pages 14 to 133. Other books touch these ideas and were not reread for this topic.",
  "rails": [
   {
