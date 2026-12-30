@@ -17,8 +17,8 @@ function li(a){return'<ul>'+a.map(function(x){return'<li>'+esc(x)+'</li>'}).join
 function table(h,r){return'<table><tr>'+h.map(function(x){return'<th>'+esc(x)+'</th>'}).join('')+'</tr>'+r.map(function(c){return'<tr>'+c.map(function(x){return'<td>'+esc(x)+'</td>'}).join('')+'</tr>'}).join('')+'</table>'}
 
 /* figures */
-var G='#C9A84C',O='#4CAF7A',W='#D9A441';
-function box(x,y,w,t,c){return'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="42" rx="8" fill="#142033" stroke="'+c+'"/><text x="'+(x+w/2)+'" y="'+(y+26)+'" text-anchor="middle">'+t+'</text>'}
+var G='#C2255C',O='#0B7A75',W='#A8410A';
+function box(x,y,w,t,c){return'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="42" rx="8" fill="#FFF7EE" stroke="'+c+'"/><text x="'+(x+w/2)+'" y="'+(y+26)+'" text-anchor="middle">'+t+'</text>'}
 function svg(h,b,l){return'<svg viewBox="0 0 340 '+h+'" role="img" aria-label="'+l+'">'+b+'</svg>'}
 var FIG={
 line:svg(150,box(60,10,220,'Open',G)+box(60,90,220,'Close: certainty is high',O),'A straight line of rising certainty from the open to the close'),
@@ -29,11 +29,11 @@ hammer:svg(150,box(60,10,220,'Hammer: a picture',G)+box(60,90,220,'Nail: one wor
 usp:svg(220,box(70,10,200,'A proposition',W)+box(70,80,200,'That rivals do not offer',G)+box(70,150,200,'That pulls buyers over',O),'Three tests in order: a proposition, unique, and strong enough to pull buyers'),
 tree:svg(150,box(110,10,120,'One category',W)+box(10,90,150,'Branch: new brand',G)+box(180,90,150,'Branch: new brand',O),'One category splitting into two branches, each open to a new brand'),
 focus:svg(200,box(10,10,320,'Many products, many messages',W)+box(70,64,200,'One audience',O)+box(115,118,110,'One word',G),'A funnel narrowing from many messages to one word'),
-square:svg(200,'<path d="M60 180L180 30L300 180Z" fill="none" stroke="#25374F" stroke-width="4"/>'+box(120,8,120,'Defend: hold',G)+box(10,66,148,'Flank: go round',W)+box(182,66,148,'Attack: go through',O)+box(105,150,150,'Guerrilla: under',W),'The leader on a mountain: the leader defends, others go through, round or under it'),
-ladder:svg(200,'<path d="M90 10V190M250 10V190" stroke="#25374F" stroke-width="4"/>'+box(80,14,180,'1  Leader',G)+box(80,66,180,'2  Against the leader',O)+box(80,118,180,'3  Find a hole',W),'A ladder with the leader on the top rung, the challenger second and the third looking for a hole'),
-spectrum:svg(150,box(8,12,100,'Generic name',W)+box(120,12,100,'Almost generic',G)+box(232,12,100,'Coined',G)+'<path d="M10 76H330" stroke="#25374F" stroke-width="2"/><text x="10" y="96">describes the category</text><text x="330" y="96" text-anchor="end">means nothing yet</text>'+box(70,104,200,'Goal: your brand = the word',O),'Spectrum from generic to coined, with the goal of the brand becoming the word'),
-two:svg(130,box(70,10,200,'Category: energy drink',G)+'<path d="M170 52V76" stroke="#C9A84C" stroke-width="2"/>'+box(70,76,200,'Brand: Red Bull',O),'Category name above brand name'),
-seesaw:svg(130,'<path d="M40 40L300 90" stroke="#C9A84C" stroke-width="5"/><path d="M170 65l-22 45h44z" fill="#25374F"/><text x="40" y="28">New product up</text><text x="300" y="116" text-anchor="end">Old product down</text>','Seesaw: new product rises, old sinks')};
+square:svg(200,'<path d="M60 180L180 30L300 180Z" fill="none" stroke="#D9BFB0" stroke-width="4"/>'+box(120,8,120,'Defend: hold',G)+box(10,66,148,'Flank: go round',W)+box(182,66,148,'Attack: go through',O)+box(105,150,150,'Guerrilla: under',W),'The leader on a mountain: the leader defends, others go through, round or under it'),
+ladder:svg(200,'<path d="M90 10V190M250 10V190" stroke="#D9BFB0" stroke-width="4"/>'+box(80,14,180,'1  Leader',G)+box(80,66,180,'2  Against the leader',O)+box(80,118,180,'3  Find a hole',W),'A ladder with the leader on the top rung, the challenger second and the third looking for a hole'),
+spectrum:svg(150,box(8,12,100,'Generic name',W)+box(120,12,100,'Almost generic',G)+box(232,12,100,'Coined',G)+'<path d="M10 76H330" stroke="#D9BFB0" stroke-width="2"/><text x="10" y="96">describes the category</text><text x="330" y="96" text-anchor="end">means nothing yet</text>'+box(70,104,200,'Goal: your brand = the word',O),'Spectrum from generic to coined, with the goal of the brand becoming the word'),
+two:svg(130,box(70,10,200,'Category: energy drink',G)+'<path d="M170 52V76" stroke="#C2255C" stroke-width="2"/>'+box(70,76,200,'Brand: Red Bull',O),'Category name above brand name'),
+seesaw:svg(130,'<path d="M40 40L300 90" stroke="#C2255C" stroke-width="5"/><path d="M170 65l-22 45h44z" fill="#D9BFB0"/><text x="40" y="28">New product up</text><text x="300" y="116" text-anchor="end">Old product down</text>','Seesaw: new product rises, old sinks')};
 
 /* accordion rails: open state is kept per page */
 function openKey(){return'mk_open_'+view+'_'+id}
